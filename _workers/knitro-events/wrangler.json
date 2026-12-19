@@ -1,0 +1,7 @@
+{
+  "name": "knitro-events",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-19",
+  "analytics_engine_datasets": [{ "binding": "RACES", "dataset": "knitro_races" }],
+  "observability": { "logs": { "enabled": true, "invocation_logs": false } }
+}
