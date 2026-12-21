@@ -5,6 +5,21 @@ lots and building heights are estimates tied to public maps and surveys.
 The snow, decorative details, lighting, traffic, winter gardens, mosaics
 and inhabitants are artistic interpretations.
 
+Night sky
+The 2,878-star catalog is adapted from HYG 4.1 by David Nash,
+Astronexus, under Creative Commons Attribution-ShareAlike 4.0.
+The same license applies to this subset. We selected stars through
+magnitude 5.6 north of declination -54 degrees and rounded their J2000
+right ascension, declination, visual magnitude and B-V color index.
+https://github.com/astronexus/HYG-Database/tree/main/hyg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The browser supplies the calendar date. The game dial supplies Pacific
+civil time. The star field uses approximate precession and local mean
+sidereal time at 37.78 N, 122.42 W. The winter sun and moon are illustrated.
+https://aa.usno.navy.mil/faq/GAST
+https://aa.usno.navy.mil/faq/alt_az
+
 OpenStreetMap
 © OpenStreetMap contributors. Streets, paths, rails, coast, water, land
 use, building outlines, names, street furniture and other mapped places.
@@ -106,6 +121,14 @@ https://polyhaven.com/a/snow_01
 https://polyhaven.com/a/snow_02
 
 Local reference details
+Romain Street Bridge over Market, footprint 167867. The deck profile,
+spiral and grade follow 2023 USGS laser returns. The two through girders
+and east pier use OPAC's retrofit dimensions. Rail finishes, pickets,
+columns and the snow transitions to both streets are illustrated.
+https://data.sf.gov/resource/ynuv-fyni.json?sf16_bldgid=201006.0021341
+https://www.opacengineers.com/projects/RomainSt
+https://www.mishalov.net/2021/09/sept-18.html
+
 Street views, survey notes and individual reference links appear in
 neighborhoods.html in this directory. Historic parcel photographs
 inform the roof and window designs. SF Planning and the San Francisco
@@ -173,10 +196,15 @@ https://default.sfplanning.org/meetingarchive/planning_dept/commissions.sfplanni
 https://richmondsunsetnews.com/2024/03/01/looking-back-huntington-falls/
 Treasure Island and Yerba Buena Island · the B23 survey and historic
 views inform the museum, lookout and lighthouse. Panorama Park has an
-illustrated spire after Hiroshi Sugimoto's Point of Infinity. A gap
-in the guardrail opens a fictional route to the slope.
+illustrated spire after Hiroshi Sugimoto's Point of Infinity. The 2024
+plan, OSM path and 2023 ground heights guide the sloping walkway, tank
+walls and cypress beds. The park and road replace old Navy housing
+outlines 167860, 168058, 168101 and 168112. The corner radii, lighting
+and extra gap in the south wall adapt the grounds for winter sports.
 https://slr.treasureislandmuseum.org/pages/map.html
 https://recpark.sf.gov/Facilities/Facility/Details/Panorama-Park-476
+https://media.api.sf.gov/documents/10.09.24_Item_12_Rubicon_Amendment.pdf#page=29
+https://archinect.com/news/bustler/10355/walter-hood-wins-the-2025-thomas-jefferson-foundation-medal-in-architecture
 https://www.kqed.org/arts/13930310/hiroshi-sugimoto-yerba-buena-island-public-art
 https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/Lighthouses-Light-Stations/Article/1994576/yerba-buena-lighthouse/
 Hunters Point and India Basin · the crane, workshop, dock and park

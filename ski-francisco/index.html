@@ -22,8 +22,8 @@
   <meta name="twitter:image" content="https://tpritc.com/ski-francisco/card.jpg">
   <meta name="twitter:image:alt" content="A skier jumping down snowy Lombard Street with Coit Tower on the skyline.">
   <link rel="icon" href="./badge.png">
-  <script type="module" crossorigin src="./assets/index-BSXNxvXX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-JfI6RPBX.css">
+  <script type="module" crossorigin src="./assets/index-B4oo4gy7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B3dMDu1x.css">
 </head>
 <body>
   <main id="city">
@@ -38,7 +38,7 @@
         <button id="rider" aria-haspopup="dialog" title="Your rider (B)" aria-label="Customize rider"></button>
         <button id="switch-ride" hidden></button>
         <button id="camera" title="Switch camera (C)" aria-label="Switch camera" hidden><i data-icon="Eye"></i></button>
-        <button id="weather" aria-haspopup="dialog" title="Time &amp; weather"><i data-icon="Sun"></i></button>
+        <button id="weather" aria-haspopup="dialog" title="Time &amp; weather"><i data-icon="Snowflake"></i></button>
         <button id="menu" aria-haspopup="dialog" aria-label="Settings" title="Settings (P)"><i data-icon="Settings"></i></button>
         <button id="rest" title="Pause (P)" aria-label="Pause" aria-haspopup="dialog" hidden><i data-icon="Pause"></i></button>
       </nav>
@@ -56,7 +56,10 @@
           <button id="print" aria-haspopup="dialog" aria-label="Print this view"><i data-icon="Camera"></i>Poster</button>
           <button id="share" aria-haspopup="dialog" aria-label="Share spot"><i data-icon="Share2"></i>Share</button>
         </div>
-        <button id="approach" hidden><i data-icon="Waypoints"></i>Ski to this spot<i data-icon="ChevronRight"></i></button>
+        <div id="approaches" role="group" aria-label="Routes to this spot" hidden>
+          <button id="approach"></button>
+          <button id="alternate-approach"></button>
+        </div>
         <div id="challenge" hidden>
           <i data-icon="Ghost"></i><span id="challenger"></span><b id="standard"></b>
           <button id="leave-race" aria-label="Leave race" title="Leave race"><i data-icon="X"></i></button>
