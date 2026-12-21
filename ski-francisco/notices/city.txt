@@ -1,0 +1,241 @@
+SKI FRANCISCO  ·  3D CITY DATA & ART
+
+San Francisco has a fictional snow season in this game. Streets, ground,
+lots and building heights are estimates tied to public maps and surveys.
+The snow, decorative details, lighting, traffic, winter gardens, mosaics
+and inhabitants are artistic interpretations.
+
+OpenStreetMap
+© OpenStreetMap contributors. Streets, paths, rails, coast, water, land
+use, building outlines, names, street furniture and other mapped places.
+San Francisco extract via BBBike, downloaded 19 December 2026.
+https://www.openstreetmap.org/copyright
+https://download.bbbike.org/osm/bbbike/SanFrancisco/
+
+The adapted OpenStreetMap databases are offered under the Open Data
+Commons Open Database License (ODbL) v1.0. The packed, reusable data
+is included with the site and the source release. It can be downloaded
+from the city directory, one level up from notices on this site.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+GitHub Pages serves unpacked city .bin files. The source and portable
+site ZIPs store the same packets individually gzipped. The core contains network,
+viaducts, traffic, circuits, heritage, harbor, shore, massing, towers, trees,
+ground, bay, swatches, drifts, areas, places, addresses and slaloms. The JSON trailer of
+ground.bin lists every available blocks/{number}.bin file. src/free/data.js
+and city/game-data.js in the source release read these packets. The
+projection is EPSG:7131, origin E 50000 N 26000 m, x east and z south.
+The scripts in city/ perform projection, selection, filtering, merging
+and quantization. The source archive includes the entire game database.
+Address rows contain x and z in metres, followed by a building index
+when the register and footprint share a parcel and lie within 20 m.
+
+City and County of San Francisco · DataSF
+Building Footprints · https://data.sfgov.org/d/ynuv-fyni
+Enterprise Addressing System · https://data.sfgov.org/d/3mea-di5p
+Secured Rolls, building attributes only · https://data.sfgov.org/d/wv5m-vpq2
+Street Tree Inventory · https://data.sfgov.org/d/tkzw-k3nq
+Curbs and Islands · https://data.sfgov.org/d/emxt-b6yg
+SFMTA Sidewalk Widths (2014) · https://data.sfgov.org/d/4g86-grxu
+SF Public Works Curb Ramps · https://data.sfgov.org/d/ch9w-7kih
+SFMTA Digital Curb, driveway intervals · https://data.sf.gov/d/wntw-x37e
+These eight datasets are published under ODC PDDL 1.0.
+https://opendatacommons.org/licenses/pddl/1-0/
+The illustrated sidewalks rise 15 cm above the street. Where a reliable
+width match is missing, the nominal width is 3.6 metres. Ramp grades,
+garage positions inferred from curb cuts and detectable pads are estimates.
+Public Works species records guide the shapes of mapped street trees.
+Other crowns come from vegetation and surface surveys. The species of
+these crowns, snow accumulation and winter colours are illustrated.
+SF Find Neighborhoods · https://data.sfgov.org/d/gfpk-269f
+Listed by DataSF as public domain U.S. Government works.
+
+U.S. Geological Survey 3D Elevation Program · NASA WERK · UCSD SCIL
+CA_SanFrancisco_1_B23. One-metre ground and surface rasters under CC0,
+resampled to a common 2 m elevation lattice. Ground elevations use NAVD88.
+Airborne returns guide roof partitions, landmark and wall relief, cornice
+profiles, ledges and window spacing. An identifiable ledge can be a sill,
+a lintel or an overhang. The game interprets these as architectural forms.
+https://nationaldataplatform.org/stac/collections/nasa-werk-dem-ca-sanfrancisco-1-b23
+https://registry.opendata.aws/usgs-lidar/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Roofer 1.0.0 by the 3D Geoinformation Research Group and contributors
+produced candidate LoD 2.2 roof shapes offline. The browser uses the
+adapted and tested planes in the building packets.
+https://github.com/3DBAG/roofer/releases/tag/v1.0.0
+
+NOAA Office of Response and Restoration, Environmental Sensitivity Index
+San Francisco Bay (1998) and Central California (2006). Historical
+shore classifications guide the choice of masonry, rubble, bluff and
+beach on the mapped coastline. Tides, setbacks, boulders, rock strata
+and transitions are illustrated. Lands End and the Presidio use
+blue-green stone, sandstone and rust-toned chert.
+https://response.restoration.noaa.gov/oil-and-chemical-spills/oil-spills/download-esi-maps-and-gis-data
+https://www.nps.gov/places/000/the-headlands-in-sf.htm
+
+Bay relief and gaps in survey coverage
+Mapzen Terrain Tiles. United States 3DEP and global GMTED2010 and SRTM
+terrain data courtesy of the U.S. Geological Survey. Additional providers
+and their regional attributions are listed in terrain.txt.
+https://registry.opendata.aws/terrain-tiles/
+
+USDA Farm Service Agency, National Agriculture Imagery Program (NAIP)
+2018, 2020, 2022 and 2024 orthophotos accessed via Microsoft Planetary
+Computer. Canopy, wall and roof tint estimates derived from the imagery.
+https://planetarycomputer.microsoft.com/dataset/naip
+https://registry.opendata.aws/naip/
+
+SkySat San Francisco Stereo Collect, 1 January 2021
+© Planet Labs PBC. Licensed under Creative Commons Attribution 4.0.
+https://www.planet.com/data/stac/open-skysat-data/san-francisco/stereo.json
+https://creativecommons.org/licenses/by/4.0/
+The two viewpoints were registered against local heights. Small samples
+of visible walls were pooled and color-corrected to estimate paint.
+The resulting palette is further stylized in the game.
+
+Panoramax · street photographs by LowestPotential, CC BY-SA 4.0
+Sampled and hand-balanced facade colors. This separate illustrated color
+layer is available in ../city/swatches.bin under CC BY-SA 4.0. See
+panoramax.txt for every source photo, date, credit and adaptations.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Snow 01 and Snow 02 by Rob Tuytel, Poly Haven, CC0
+Normal and height maps have been repacked into compact snow surfaces.
+https://polyhaven.com/a/snow_01
+https://polyhaven.com/a/snow_02
+
+Local reference details
+Street views, survey notes and individual reference links appear in
+neighborhoods.html in this directory. Historic parcel photographs
+inform the roof and window designs. SF Planning and the San Francisco
+Assessor's Office make archived street views available by parcel.
+https://sfplanninggis.org/pim/
+https://sf1976.com/
+Street photos by JackPav on KartaView by Grab, CC BY-SA 4.0. The
+Bernal and Dolores race-street records describe the observed openings
+and their illustrated palettes. Records derived from these pictures
+in city/slopes.json share that license. See neighborhoods.html for
+the individual photo links.
+https://kartaview.org/terms
+https://creativecommons.org/licenses/by-sa/4.0/
+Hyde and Lombard · switchback sign and door details, Panoramax 119–124
+https://www.sfcta.org/sites/default/files/2019-09/RFI%201920-02%20Questions%20%26%20Answers.pdf#page=5
+300 Montgomery · SF Planning facade assessment, west and north elevations
+https://commissions.sfplanning.org/hpcpackets/2012.1440H.pdf#page=41
+Kohl Building · entrance reference photo by Dreamyshade, CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kohl_Building_entrance_-_400_Montgomery_Street,_San_Francisco.jpg
+555 California Plaza · landscape and access, SF Planning
+https://default.sfplanning.org/publications_reports/Shadow_Analysis_Example02.pdf#page=11
+Transcendence by Masayuki Nagare · also known as the Banker's Heart.
+The game's winter sculpture is an original interpretation.
+Salesforce Transit Center and Park · site and park plans
+https://511.org/media/439/show
+https://www.tjpa.org/media/39391/download
+Golden Gate Bridge District · south tower and midspan horn rhythms
+https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/
+16th Avenue Tiled Steps Project · 163 steps. The real mosaics are by
+Aileen Barr and Colette Crutcher. The game's tile patterns are original.
+https://www.16thavenuetiledsteps.com/
+Kezar Stadium, Saint Ignatius, Dolores Park and Bernal Hill. The
+bleacher banks, slide surfaces, signs and winter paint are illustrated.
+https://sfrecpark.org/830/Kezar-Stadium
+https://stignatiussf.org/photoalbums/a-san-francisco-legacy-for-more-than-100-years
+https://sfrecpark.org/648/Mission-Dolores---Helen-Diller-Playgroun
+https://sfrecpark.org/facilities/facility/details/Bernal-Heights-Park-151/
+Chase Center and Thrive City · Clark Construction. The promenade
+and Bayfront Park after the 2023 survey, landscape by Surfacedesign.
+https://www.clarkconstruction.com/our-work/projects/chase-center
+https://www.sdisf.com/mission-bay-bayfront-park/
+McLaren Park · SF Heritage and SF Recreation and Parks. The game models
+the La Grande water tank, Jerry Garcia Amphitheater and Wilde Overlook.
+The winter concert, ski aisles and open overlook are fictional.
+https://www.sfheritage.org/heritage-in-the-neighborhoods/la-grande-water-tank-pride-of-the-excelsior/
+https://sfrecpark.org/Facilities/Facility/Details/Jerry-Garcia-Amphitheater-421
+https://sfrecpark.org/DocumentCenter/View/138/McLaren-Park-Trail-Info-PDF
+https://sfrecpark.org/1204/McLaren-Recreation-Activities
+Yerba Buena · SFMOMA, 140 New Montgomery, the gardens and theater.
+Point returns guide the relief and levels. The frozen memorial falls
+and skiable basin are an interpretation for the game.
+https://www.sfmoma.org/press/release/sfmoma-architecture-and-building-information/
+https://www.snohetta.com/projects/san-francisco-museum-of-modern-art
+https://yerbabuenagardens.org/explore/martin-luther-king-jr-memorial/
+https://ybca.org/visit/
+https://www.som.com/projects/moscone-center-expansion/
+https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca3800/ca3887/data/ca3887data.pdf
+Blue Heron Lake · SF Recreation and Parks and SF Planning. The survey
+resolves the stone bridges, but conceals the water underneath. We
+interpolated the lake level, froze the falls and raised the timber
+footbridges over the winter chute. The heron and lights are illustrated.
+https://sfrecpark.org/facilities/facility/details/Blue-Heron-Lake-410
+https://sfrecpark.org/901/Golden-Gate-Park---Chinese-Pavilion
+https://default.sfplanning.org/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/StowLakeBoathouse.pdf#page=18
+https://richmondsunsetnews.com/2024/03/01/looking-back-huntington-falls/
+Treasure Island and Yerba Buena Island · the B23 survey and historic
+views inform the museum, lookout and lighthouse. Panorama Park has an
+illustrated spire after Hiroshi Sugimoto's Point of Infinity. A gap
+in the guardrail opens a fictional route to the slope.
+https://slr.treasureislandmuseum.org/pages/map.html
+https://recpark.sf.gov/Facilities/Facility/Details/Panorama-Park-476
+https://www.kqed.org/arts/13930310/hiroshi-sugimoto-yerba-buena-island-public-art
+https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/Lighthouses-Light-Stations/Article/1994576/yerba-buena-lighthouse/
+Hunters Point and India Basin · the crane, workshop, dock and park
+follow the survey and architectural plans. The elevated ski walks,
+open railings, skiffs and terrace run are original winter adaptations.
+https://www.hunterspointcrane.com/about
+https://www.hunterspointcrane.com/gallery
+https://jensen-architects.com/work/india-basin-shoreline-park/
+https://sfrecpark.org/DocumentCenter/View/25098/121824_IBSP-Overview-Plan
+
+Aquatic Park · The curved stone stair, bathhouse, bleachers and towers
+follow measured levels and the National Park Service cultural landscape
+report, especially pp. 54 and 66–74. The curved drive, aisles, swimming
+clubs, boats and ornament are simplified winter interpretations.
+https://parkplanning.nps.gov/showFile.cfm?projectID=43036&sfid=145528
+https://www.nps.gov/safr/planyourvisit/images/SAFR_MaritimeMuseum_AquaticParkBathhouse_NPSCFenton_092024.jpg
+https://www.fishermanswharf.org/listing/dolphin-swimming-%26-boating-club/234/
+https://commons.wikimedia.org/wiki/File:South_end_facade.jpg
+
+Infinity · 338 Spear, 301 Main and the courtyard buildings. Laser
+returns give the residential floor spacing and stepped upper terraces.
+Glazing, illumination, skylights, trees and stair surfaces are illustrated.
+https://infinitysf.org/infinity-facts/
+https://coearchitecture.com/projects/infinity-san-francisco/
+https://www.petersenstudio.com/portfolio/the-infinity
+399 Fremont, 388 Beale and the East Cut Tiled Stairway · Surveyed
+decks, crown and flights. The illustrated tile pattern is an original
+winter interpretation of motifs in Nature as Transformation by Wilma
+Wyss. The snowdrift, solar panels, balconies and entries are estimates.
+https://archinect.com/scbdesign/project/399-fremont
+https://www.pmainc.com/project/399-fremont-street/
+https://www.udr.com/san-francisco-bay-area-apartments/san-francisco/388-beale/photos-and-tours/
+https://www.theeastcut.org/eastcut-tile-stairway/
+https://media.api.sf.gov/documents/Mural-Design-Info-Form_BTS_Redacted.pdf#page=28
+
+San Francisco anchorage and Rincon Hill Dog Park. California Department
+of Public Works typical sections 13–14, HAER CA-32-360/361, and 1998
+photographs by Frank Deras Jr. and Dennis Hill, CA-32-149–154. MTC path
+alternatives, December 13, 2011, p. 13. Caltrans park design by Kimberly
+White and Clive Endress. John King and Liz Hafalia, San Francisco
+Chronicle, November 26, 2011. USGS B23 and NAIP 2024. Original geometry.
+Concrete shoulders at 48–49 m. Deck alignment, cable sag and sockets
+adapted to fit the bridge, and fences opened for skiing. Lights, signs,
+plantings, furniture and walkers are illustrated.
+https://www.loc.gov/resource/hhh.ca1352.photos/
+https://mtc.ca.gov/sites/default/files/Presentation_12-13-11.pdf#page=13
+https://www.sfgate.com/bayarea/place/article/rincon-hill-dog-park-a-result-of-community-efforts-2295534.php
+
+Macondray Lane · Pierre Maris, San Francisco Stairways, 2020–21.
+The game relocates the trellis and opens the timber stair landing.
+Lyon Street, Vermont Street and the Filbert Steps have illustrated
+railings, gardens and openings for the skier.
+https://www.sfstairways.com/stairways/macondray-lane-taylor-street-to-jones-street/
+https://www.sfstairways.com/stairways/vermont-street-south-of-20th-street-east-side/
+Individual site records in neighborhoods.html credit the buildings,
+parks and public passages added on these and the other modeled blocks.
+
+The riders, buildings, landmarks, plants, animals, vehicles, cloud and
+water textures, sound synthesis and game artwork are original models
+and illustrations made for this release. Place and business names are
+geographical references. Font and package credits appear in fonts.txt and
+modules.md.

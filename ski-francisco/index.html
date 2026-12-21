@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#122437">
+  <title>Ski Francisco — Ride the streets of San Francisco</title>
+  <meta name="description" content="Ski, snowboard, sled or drive a snowmobile through San Francisco. Pick a hill, dress your rider, race a ghost and watch the city light up. Free to play in your browser.">
+  <link rel="canonical" href="https://tpritc.com/ski-francisco/">
+  <meta property="og:url" content="https://tpritc.com/ski-francisco/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ski Francisco">
+  <meta property="og:description" content="Cross a snowy San Francisco on skis, a snowboard, a sled or a snowmobile. Drop on your street, chase a ghost and watch the city light up.">
+  <meta property="og:image" content="https://tpritc.com/ski-francisco/card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A skier jumping down snowy Lombard Street with Coit Tower on the skyline.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ski Francisco">
+  <meta name="twitter:description" content="Cross a snowy San Francisco on skis, a snowboard, a sled or a snowmobile. Drop on your street, chase a ghost and watch the city light up.">
+  <meta name="twitter:image" content="https://tpritc.com/ski-francisco/card.jpg">
+  <meta name="twitter:image:alt" content="A skier jumping down snowy Lombard Street with Coit Tower on the skyline.">
+  <link rel="icon" href="./badge.png">
+  <script type="module" crossorigin src="./assets/index-BSXNxvXX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JfI6RPBX.css">
+</head>
+<body>
+  <main id="city">
+    <canvas id="world" tabindex="0" aria-label="San Francisco. Move with arrows or WASD. Space to drop, E for sky mode."></canvas>
+    <div id="road-names" aria-hidden="true" hidden></div>
+    <header id="tools">
+      <h1 id="wordmark"><img src="./badge.png" alt="">Ski Francisco</h1>
+      <button id="explore" class="tool" aria-haspopup="dialog" aria-label="Find a spot">
+        <i data-icon="Search"></i><span>Find a spot</span>
+      </button>
+      <nav class="rail">
+        <button id="rider" aria-haspopup="dialog" title="Your rider (B)" aria-label="Customize rider"></button>
+        <button id="switch-ride" hidden></button>
+        <button id="camera" title="Switch camera (C)" aria-label="Switch camera" hidden><i data-icon="Eye"></i></button>
+        <button id="weather" aria-haspopup="dialog" title="Time &amp; weather"><i data-icon="Sun"></i></button>
+        <button id="menu" aria-haspopup="dialog" aria-label="Settings" title="Settings (P)"><i data-icon="Settings"></i></button>
+        <button id="rest" title="Pause (P)" aria-label="Pause" aria-haspopup="dialog" hidden><i data-icon="Pause"></i></button>
+      </nav>
+    </header>
+    <div id="sky">
+      <button id="cursor" aria-label="Drop at marker" title="Drop here">
+        <span><i data-icon="skier"></i></span>
+        <b></b>
+      </button>
+      <section id="drop-panel" class="frost">
+        <div id="details" hidden>
+          <span id="elev"></span>
+          <button id="direction" title="Change the starting direction"></button>
+          <button id="see-spot" hidden><i data-icon="MapPin"></i>See spot</button>
+          <button id="print" aria-haspopup="dialog" aria-label="Print this view"><i data-icon="Camera"></i>Poster</button>
+          <button id="share" aria-haspopup="dialog" aria-label="Share spot"><i data-icon="Share2"></i>Share</button>
+        </div>
+        <button id="approach" hidden><i data-icon="Waypoints"></i>Ski to this spot<i data-icon="ChevronRight"></i></button>
+        <div id="challenge" hidden>
+          <i data-icon="Ghost"></i><span id="challenger"></span><b id="standard"></b>
+          <button id="leave-race" aria-label="Leave race" title="Leave race"><i data-icon="X"></i></button>
+        </div>
+        <div class="launch">
+          <button id="prev" aria-label="Previous spot"><i data-icon="ChevronLeft"></i></button>
+          <button id="location" aria-expanded="false" aria-controls="details" title="More about this drop">
+            <strong id="destination"></strong>
+            <span><span id="district"></span><span id="grade"></span></span>
+            <i data-icon="ChevronUp"></i>
+          </button>
+          <button id="next" aria-label="Next spot"><i data-icon="ChevronRight"></i></button>
+          <button id="drop" class="orange"><i data-icon="skier"></i><span id="verb">Drop in</span></button>
+        </div>
+      </section>
+      <nav id="camera-tools" class="rail">
+        <button id="compass" title="Face north" aria-label="Face north"><span>N</span></button>
+        <button id="overhead" aria-label="Toggle overhead view" title="Overhead view"><i data-icon="Layers"></i></button>
+        <button id="map" aria-label="City map" title="City map (O)" aria-haspopup="dialog"><i data-icon="Map"></i></button>
+        <button id="zoom-in" aria-label="Zoom in"><i data-icon="Plus"></i></button>
+        <button id="zoom-out" aria-label="Zoom out"><i data-icon="Minus"></i></button>
+      </nav>
+      <div id="fly-hints" class="hints">
+        <span>Click to aim</span><span>Drag to pan</span><span>Right-drag to orbit</span><span><kbd>Space</kbd> Drop in</span>
+      </div>
+    </div>
+    <div id="skiing" hidden>
+      <button id="up" class="tool"><i data-icon="Navigation"></i>Sky mode <kbd>E</kbd></button>
+      <button id="lift" class="tool" hidden><i data-icon="CableCar"></i><span id="boarding"></span><kbd>F</kbd></button>
+      <section id="clock" class="tool" aria-label="Race time" hidden>
+        <b id="time"></b><span id="gate"></span><b id="split"></b>
+      </section>
+      <div id="waypoint" hidden><i data-icon="MapPin"></i><span id="remaining"></span></div>
+      <section id="readout">
+        <div><b id="reverse" aria-label="Reverse" hidden>R</b> <strong id="speed">0</strong> <span id="unit">mph</span></div>
+        <b id="street"></b>
+        <span id="descent"></span>
+      </section>
+      <div id="ski-hints" class="hints">
+        <span id="throttle-hint"><kbd>W</kbd> Tuck</span><span><kbd>A</kbd><kbd>D</kbd> Turn</span>
+        <span id="brake-hint"><kbd>S</kbd> Brake</span><span><kbd>Space</kbd> Jump</span>
+        <span id="swap-hint"><kbd>X</kbd> Snowmobile</span>
+      </div>
+      <div id="touch" hidden>
+        <div id="stick" aria-label="Drag to steer, push up to tuck">
+          <i data-icon="ChevronLeft"></i><i data-icon="ArrowUp"></i><i data-icon="ChevronRight"></i>
+          <span></span>
+        </div>
+        <button id="brake" class="tool">Brake</button>
+        <button id="jump" class="orange"><i data-icon="ArrowUp"></i>Jump</button>
+      </div>
+      <p id="trick" aria-live="polite"></p>
+    </div>
+    <button id="radar" aria-label="Open the city map" title="City map">
+      <canvas id="streets"></canvas><span><i data-icon="Expand"></i></span>
+    </button>
+    <div id="loading" role="status">
+      <img src="./badge.png" alt=""><span>Opening San Francisco</span>
+      <a href="./notices/city.txt" target="_blank" rel="noreferrer">© OpenStreetMap contributors · City data &amp; credits</a>
+    </div>
+    <div id="toast" role="status"></div>
+  </main>
+  <dialog id="panel">
+    <header>
+      <h2 id="panel-title"></h2>
+      <button id="close" aria-label="Close"><i data-icon="X"></i></button>
+    </header>
+    <div id="sheet"></div>
+  </dialog>
+</body>
+</html>
