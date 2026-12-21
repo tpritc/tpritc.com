@@ -16,17 +16,43 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="A skier jumping down snowy Lombard Street with Coit Tower on the skyline.">
+  <meta property="og:video" content="https://tpritc.com/ski-francisco/trailer.mp4">
+  <meta property="og:video:secure_url" content="https://tpritc.com/ski-francisco/trailer.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1920">
+  <meta property="og:video:height" content="1080">
+  <meta property="og:video:alt" content="Riders snowboard by the Golden Gate, ski past a cable car, sled at the Painted Ladies and Palace of Fine Arts, drive a snowmobile through Stockton Tunnel and across the bridge, then jump down Lombard Street.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ski Francisco">
   <meta name="twitter:description" content="Cross a snowy San Francisco on skis, a snowboard, a sled or a snowmobile. Drop on your street, chase a ghost and watch the city light up.">
   <meta name="twitter:image" content="https://tpritc.com/ski-francisco/card.jpg">
   <meta name="twitter:image:alt" content="A skier jumping down snowy Lombard Street with Coit Tower on the skyline.">
   <link rel="icon" href="./badge.png">
-  <script type="module" crossorigin src="./assets/index-RcrKl_Z6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B3dMDu1x.css">
+  <script type="module" crossorigin src="./assets/index-DgBQ6Fy2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CXuFALqs.css">
 </head>
 <body>
-  <main id="city">
+  <div id="loading">
+    <div class="loading-scene" aria-hidden="true"><div class="loading-snow"></div></div>
+    <div class="loading-content">
+      <svg class="loading-title" viewBox="0 0 478 242" role="img" aria-label="Ski Francisco">
+        <image href="./badge.png" x="-7" width="140" height="140"/>
+        <text x="153" y="135" font-size="187" textLength="227" lengthAdjust="spacingAndGlyphs" fill="#ff7038">SKI</text>
+        <text x="1" y="237" font-size="117" textLength="467" lengthAdjust="spacingAndGlyphs" fill="#fff9ea">FRANCISCO</text>
+      </svg>
+      <div id="loading-line" role="progressbar" aria-label="Loading San Francisco">
+        <div class="loading-track"></div>
+        <div class="loading-car"></div>
+      </div>
+      <div class="loading-label">
+        <span id="loading-stage" role="status">Opening San Francisco</span>
+        <span id="loading-percent" aria-hidden="true"></span>
+      </div>
+      <button id="retry" class="tool orange" hidden>Try again</button>
+    </div>
+    <a href="./notices/city.txt" target="_blank" rel="noreferrer">© OpenStreetMap contributors · Credits</a>
+  </div>
+  <main id="city" inert>
     <canvas id="world" tabindex="0" aria-label="San Francisco. Move with arrows or WASD. Space to drop, E for sky mode."></canvas>
     <div id="road-names" aria-hidden="true" hidden></div>
     <header id="tools">
@@ -116,10 +142,6 @@
     <button id="radar" aria-label="Open the city map" title="City map">
       <canvas id="streets"></canvas><span><i data-icon="Expand"></i></span>
     </button>
-    <div id="loading" role="status">
-      <img src="./badge.png" alt=""><span>Opening San Francisco</span>
-      <a href="./notices/city.txt" target="_blank" rel="noreferrer">© OpenStreetMap contributors · City data &amp; credits</a>
-    </div>
     <div id="toast" role="status"></div>
   </main>
   <dialog id="panel">
@@ -129,5 +151,18 @@
     </header>
     <div id="sheet"></div>
   </dialog>
+  <script>
+    // Apply the rider's motion setting and enable retry before the game bundle arrives.
+    try {
+      if (localStorage.getItem('city.motion') === 'true') document.body.classList.add('reduce')
+    } catch { /* Storage may be disabled. */ }
+    document.getElementById('retry').onclick = () => location.reload()
+    document.addEventListener('error', event => {
+      if (event.target.type !== 'module') return
+      document.getElementById('loading-line').hidden = true
+      document.getElementById('loading-stage').textContent = 'Could not download Ski Francisco.'
+      document.getElementById('retry').hidden = false
+    }, true)
+  </script>
 </body>
 </html>
