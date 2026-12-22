@@ -89,6 +89,24 @@ blue-green stone, sandstone and rust-toned chert.
 https://response.restoration.noaa.gov/oil-and-chemical-spills/oil-spills/download-esi-maps-and-gis-data
 https://www.nps.gov/places/000/the-headlands-in-sf.htm
 
+Presidio Tunnel Tops
+The 2023 USGS survey gives the stair terraces, Cliff Walk benches,
+picnic tables, campfire circle and smaller tree crowns. The Outpost
+timbers, swing frames, slide, fire, tree species and finishes are
+illustrated. The snow lane through the steps and the enlarged hollow
+tree passage are original adaptations for winter play.
+https://wp.presidio.gov/wp-content/uploads/2023/12/202207-TT_Site-Descriptions_PHOTOS.pdf
+https://www.parksconservancy.org/gallery/outpost-playscape-presidio-tunnel-tops
+https://www.parksconservancy.org/article/presidio-tunnel-tops-benches-seating-san-francisco-golden-gate-bridge-views
+
+Lovers’ Lane and MacArthur Meadow
+The brick span, boardwalk, two overlooks and low plantings follow
+the 2023 USGS survey. The crossing is shifted 0.8 m to align with
+the trail, with snow graded into both banks. The brickwork, railings,
+lighting, pole spacing, plant silhouettes and trail sign are estimates.
+https://presidio.gov/explore/attractions/lovers-lane-trail
+https://www.nps.gov/places/000/lovers-lane.htm
+
 Bay relief and gaps in survey coverage
 Mapzen Terrain Tiles. United States 3DEP and global GMTED2010 and SRTM
 terrain data courtesy of the U.S. Geological Survey. Additional providers
