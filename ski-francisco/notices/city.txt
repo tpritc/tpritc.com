@@ -114,6 +114,35 @@ survey. Nearby stem positions, crown heights, bark and widths are
 estimates. Rounded snow banks join the logs for winter play.
 https://presidio.gov/explore/attractions/andy-goldsworthys-wood-line
 
+Inspiration Point and Spire
+The overlook, court slope, bench locations and vegetation follow the
+2023 USGS survey. Stones, bench frames, plant forms and the snowbank
+over the coping are illustrated. The winter model of Andy Goldsworthy’s
+Spire follows the lean and taper visible in the survey. Individual
+cypress trunks, charring, seats and cable fence are estimates.
+https://presidio.gov/explore/attractions/inspiration-point-overlook
+https://www.parksconservancy.org/projects/inspiration-point
+https://presidio.gov/explore/attractions/andy-goldsworthys-spire
+
+Golden Gate Overlook
+The two cypress trunks, crown outlines and bench locations follow the
+2023 USGS survey. Branches, finishes and bench frames are estimates.
+The walls and seats are aligned to the mapped walk, with a packed
+snow crossing between the stair and the cypress trees.
+https://presidio.gov/explore/attractions/golden-gate-overlook
+https://www.parksconservancy.org/projects/pacific-and-golden-gate-overlooks
+
+Main Parade Lawn and Montgomery Street
+The 2023 USGS survey gives the street-facing roof pitches, veranda
+levels, stair positions, trees and lamps. See the building references
+for each barracks. Banners, hardware, small tree shapes and snow
+lanes are illustrated. The red Share Chairs by Gehl Studio are
+movable in the park. Their profiles and grouping here are estimates.
+https://presidio.gov/explore/attractions/main-parade-lawn
+https://presidio.gov/presidio-share-chairs
+https://www.waltdisney.org/about/presidio
+https://presidio.gov/explore/attractions/lodge-at-the-presidio
+
 Bay relief and gaps in survey coverage
 Mapzen Terrain Tiles. United States 3DEP and global GMTED2010 and SRTM
 terrain data courtesy of the U.S. Geological Survey. Additional providers
