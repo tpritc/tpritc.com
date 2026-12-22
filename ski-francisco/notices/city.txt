@@ -107,6 +107,13 @@ lighting, pole spacing, plant silhouettes and trail sign are estimates.
 https://presidio.gov/explore/attractions/lovers-lane-trail
 https://www.nps.gov/places/000/lovers-lane.htm
 
+Wood Line
+Original winter model of Andy Goldsworthy’s eucalyptus installation.
+The bends follow the logs visible in low returns from the 2023 USGS
+survey. Nearby stem positions, crown heights, bark and widths are
+estimates. Rounded snow banks join the logs for winter play.
+https://presidio.gov/explore/attractions/andy-goldsworthys-wood-line
+
 Bay relief and gaps in survey coverage
 Mapzen Terrain Tiles. United States 3DEP and global GMTED2010 and SRTM
 terrain data courtesy of the U.S. Geological Survey. Additional providers
@@ -166,6 +173,16 @@ https://www.sfcta.org/sites/default/files/2019-09/RFI%201920-02%20Questions%20%2
 https://commissions.sfplanning.org/hpcpackets/2012.1440H.pdf#page=41
 Kohl Building · entrance reference photo by Dreamyshade, CC BY-SA 4.0
 https://commons.wikimedia.org/wiki/File:Kohl_Building_entrance_-_400_Montgomery_Street,_San_Francisco.jpg
+
+Powell and California
+Muni's 2021 restoration photos and the 2023 USGS laser survey inform
+the signal tower. Its trim, guards and night lighting are illustrated.
+The rooftop at Crescent follows the setback and garden survey. The
+furnishings and hearth placement under the trellis are interpreted,
+with an open snow lane between the columns for play.
+https://www.sfmta.com/blog/sfmtas-cable-car-signal-tower-gets-refresh
+https://www.ramsa.com/expertise/project/crescent-nob-hill
+https://www.millercomp.com/875-california
 555 California Plaza · landscape and access, SF Planning
 https://default.sfplanning.org/publications_reports/Shadow_Analysis_Example02.pdf#page=11
 Transcendence by Masayuki Nagare · also known as the Banker's Heart.
