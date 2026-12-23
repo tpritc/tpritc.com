@@ -331,6 +331,20 @@ https://wp.presidio.gov/wp-content/uploads/2023/12/202207-TT_Site-Descriptions_P
 https://www.parksconservancy.org/gallery/outpost-playscape-presidio-tunnel-tops
 https://www.parksconservancy.org/article/presidio-tunnel-tops-benches-seating-san-francisco-golden-gate-bridge-views
 
+Presidio, Arguello and Lombard gates
+The 2023 USGS survey locates the piers and cannon plinths. The
+Presidio Trust’s accounts of the restorations and street photographs
+inform the shapes and placement of the stonework. The carvings, shields
+and lights are original interpretations. At Lombard the small piers
+stand slightly farther apart to open both pedestrian passages for snow.
+https://presidio.gov/about/press/presidios-front-door-getting-makeover
+https://presidio.gov/about/press/presidios-historic-arguello-gate-gets-facelift
+https://artandarchitecture-sf.com/presidio-lombard-gates.html
+https://www.nps.gov/places/000/lombard-gate-agraciado-presidio-cannons.htm
+https://rapideditor.org/edit#map=19/37.791827/-122.447737&photo_overlay=streetside&photo=streetside/1356735742
+https://rapideditor.org/edit#map=19/37.789567/-122.459492&photo_overlay=streetside&photo=streetside/1356733755
+https://rapideditor.org/edit#map=19/37.798474/-122.447508&photo_overlay=streetside&photo=streetside/1356736449
+
 Lovers’ Lane and MacArthur Meadow
 The brick span, boardwalk, two overlooks and low plantings follow
 the 2023 USGS survey. The crossing is shifted 0.8 m to align with
@@ -567,6 +581,86 @@ https://www.sfstairways.com/stairways/macondray-lane-taylor-street-to-jones-stre
 https://www.sfstairways.com/stairways/vermont-street-south-of-20th-street-east-side/
 Individual site records in neighborhoods.html credit the buildings,
 parks and public passages added on these and the other modeled blocks.
+
+Capp Street and South Van Ness Avenue
+606 Capp Street is a separate solid in the gap between two surveyed
+lots. The four projecting window stacks, roof terraces and raised cores
+follow the 2023 USGS returns, the city’s study and a May 2022 street
+photograph. Colors, hedges and palms are illustrated. On block 3615
+snow softens the approaches to the double stairs and the covered
+mini-golf vestibule. Three parking spaces are cleared by the garages on
+Capp. A fourth car is shifted along South Van Ness to clear a stair.
+The temple lettering and the two winter murals are original artwork.
+https://sfplanning.s3.amazonaws.com/sfmea/2015-010361ENV_IS.pdf#page=8
+https://rapideditor.org/edit#map=19/37.756746/-122.417813&photo_overlay=streetside&photo=streetside/1357532824
+
+City College of San Francisco · Mission Center
+The Valencia and Bartlett buildings, connecting bridge and courtyard
+use 2023 USGS roof heights and the public circulation plan in the
+college’s 2019 Facilities Master Plan. Open doors, signs, floor slopes,
+turning clearances, lighting and planting are winter interpretations.
+Alex Garza and Carlos Valenzuela made the circular Tonalmachiotl on
+Valencia. The game uses an original relief and lobby inlay based on
+the diameter, radial layout and ceramic palette of that work.
+https://www.ccsf.edu/about-ccsf/administration/finance-and-administration/office-facilities-and-capital-planning/projects-mission-center-new-construction
+https://www.ccsf.edu/sites/default/files/2023/document/fmp-03182019-1.pdf#page=136
+https://artandarchitecture-sf.com/ccsf-mission-campus.html
+
+Mission, Bartlett and Valencia between 22nd and 23rd streets
+The 2008 city surveys describe the side-by-side rectangular and bowed
+shop lobbies on Mission, the lodge, the shared store on 22nd and
+the Eastlake shopfront on Valencia. Snow shortens, widens or shifts
+a few flights to clear the bays and street trees. The two winter
+murals, window displays and lettering are original illustrations.
+https://sfplanninggis.org/docs/DPRForms/3636006.pdf
+https://sfplanninggis.org/docs/DPRForms/3636009.pdf
+https://sfplanninggis.org/docs/DPRForms/3636036.pdf
+https://sfplanninggis.org/docs/DPRForms/3636025.pdf
+
+New Mission Theater · 2550 Mission Street
+The theater is a separate solid in a gap in the map. The 2023 USGS
+survey supplied the gabled auditorium, stepped roofs, pylon and outside
+stair. San Francisco's landmark plans and the restoration architect's
+photographs informed the marquee, promenade lobby, bar and Screen One.
+The game opens a simplified winter route to Bartlett, grades the
+floors, and widens the two aisles and stage apron. The lettering,
+marquee program, title card, decorative panels and rosettes are
+original illustrations.
+https://commissions.sfplanning.org/hpcpackets/2014.1590A.pdf#page=33
+https://commissions.sfplanning.org/hpcpackets/2006.0494A.pdf#page=128
+https://www.argcreate.com/portfolio/new-mission-theater/
+https://rapideditor.org/edit#map=19/37.756243/-122.418843&photo_overlay=streetside&photo=streetside/1357118607
+https://rapideditor.org/edit#map=19/37.756091/-122.419949&photo_overlay=streetside&photo=streetside/1357533054
+
+Bartlett Street · Mission Community Market and Mission-Bartlett Garage
+The market has eight sloping shelters in two rows, set from the 2023
+USGS roof survey and the street project. The displays and string lights
+are original winter illustrations. Measured ridges set the paired gables
+above the garage. The entrance grilles and gates follow the 2022 street
+views. The game connects the two vehicle portals with a simplified,
+snow-covered lane. The ramps, clearance and lighting are adapted for play.
+https://sfpublicworks.org/node/34960
+https://sfplanning.org/project/la-placita-bartlett-street
+https://www.sfmta.com/garages-lots/mission-bartlett-garage
+https://rapideditor.org/edit#map=19/37.755343/-122.420337&photo_overlay=streetside&photo=streetside/1357533859
+
+Foreign Cinema · 2534 Mission Street
+The restaurant's ground plan and photographs set the lobby, dining room
+with its fireplace, projection courtyard and adjoining gallery. Survey
+heights supply the two dining room roofs behind the Mission shops.
+The table layout, crossings, lighting and lobby width are adapted for
+snow. The posters and the moving Bay scene are original artwork.
+https://foreigncinema.com/private-dining/
+https://foreigncinema.com/wp-content/uploads/1-scaled.jpg
+https://foreigncinema.com/wp-content/uploads/2-scaled.jpg
+
+Linea Caffe · Potrero Hill
+The exposed timber, colors and drum roaster reflect the opening
+photographs at 1125 Mariposa. The public café and tasting space
+are illustrated beneath a survey-fitted roof. The open door, floor
+slope, display, equipment placement and lighting are winter adaptations.
+https://lineacaffe.com/visit-us/
+https://dailycoffeenews.com/2019/08/28/linea-caffe-follows-a-winding-path-to-new-san-francisco-roastery/
 
 The riders, buildings, landmarks, plants, animals, vehicles, cloud and
 water textures, sound synthesis and game artwork are original models
