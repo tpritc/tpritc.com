@@ -801,12 +801,53 @@ https://www.sfstairways.com/stairways/stockton-tunnel-north-end/
 
 Macondray Lane · Pierre Maris, San Francisco Stairways, 2020–21.
 The game relocates the trellis and opens the timber stair landing.
+West of Jones, the snow steps and switchback at 126 Macondray
+interpret the hillside grade. The garden walk at 936 Green and
+the west stair at 940 follow the 1987 district nomination, the
+parcel limits and the 2023 survey. These are private approaches.
+Landing widths, hidden doors, markers and railings are illustrated.
+https://npgallery.nps.gov/GetAsset/9987094d-30e8-40b0-ac9e-4c8a1701d1b4#page=10
 Lyon Street, Vermont Street and the Filbert Steps have illustrated
 railings, gardens and openings for the skier.
 https://www.sfstairways.com/stairways/macondray-lane-taylor-street-to-jones-street/
 https://www.sfstairways.com/stairways/vermont-street-south-of-20th-street-east-side/
 Individual site records in neighborhoods.html credit the buildings,
 parks and public passages added on these and the other modeled blocks.
+
+Las Casitas · 717–731 Bay Street
+The real hillside tram and garden serve the residents of Las
+Casitas. The game opens the gate for a winter ride. Board at any
+of the four landings. The lower two send you to the top and the
+upper two to Bay Street. The stair slopes, rails, car details,
+sunburst and lighting are illustrated. The upper landing and the
+flanking stairs follow the 2023 photograph and the USGS survey.
+https://www.pacificng.com/w/index.php?title=Las_Casitas_Railway
+https://commons.wikimedia.org/wiki/File:Las_Casitas_funicular,_San_Francisco,_July_2023.JPG
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Leavenworth garden court · 2142–2156 Leavenworth Street
+The private walk rises between two pairs of garages. The 2023
+survey shows two flights, a raised landing and a roof across
+the back. The game lengthens the flights for skiing. The doors,
+hedges, sconces and snow are illustrated. The arched sash and
+balconies follow the May 2022 street view.
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://rapideditor.org/edit#map=19/37.801004/-122.417768&photo_overlay=streetside&photo=streetside/1356938122
+
+Michelangelo Playground · 1055 Greenwich Street
+The entrance, garden walk, lawn and half court follow San Francisco
+Recreation and Parks' 2025 functional areas and 2023 USGS returns.
+Nathan Falstreau's 2016 photographs for Hoodline show the garden,
+red play tubes and climbing frame. One larger red chute, a wider
+deck and a longer ramp let riders use the play structure. The game
+levels the court above the uneven terrain and sets the picnic table
+behind the restroom. Plantings, signs, lamps and snow depths are
+illustrated. The community garden beside the walk has assigned plots.
+https://data.sf.gov/resource/38b7-6db3.json?property_name=Michelangelo%20Playground
+https://sfrecpark.org/Facilities/Facility/Details/Michelangelo-Playground-257
+https://www.sfrecpark.org/Facilities/Facility/Details/Michaelangelo-Community-Garden-310
+https://hoodline.com/2016/05/russian-hill-s-michelangelo-playground-to-be-repaved-this-spring/
+https://parkmagnet.com/united-states/california/san-francisco/michelangelo-playground
 
 Capp Street and South Van Ness Avenue
 606 Capp Street is a separate solid in the gap between two surveyed
