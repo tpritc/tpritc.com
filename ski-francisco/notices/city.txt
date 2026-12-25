@@ -179,6 +179,38 @@ https://cablecarmuseum.org/museum.html
 https://cablecarmuseum.org/archive/Histcars/Histcars.html
 https://cablecarmuseum.org/archive/Tour/
 
+Sutro Heights
+National Park Service plans and photographs, the 2023 USGS survey
+and mapped paths locate the stone parapet, rock garden, stairways,
+wellhouse, coastal-defense remains and garden ornaments. The two
+lions at Point Lobos are original stylizations after Edwin Landseer's
+1867 sculpture. The terrace and coping are higher in snow. The steps
+are wider and smoother, and the west stair descends diagonally to the
+loop above the Cliff House. The winter grades, exposed masonry,
+station details, signs and planting are estimates.
+https://www.nps.gov/goga/learn/historyculture/vestiges-sutro-heights.htm
+https://www.nps.gov/goga/learn/historyculture/upload/Sutro-Historic-District-CLR-1993.pdf#page=76
+https://irma.nps.gov/DataStore/FileSource/Get/2186801?filename=GOGA_Sutro_Historic_District_CLI.pdf#page=64
+https://historicengland.org.uk/listing/the-list/list-entry/1276052
+https://www.tclf.org/landscapes/sutro-heights-park
+https://data.sf.gov/resource/acdm-wktn.json?block_num=1484&active=true
+https://www.openstreetmap.org/way/1378438808
+https://www.openstreetmap.org/way/160025748
+https://www.openstreetmap.org/way/330997838
+
+Francisco Park
+The park occupies the site of a brick-lined reservoir built in 1860.
+A winding walk descends about 11 metres from the plaza past Pepi’s Park
+to Bay Street. The lower terraces follow the municipal park plans and
+2023 USGS elevations. The winter boardwalk bends around two trees.
+Planting, lettering and skiable approaches are illustrations.
+https://franciscopark.org/wp-content/uploads/2022/06/2022_06_30_FP-Brochure_pd_RGB_MedRes.pdf
+https://franciscopark.org/visit/
+https://franciscopark.org/construction/
+https://data.sf.gov/resource/38b7-6db3.json?property_id=153
+https://bfsla.com/project/francisco-park/
+https://www.prioritygraphics.com/signage-projects/francisco-park/
+
 Ferry Building
 Roof pitches, canopy heights and the three raised skylights follow the
 2023 USGS survey. The Port's ground and second floor plans and elevations
@@ -190,6 +222,59 @@ Winter grades, shop widths and lighting are approximate.
 https://www.sfport.com/media/9505/download#page=23
 https://www.ferrybuildingmarketplace.com/map/
 https://bcvarch.com/projects/commercial-community/case-studies-commercial/case-study-the-ferry-building-marketplace/
+
+Hyde Street Pier and Fish Alley
+Hyde Street Pier shows the historic exhibits and ships before the
+renovation closure. The ticket gate opens onto the Alma gangway and
+the slip of Eureka, the double-ended steam ferry. The vehicle lanes
+lead past an illustrated car exhibit to the stairs at each end. The
+three vehicles, steps, lighting, barriers and boarding grades are
+original winter interpretations. The small pilothouse represents a
+former exhibit, probably from the Sea Fox.
+The covered entries, lagoon terrace and unloading sheds at Scoma’s
+follow Port records, public views and the 2023 survey. The moored
+boats are illustrations. The commercial floats have a separate gate.
+https://www.nps.gov/safr/planyourvisit/basicinfo.htm
+https://www.nps.gov/safr/learn/historyculture/eureka.htm
+https://www.loc.gov/pictures/item/ca1504/
+https://www.nps.gov/npgallery/GetAsset/0424ef40-42e5-4638-8175-bba52839373e
+https://photos.wikimapia.org/p/00/08/04/93/51_big.jpg
+https://www.marinmommies.com/explore-bay-areas-maritime-history-hyde-street-pier
+https://www.sf.gov/sites/default/files/2024-09/item_3d._lbr-2017-18-043_scomas.pdf
+
+Fisherman’s Wharf
+Pier 45 retains Sheds A, B and D. A cross-drive opens toward the site
+of Shed C, lost in the 2020 fire. The retired Pier 43 rail slip has a
+guard behind the arch. On Taylor Street the former Alioto’s site opens
+onto the harbor as it did in September 2026. Stair and deck elevations,
+furniture, stall counters, lights and signs are illustrations.
+Port leases L-7500 and L-7498 locate the former Tarantino’s frontage
+at 206 Jefferson and the Grotto at 2847–2851 Taylor. Local signs name
+historic tenants. The Taylor Street address range 2829–2835 opens
+at the plaza. The Port lease for 2890 Taylor identifies the octagon.
+https://www.sfport.com/media/8592/download#page=2
+https://www.sfport.com/files/2022-12/EmbarcaderoRegisterNominationSec7.pdf
+https://www.sfport.com/about/news/mayor-lurie-unveils-aliotos-plaza-fishermans-wharf-bringing-vibrant-new-public-space
+https://www.sitelaburbanstudio.com/fishermans-wharf-plaza
+https://thefrisc.com/wp-content/uploads/2024/07/2024-06-05-CONTRACT_WARRANTY-COMPLAINT-TRANSACTION-ID-210082433-FILED-BY-PLAINTIFF-HERRINGBONE-TAVERN-INC.pdf#page=5
+https://www.sfport.com/sites/default/files/Commission/Documents/Item%2012C%20Chowder%20Hut%20lease%20extension%20info.pdf#page=2
+
+Pier 39
+The two levels, crossing points and bays follow the pier directories,
+the Aquarium access plan and 2023 USGS roof and deck returns. The wharf
+sits about one metre below the central boardwalk in the survey. Winter
+stairs are longer and some galleries wider to make the climbs and turns
+rideable. The Aquarium bridge leads to the closed gift-shop door.
+The piano at the mid-pier stair is inspired by Remo Saraceni’s
+interactive Musical Stairs. Its 29 treads play a synthesized scale.
+The keys, signage, lighting and shop details are original illustrations.
+The address 1664 The Embarcadero covers the complex. Its view faces
+the sign at the main entrance.
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=9900039&active=true
+https://www.pier39.com/pier-39-map/
+https://www.pier39.com/wp-content/uploads/2025/05/P39-2402-PIER-Map-for-Website-MR1.pdf
+https://www.aquariumofthebay.org/wp-content/uploads/exterior-elevator-detour.pdf
+https://www.pier39.com/attraction/musical-stairs/
 
 Alcatraz Island
 Original geometry and lettering follow public-domain National Park Service
