@@ -198,6 +198,20 @@ https://www.openstreetmap.org/way/1378438808
 https://www.openstreetmap.org/way/160025748
 https://www.openstreetmap.org/way/330997838
 
+Alta Plaza Park
+Four flights rise from Clay Street through the terraced south gardens.
+The layout follows the Recreation and Park Department facility map,
+Cate Bainton’s 2008 Historic American Landscapes Survey, OpenStreetMap
+walks, park photographs and the 2023 USGS elevations. Snow spreads
+each rise across the adjoining landings. The grooming on the north
+crest, furled court nets, open gates, signs and lighting are winter
+interpretations. The illustrated play area includes a slide, a rope
+dome, swings and twin towers. Its reopening date is uncertain.
+https://sfrecpark.org/facilities/facility/details/altaplazapark-147
+https://recpark.sf.gov/DocumentCenter/View/1515/Taskforce-Report-PDF#page=2
+https://data.sf.gov/resource/38b7-6db3.json?property_name=Alta%20Plaza%20Park
+https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca3600/ca3613/data/ca3613data.pdf#page=2
+
 Francisco Park
 The park occupies the site of a brick-lined reservoir built in 1860.
 A winding walk descends about 11 metres from the plaza past Pepi’s Park
