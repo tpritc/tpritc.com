@@ -1096,6 +1096,38 @@ slope, display, equipment placement and lighting are winter adaptations.
 https://lineacaffe.com/visit-us/
 https://dailycoffeenews.com/2019/08/28/linea-caffe-follows-a-winding-path-to-new-san-francisco-roastery/
 
+San Francisco Botanical Garden · Bookstore
+The raised deck, steps and handrails follow the 2024 park project. The
+canopy and planting follow the installer’s photographs. Ramp alignment,
+deck dimensions, shelf display, sign and snow surface are illustrated.
+https://recpark.sf.gov/m/newsflash/home/detail/1933
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202312062053
+https://florafelt.com/blog/living-bookstore-at-the-san-francisco-botanical-garden
+
+Goldman Tennis Center · Taube Family Clubhouse
+The 2018 city plan places the main lobby between the public approach
+and the courts. The board-formed concrete, glass and timber details
+follow the architect’s photographs. The survey supplies the pitched roof.
+The open doors, reception counter, lights and ski passage are winter
+interpretations.
+https://sfrecpark.org/DocumentCenter/View/8043/GGPTC-Clubhouse-Planpdf
+https://ehdd.com/project/golden-gate-park-tennis-center/
+
+Sixth & Bryant · Ski SoMa
+The permitted 14 × 48 ft advertising board stands above the parking
+lot at 504 Sixth. The walk and the board follow the two surveyed
+heights. The lights, support and winter poster are illustrated.
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200510115200
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200902182327
+
+Former Gilbert Street · Paired stairs
+The flanking porches at 49–61 Jeff Adachi Way and the parking canopy
+off Harriet follow the exterior photographs. The tread spacing,
+snowbanks, headroom and winter access are estimates. The structural
+models use the existing roof slopes above the openings.
+https://sfpropertyphotos.s3.amazonaws.com/3779060A_I00030625_BOX%2011%20BUNDLE%201220_49-53%20GILBERT%20ST.pdf
+https://rapideditor.org/edit#map=19/37.774949/-122.402243&photo_overlay=streetside&photo=streetside/1356838345
+
 The riders, buildings, landmarks, plants, animals, vehicles, cloud and
 water textures, sound synthesis and game artwork are original models
 and illustrations made for this release. Place and business names are
