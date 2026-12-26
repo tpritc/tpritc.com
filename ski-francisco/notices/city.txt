@@ -229,6 +229,38 @@ https://sfrecpark.org/facilities/facility/details/Lafayette-Park-182
 https://sfrecpark.org/DocumentCenter/View/1399/Historic-Resource-Evaluation-PDF#page=2
 https://data.sf.gov/resource/38b7-6db3.json?property_name=Lafayette%20Park
 
+Willie Woo Woo Wong Playground · Chinatown
+The lower walk connects Waverly Place to the play yard through the
+clubhouse. The two upper crossings wrap around the light well between
+the rooftop tennis court and the basketball court. The 2023 laser
+survey locates both decks and the restored pagoda above the steps to
+Hang Ah Alley. City park plans and photographs by Bruce Damonte for
+JENSEN Architects and CMG Landscape Architecture inform the elevations.
+The open clubhouse doors, furled net, wider walk, longer stair and
+snow-covered hillside chute make these routes rideable. The dragon arch,
+phoenix, bridge mural and tiles are original winter artwork. The smaller slide is
+illustrated. 830 and 850 Sacramento both lead to the Waverly entrance.
+https://recpark.sf.gov/1175/Willie-Woo-Woo-Wong-Playground-Improveme
+https://data.sf.gov/resource/38b7-6db3.json?property_id=139
+https://data.sf.gov/resource/gtr9-ntp6.json?property_id=139
+https://jensen-architects.com/work/willie-woo-woo-wong-playground-full-page/
+https://www.cmgsite.com/places/willie-woo-woo-wong-playground/
+https://sfrecpark.org/ImageRepository/Document?documentId=15464
+
+South Park
+The curving seats and climbing net follow Fletcher Studio's design for
+the 2017 park. 100 South Park opens beside the west arch. Steer left
+under the net to reach the north opening. The snow surface, clearance,
+winter colors and sizes of the steel hoops are illustrations.
+The closed gate at 141 faces the park. Its placement and height are
+estimated from May 2022 street imagery. 136 opens on the street
+beside the screened lot.
+https://sfrecpark.org/facilities/facility/details/South-Park-206
+https://www.fletcher.studio/southpark
+https://data.sf.gov/resource/acdm-wktn.json?blklot=3775103
+https://rapideditor.org/edit#map=19/37.781152/-122.394287&photo_overlay=streetside&photo=streetside/1356878275
+https://rapideditor.org/edit#map=19/37.781379/-122.394519&photo_overlay=streetside&photo=streetside/1356878503
+
 Esprit Park · Dogpatch
 Fletcher Studio designed the renovation with San Francisco Recreation
 and Parks, UCSF and the Dogpatch & NW Potrero Hill Green Benefit
@@ -1148,6 +1180,29 @@ snowbanks, headroom and winter access are estimates. The structural
 models use the existing roof slopes above the openings.
 https://sfpropertyphotos.s3.amazonaws.com/3779060A_I00030625_BOX%2011%20BUNDLE%201220_49-53%20GILBERT%20ST.pdf
 https://rapideditor.org/edit#map=19/37.774949/-122.402243&photo_overlay=streetside&photo=streetside/1356838345
+
+Dolores and Cumberland · 635 Dolores Street
+SF Planning identifies the 1908 cottage separately from 96–98 Cumberland.
+The 2023 survey shows a small hipped roof in the gap between the mapped
+houses. The cottage has its own street view. The two gables, front door
+and groups of three windows follow the April 2022 exterior. The rear wall,
+trim, lighting and length of the snow-covered steps are estimates.
+https://default.sfplanning.org/Preservation/imn_survey/Inner_Mission_North_Boulevards_and_Alleys_Reconstruction_Historic_District_Record.pdf#page=10
+https://rapideditor.org/edit#map=19/37.759354/-122.425824&photo_overlay=streetside&photo=streetside/1356835870
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Silverview Terrace · Newhall gates
+Two pairs of trellis piers mark the Bayview Circle approaches. The
+open gate and stair to Whitecliff depict winter access to shared
+private grounds. Wall heights, planting and the stair alignment are
+estimates. A 2005 permit uses 1700 Newhall for common-area work.
+The game places that address at the northern entrance. The identity
+of the stair in the permit is uncertain.
+https://sfplanninggis.org/BlockBooks/AssessorBlock5335.pdf#page=2
+https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200506155145
+https://rapideditor.org/edit#map=19/37.733438/-122.394255&photo_overlay=streetside&photo=streetside/1356810663
+https://rapideditor.org/edit#map=19/37.733143/-122.394517&photo_overlay=streetside&photo=streetside/1356810668
+https://rapideditor.org/edit#map=19/37.732967/-122.394678&photo_overlay=streetside&photo=streetside/1356810671
 
 The riders, buildings, landmarks, plants, animals, vehicles, cloud and
 water textures, sound synthesis and game artwork are original models
