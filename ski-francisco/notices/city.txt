@@ -1204,6 +1204,140 @@ https://rapideditor.org/edit#map=19/37.733438/-122.394255&photo_overlay=streetsi
 https://rapideditor.org/edit#map=19/37.733143/-122.394517&photo_overlay=streetside&photo=streetside/1356810668
 https://rapideditor.org/edit#map=19/37.732967/-122.394678&photo_overlay=streetside&photo=streetside/1356810671
 
+M Ocean View · Stonestown and SF State
+The two station islands on 19th Avenue follow the 2023 USGS survey.
+We shifted them about 1.8 m west to center the platforms between the
+mapped tracks. The folds in each roof and the deck grades come from
+the survey. The south ramps, posts, guards, signs and screens draw on
+street photographs. Boarding lanes and handrails allow room for skis.
+
+At Stonestown a stationary outbound car rests on the sloping track.
+Siemens S200 dimensions and public photos guide the articulated body
+and cab. The two open middle doors, threshold plates, seats and aisle
+are adapted for winter play. The colors, route boards and lighting
+are illustrated. The markers lead to the platform ramps and car floor.
+https://www.sfmta.com/routes/m-ocean-view
+https://www.sfmta.com/stops/19th-ave-winston-dr-stonestown-17449
+https://www.sfmta.com/stops/19th-ave-holloway-ave-sf-state-17065
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://rapideditor.org/edit#map=19/37.727378/-122.475012&photo_overlay=streetside&photo=streetside/1357693282
+https://rapideditor.org/edit#map=19/37.721607/-122.475045&photo_overlay=streetside&photo=streetside/1357699786
+https://commons.wikimedia.org/wiki/File:Outbound_train_at_Stonestown_Galleria_station,_August_2022.jpg
+https://commons.wikimedia.org/wiki/File:Outbound_train_at_SF_State_station,_July_2023.JPG
+https://preview.thenewsmarket.com/Previews/SIMS/DocumentAssets/346338.pdf#page=2
+
+Lowell High School · Track and tennis courts
+The playing fields, bleachers, nets, markings and school approaches
+follow the campus layout, aerial imagery and survey. Snow depth,
+boarding stairs, colors and winter access are interpretations.
+https://www.sfusd.edu/school/lowell-high-school/details
+https://www.sfusd.edu/school/lakeshore-alternative-elementary-school/details
+https://www.arcgis.com/apps/mapviewer/index.html?basemap=Imagery&center=-122.482833,37.728485&level=20
+
+Harding Road · Clubhouse, boathouse and Lake Merced docks
+At 99 Harding the numbered approach faces the gabled entry. The
+course view overlooks the Cypress Grill. Roof slopes, the paired vents
+and the covered walks draw on the survey and public photographs. The
+forecourt sign, carts, shop windows and finishes are interpretations.
+https://tpc.com/hardingpark/clubhouse/
+https://tpc.com/hardingpark/contact-directions/
+https://www.golfpass.com/travel-advisor/galleries/tpc-harding-park-lives-in-an-exclusive-golf-neighborhood-in-san-francisco
+
+From 1 Harding the covered walk leads around the meeting room to the
+lakeside terrace. Three South Lake floats sit below it. Across Harding
+Road the North Lake gangway leads to the long dock. The positions and
+grades follow survey returns and the city dock project. We widened
+the terrace and gangways. The lower doors, rail lights and boats are
+illustrated. Banks of snow lead onto the floats from the ice.
+The original dragon boats recall the demonstration at the 2021 opening.
+https://recpark.sf.gov/663/Lake-Merced-Boathouse
+https://recpark.sf.gov/1546/Lake-Merced-Boat-Dock-Replacement-Projec
+https://sfrecpark.org/m/newsflash/Archive/Item/615?arcId=576
+https://www.billwilsonphotos.com/archives/2021/2021-11-13LakeMercedDock.pdf#page=18
+https://rapideditor.org/edit#map=19/37.725887/-122.499205&photo_overlay=streetside&photo=streetside/517783345
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Lake Merced · Trail and recreation buildings
+The game opens both shutters of the cart barn near Harding Park's first
+tee. The shell follows the survey and photographs of the membrane roof.
+The vehicles, trusses and ski passage are winter interpretations.
+https://www.sprung.com/projects/harding-park-cart-barn/
+
+The Pomeroy Center at 207 Skyline faces the court off Zoo Road. The
+low colonnade, garden, play counter, gym skylight and separate Herbst
+ramp draw on the center's floor plan and photographs. Passages are
+adapted for skiing. Openings and finishes on the screened sides are
+estimates.
+https://www.prrcsf.org/s/Updated-map-of-pomeroy-for-rentals.pdf
+https://www.prrcsf.org/rentals
+
+The search for 520 John Muir leads to the Lake Merced West gate.
+Eight outlines are part of the open ground cleared in April 2025.
+The neighboring 700 John Muir approach faces its own gate. Both gates
+are closed in this illustration. Their dimensions and number plates
+are estimates based on the entrances visible from the public trail.
+https://commissions.sfplanning.org/hpcpackets/2019-014146ENV.pdf#page=37
+https://www.sfpuc.gov/sites/default/files/Water/WR-AR-2025.pdf#page=25
+https://recpark.sf.gov/DocumentCenter/View/30040/FINAL-Lake-Merced-West-RFP-Pre-Bid-Presentation_2026
+https://www.sfpuc.gov/sites/default/files/about-us/commission/Resolution_Log-2018.pdf#page=30
+https://rapideditor.org/edit#map=19/37.716195/-122.495599&photo_overlay=streetside&photo=streetside/1357629525
+https://rapideditor.org/edit#map=19/37.718304/-122.499542&photo_overlay=streetside&photo=streetside/1357629471
+
+991 Lake Merced Boulevard opens on the public trail near Brotherhood
+Way. The yard's number serves the whole property. Gate position,
+height and sign are illustrated.
+https://files.sfplanning.org/documents/environmental/2023-005928ENV_FMND_WPEFWS.pdf#page=22
+https://rapideditor.org/edit#map=19/37.715799/-122.485289&photo_overlay=streetside&photo=streetside/1355916108
+
+Parkmerced · Garden walks
+Enter under the tall columns on Vidal Drive, cross the lawn and turn
+right for Arballo. The gabled entrance opposite leads across two more
+courts to Rivas. The drive between them runs from Garces to Vidal.
+Each court follows the mapped wings, porch roofs and aerial views of
+the gardens. The hedge shapes, packed walks, stair clearances, porch
+spacing and lamps are illustrated. Some door locations are inferred
+from the street sequence. Several numbers share a public approach.
+The guide identifies those groups and links each wing to its sources.
+https://sfplanning.org/project/parkmerced
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200611167881
+https://data.sf.gov/resource/ftty-kx6y.json?permit_number=EW201906281847
+https://rapideditor.org/edit#map=19/37.715720/-122.483321&photo_overlay=streetside&photo=streetside/1357695984
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+North of Garces, four gates lead to paired greens. The cross-lane
+at the head of the Gonzalez drive is open in the aerial and survey
+views. We cut it through the older map outline. On the south side
+of Vidal, the two low garages follow the pitched roofs and the
+curved retaining wall. Snow joins the western terrace to the lower
+roof through a gap in the guard. We adapted these crossings and
+the lantern stairs for play. Brake before the tight turns.
+https://sfplanninggis.org/blockbooks/AssessorBlock7333.pdf
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200611167878
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200611167870
+
+SF State · Main Quad and student center
+Two sloping outdoor theaters crown the César Chávez Student Center at
+1650 Holloway. From the east aisle, descend to the landing, turn left
+and make two right turns to reach the stairs above Malcolm X Plaza.
+The shape and grades follow university photographs and the 2023 USGS
+survey. Packed snow joins the aisles, seats and stairs. The banners,
+colored panels, lighting and club tables are original winter details.
+1600 Holloway leads to the Administration Building across the quad.
+https://asi.sfsu.edu/contact-us
+https://diva.sfsu.edu/collections/ata/bundles/240071
+https://diva.sfsu.edu/collections/ata/bundles/240108
+https://www.sfsu.edu/student-experience/our-san-francisco-campus/campus-maps-directions
+
+SF State · Garden of Remembrance
+Ruth Asawa, Isao Ogura and Shigeru Namba designed this memorial to
+people of Japanese ancestry forcibly removed from their homes and
+incarcerated during World War II, among them 19 SF State students.
+Ten stones stand for ten camps. The waterfall expresses the resilience
+of the community. The shape and spacing of the stones, the water
+and the winter path from Fine Arts are illustrated.
+https://www.sfsu.edu/departments/fine-arts-gallery/garden-remembrance
+https://ruthasawa.com/garden-of-remembrance-sf-state-2000-2002/
+
 The riders, buildings, landmarks, plants, animals, vehicles, cloud and
 water textures, sound synthesis and game artwork are original models
 and illustrations made for this release. Place and business names are
