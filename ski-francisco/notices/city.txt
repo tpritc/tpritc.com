@@ -2518,3 +2518,69 @@ https://www.dbarchitect.com/projects/hunters-view-phase-iii
 https://mindesignco.com/project/hunters-view-2/
 https://www.fletcher.studio/blog/2024/11/18/hunters-view-drive
 https://www.specplay.com/hunters-view
+
+Northridge Cooperative Homes
+
+Start at 1 Ardath Court to see the management office
+and the stepped row beside it. Across the hill on
+Westbrook Court, paired entrances open onto a shared
+landing. To reach the lower walk from 31–43 Ardath,
+turn around the street tree at the foot of the steps.
+
+From Ingalls, Harbor Road climbs between eight
+stepped rows. The walk to 227 shares the lower hall
+in Building 6. Between the stairs at 200 Harbor,
+there is a view across the bay.
+
+Search for Hudson Avenue and Marist Court. On the
+road map their short residential spurs are labeled
+Hudson Court and Marist Street. Either spelling
+finds the homes on these spurs. Each Marist stair
+turns back to an upper landing. Its four numbers
+share the view from the street. Their order along
+the row is inferred from the building range and the
+positions of the stairs and garages.
+
+Two short flights lead from Bertha Lane to a lower
+walk behind Building 17. The game calls this Lower
+Bertha Walk. It reaches 42–48 in Building 16A and
+74–80 in Building 16B. The approach stays on the
+shared exterior walk. The stairways, porch roofs
+and lower level follow the aerial and laser surveys.
+Positions of the doors along these terraces are
+estimates. Farther uphill, a turning flight of
+steps connects Ardath Court and Bertha Lane.
+
+All four rides can reach the foot of each stair.
+Build speed for the uphill return on skis. The five
+shared flights at 5, 20, 25, 60 and 85 Hudson
+have too little clearance between the rails for a
+snowmobile.
+
+Number ranges follow the completed 2008 address
+corrections on lot 4712/008. Each address leads to
+an exterior approach. Several numbers may share a
+landing. The game lights the number boards to help
+riders find them after dark. Individual door order,
+hidden roof details, step dimensions and the depth
+of snow are estimates.
+
+Cooperative directory and exterior photographs
+https://www.northridgecoop.net/contact.html
+https://www.northridgecoop.net/tour.html
+
+San Francisco numbering and office records
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200806255343
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200902242765
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200906231040
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089196
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089174
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089169
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089175
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089184
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089185
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089186
+
+2024 aerial and 2023 elevation survey
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
