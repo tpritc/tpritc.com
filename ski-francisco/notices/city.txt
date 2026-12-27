@@ -1539,3 +1539,224 @@ water textures, sound synthesis and game artwork are original models
 and illustrations made for this release. Place and business names are
 geographical references. Font and package credits appear in fonts.txt and
 modules.md.
+
+San Francisco Zoo & Gardens
+
+Look for the wooden sign at Sloat and 47th. The ticket tower and
+red gates lead into the Entry Village. Across the lot, three carved
+stone openings survive from Fleishhacker Pool. The 2012 permit for
+2995 Sloat describes emergency demolition of its bathhouse. This
+search opens the historical site. City records also use the number
+for the zoo pump station. The 1997 zoo plan uses 2701 Sloat for the park.
+The game takes visitors to the shared ticket counter. 1 Zoo Road
+faces the closed administration and deliveries gate.
+
+2501, 2785 and 2795 Sloat share the park parcel. Older permits
+refer to utilities. Their searches use the Sloat driveway. The
+individual sites remain uncertain. A small outline beside the
+shop is open paving and tree cover in three NAIP surveys.
+
+Board Little Puffer by the shelter. Two laps from the engineer's
+seat pass the barn, the old sea lion pool, the grottos and Lower
+Lake. Three level crossings have moving arms. The 22-inch gauge
+follows OpenStreetMap. The curve is eased through the branched
+trees and the barn, and the ballast lifts the line above the snow.
+The locomotive, coach layout, signals, timing and lights are
+illustrations. The zoo names the adjoining Terrace Café the
+Station Café.
+
+The 2023 laser survey guides the pitched roofs, grotto ridges
+and the shelter by the pool at Grizzly Gulch. The horse program
+photographs its public gate across from the camels. Door and gate
+positions, animal poses, counts, fencing and winter conditions
+are artistic estimates.
+
+https://www.sfzoo.org/contact/
+https://www.sfzoo.org/wp-content/uploads/2026/09/VisitorGuide-3-2026.pdf
+https://www.sfzoo.org/wp-content/uploads/2026/10/Sensory-Guide.pdf#page=15
+https://www.sfzoo.org/about-the-zoo/history/
+https://www.sfzoo.org/dining-shopping/
+https://www.sfzoo.org/animals-exhibits/habitats/
+https://www.sfzoo.org/animals-exhibits/a-to-z/american-white-pelican/
+https://www.bradyriding.org/sfzoo-partnership
+https://www.ca-arch.com/sf-zoo-grizzly-bear-exhibit
+https://www.spn.usace.army.mil/Portals/68/docs/Environmental/Ocean_Beach_EA_DEC2020.pdf#page=194
+https://www.sfgate.com/news/article/Little-old-train-3073399.php
+https://www.sfgate.com/entertainment/article/engineer-on-s-f-zoo-train-living-his-dream-2388857.php
+https://www.openstreetmap.org/way/55953308
+https://www.openstreetmap.org/way/382835230
+https://www.openstreetmap.org/way/61013246
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7281006
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201212075756
+https://documents.coastal.ca.gov/reports/2008/11/W3-11-2008.pdf#page=4
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202009154193
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9922098
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9605518
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9605517
+https://rapideditor.org/edit#map=19/37.730385/-122.502818&photo_overlay=streetside&photo=streetside/787943035
+https://rapideditor.org/edit#map=19/37.735365/-122.505591&photo_overlay=streetside&photo=streetside/1357800890
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712220_ne_10_060_20240529
+
+Zoo playfield and Australian Walkabout
+
+At the 1921 Eugene Friend Dentzel Carousel, enter the folding
+doors to circle the red rail, or take two turns in a chariot.
+The National Carousel Association lists 24 jumping horses, 12
+standers, 16 other animals and two chariots. The game uses
+original carvings in three rows. Figure order, the pavilion
+interior and ride timing are interpretations.
+
+The laser survey locates the playfield branches, platforms,
+Wildlife Theater benches, snack kiosk and arches in the Polar
+Zone. The slides are longer and wider to carry all four rides.
+A covered chute replaces a tight spiral. Take the teal slope
+in reverse to reach the upper platform. A wider aisle divides
+the theater benches. The zoo's learning plaza is open paving.
+The game represents a few animals there in low relief.
+The two small adjoining roofs just west of Playfield Lawn
+follow the survey. Their use and public entrances are uncertain.
+
+From the ice arches, head east around the trees and through
+Koala Crossing toward the tram road. The covered path follows
+the mapped passage. Grading, viewing bays, benches, play mats,
+lighting, signs and positions of the koalas are estimates.
+The Outback Trail curves along a kangaroo yard. The game shifts
+the rail uphill for clearance. The long roof forms part of the
+western boundary. Its purpose is uncertain. The animals and
+rock outcrops are illustrations.
+
+https://www.sfzoo.org/visit-the-zoo/rides-attractions/
+https://carousels.org/USACensus/census.pl?Map=Y&NCANo=18
+https://www.sfzoo.org/gardens/
+https://www.sfzoo.org/animals-exhibits/a-to-z/koala/
+https://www.sfzoo.org/animals-exhibits/habitats/
+https://www.openstreetmap.org/way/55953135
+https://www.openstreetmap.org/way/382822568
+https://www.sfzoo.org/wp-content/uploads/2026/09/SFZ-Catering-Venue-2024.pdf#page=4
+https://www.sfzoo.org/plan-your-event/venues/
+https://sfbayca.com/2015/06/06/sf-zoo-debuts-sculpture-learning-plaza/
+https://www.openstreetmap.org/way/28941875
+https://www.openstreetmap.org/way/382842613
+https://www.openstreetmap.org/node/3860199126
+https://media.api.sf.gov/documents/Mothers_Building_Slide_Deck_.pdf#page=14
+https://www.510families.com/wp-content/uploads/2014/11/elinor-friend-playground.jpg
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Sloat Boulevard at Ocean Beach
+
+Follow the beach path around the existing restroom. In the game a
+drift just north of the lot lets you climb the steep sandbank
+from the surf. Search for Sloat Drift to start at its crest.
+Snow depth, the return slope and sheltered doors are estimates.
+The game follows the existing shoreline and zoo entrance.
+The city's winter 2026 update describes plans for a new path
+along the Great Highway Extension and a replacement restroom.
+
+2814 Great Highway faces the Westside gate. Jet Martinez painted
+Fog Lilies on the adjoining electrical building. Mary Fuller
+McChesney's Earth, Air, Sea occupies a planter on Sloat. The
+game uses original callas and three small stone animals. The
+planter sits closer to the wall to leave room on the sidewalk.
+Door locations, fence lines, lighting and roof details are estimates.
+Trees screen a small service building. Only its roof is measured.
+Two gables face 43rd Avenue. Their use is uncertain.
+
+https://www.sfrecpark.org/1172/Ocean-Beach-Climate-Adaptation-Project
+https://www.sfpuc.gov/construction-contracts/construction-projects/oceanbeach
+https://www.sfpuc.gov/sites/default/files/documents/WestsidePumpStationReliabilityImprovementsProject_Factsheet_2025-08-19.pdf#page=1
+https://media.api.sf.gov/documents/Westside_Pump_Station_Final_Design.pdf#page=11
+https://www.sfgov.org/arts/meeting/visual-arts-committee-december-21-2016-minutes
+https://www.openstreetmap.org/way/1385851832
+https://www.openstreetmap.org/way/287906144
+https://data.sf.gov/resource/3mea-di5p.json?eas_baseid=491872
+
+Family Farm and Mothers Building
+
+From the carousel, follow the playfield to the farm loop. One
+branch passes the Insect Zoo and prairie dog colony. Another
+climbs the memorial stair to the five arches and mosaic panels.
+The Mothers Building is closed. In the game you can cross the
+porch and ski back down to the plaza. The mosaics, animal groups
+and pen layouts are original interpretations. The survey shows
+two low ranges by the Koret Center. Their identification as
+aviaries is tentative. Doors, colors and snow slopes are estimates.
+
+https://sfplanninggis.org/docs/landmarks_and_districts/LM304.pdf#page=45
+https://media.api.sf.gov/documents/050126_Performance_and_Management_Audit_of_San_Francisco_Zoo.pdf#page=97
+https://www.sfzoo.org/wp-content/uploads/2026/09/ARC-Animal-Stories-002.pdf
+https://www.sfzoo.org/animals-exhibits/a-to-z/black-tailed-prairie-dog/
+https://www.openstreetmap.org/way/382772114
+https://www.openstreetmap.org/way/55953449
+
+African Savanna
+
+From the gift shop, follow the rail above the Donga opposite the
+giraffe lodge. Ski through the stone arch. The Acacia entrance
+leads through the African Aviary to the Gorilla Preserve loop.
+The game holds the aviary gates open and lifts their gables to
+clear the snow. At the preserve a rail crosses above the viewing
+glass to clear the sightline to the rock. The house doors and
+animal yards are closed.
+Animal groups, openings behind foliage, planting, winter grades
+and night lighting are interpretations. The bird species follow
+the zoo's listings.
+
+Behind the exhibits, the 2023 survey shows a narrow canopy, a
+flat roof with a lower south wing, and two objects on a pad.
+The game follows those heights. The pad shapes and their edges
+are approximate. Their use and permanence are uncertain.
+
+https://www.gyroscopeinc.com/sfzoo
+https://www.sfzoo.org/animals-exhibits/a-to-z/waldrapp-ibis/
+https://www.sfzoo.org/animals-exhibits/a-to-z/sacred-ibis/
+https://www.openstreetmap.org/way/382796792
+https://www.openstreetmap.org/way/55953826
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200111153278
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712220_ne_10_060_20200524
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712220_ne_10_060_20220519
+
+Lion House and Penguin Island
+
+Ski around the two-tier fountain and pass the three red portals
+of the Lion House. The old reflecting pool became Penguin Island.
+The opposite house has seven glazed roof ridges and twin doors
+marked Pachyderms. The porch placement is an estimate. All
+animal exhibits use original winter illustrations. The two lions
+reflect the 2026 population. In November the zoo announced plans
+to move them. The house doors and animal yards are closed.
+Only the roof is measured on the small outline behind the
+South Lawn restrooms. Its use and appearance are uncertain.
+
+https://www.sfzoo.org/shrimp-beats-the-odds/
+https://www.sfzoo.org/animals-exhibits/a-to-z/snow-leopard/
+https://www.sfzoo.org/sf-zoos-last-african-lions-to-move-to-colorado-sanctuary/
+https://www.sfzoodocents.org/notebook/StudyGuides/ConservationCornerstudyguide.pdf
+https://www.openstreetmap.org/way/287908379
+
+Primate Discovery Center
+
+Look for the three curved glass roofs across the walk from
+the Leaping Lemur Café. The Madagascar Gallery starts on the
+covered path. The boardwalk rises beside Lemur Forest. You
+can ski beneath the Ape Skyway and circle the lake. The game
+shows the west garden as open ground. East of the old bird row,
+the snow follows the low returns beneath the trees. Any structure
+under those trees is uncertain. Animal poses, planting, barriers,
+covered entrances and winter grades are estimates.
+
+https://sfrecpark.org/DocumentCenter/View/21439/JtZooMin92123APPROVED
+https://www.sfzoo.org/animals-exhibits/a-to-z/ring-tailed-lemur/
+https://www.sfzoo.org/animals-exhibits/a-to-z/fosa/
+https://www.sfzoo.org/program/orangutan-caring-week/
+
+Education Center and Great Hall
+
+Follow the spur from Entry Village to the round court. Try the
+library gallery, the steps and the two ramps. Tall windows flank
+the stone chimney at the Great Hall. The architect's plan and
+photographs guide the two timber buildings. The number of
+steps, snow grades and roof details beneath trees are estimates.
+
+https://alameida.com/zoo-education-center/
+https://www.openstreetmap.org/way/382830808
+https://www.openstreetmap.org/way/55953455
