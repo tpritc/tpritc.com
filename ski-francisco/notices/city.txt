@@ -2391,3 +2391,130 @@ https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=16190
 https://rapideditor.org/edit#map=19/37.802371/-122.409089&photo_overlay=streetside&photo=streetside/1357013762
 https://rapideditor.org/edit#map=19/37.802421/-122.40872&photo_overlay=streetside&photo=streetside/1357013766
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Hunters View and Promontory Park
+
+Enter from the inside of the Fairfax bend at 1151.
+The garden steps descend toward the oval lawn. Paths
+connect the picnic terraces, playground and lookout
+facing downtown. 1190 and 1195 mark park land at the
+north bend. Snow covers the treads and paths.
+
+Park addresses, landscape design and development phases
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M298547
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M313747
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M313727
+https://glsarch.com/portfolio/hunters-view/
+https://huntersview.info/the-project/
+
+The homes on Acacia, Catalina, Ironwood and Middle Point
+step down the hillside. Shared gates face the public streets.
+54 and 80 Middle Point have approaches on the east wing.
+54 and 80 Ironwood face the other street. The numbering
+filings establish the streets and lots. Door order within
+each frontage, colors and concealed roof details are
+estimates. Lit plaques on the doors and closed gates
+show the number or range served by each game approach.
+
+https://www.ptarc.com/housing/hunters-view-block-5-6
+https://mithun.com/project/hunters-view-block-4/
+https://jsco.net/property/hunters-view-phase-i/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M339629
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M339630
+
+On the old curb map, one island spanned the public
+intersections on Catalina. The snow and sidewalk edges
+follow the four newer parcels. Sidewalk widths, corner
+radii and the winter stair runs are approximate.
+
+200 Acacia and 300 Catalina identify land. The approach
+to 300 stays on Fairfax. Former lot 009 uses this public
+corner too. Lot 004 uses the Ironwood corner. The registry
+places each old group at a shared point. Construction
+permits using 60 and 146 West Point were updated to
+1101 and 901 Fairfax, respectively.
+
+Street survey, assessor parcels and permit history
+https://data.sf.gov/resource/emxt-b6yg.json?objectid=2225
+https://data.sf.gov/d/ch9w-7kih
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4624
+https://sfplanninggis.org/blockbooks/AssessorBlock4624.pdf#page=2
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201001074368
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201001074378
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M298527
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M741528
+
+2023 elevation survey and May 2024 aerial
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+
+Ironwood Park and the Fairfax plaza
+
+To reach 188 West Point from Fairfax, continue south
+on the Ironwood spur. Bear right at the green and ski
+along the paved west walk. The south fence closes the
+end of the walk. From there the galleries face the park
+across the benches. The lawn, play spaces and gates
+follow the parcel map and aerial. The walk's width and
+alignment in the snow are estimates.
+
+188 identifies the privately owned park on lot 056.
+162 and 178 West Point are former street addresses.
+Their shared approach starts at the Fairfax spur.
+
+Park address, final parcel, lighting and project history
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M507427
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201504204029
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201702068672
+https://huntersview.info/the-project/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201307222389
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201307222390
+
+847 and 848 Fairfax lead to opposite gates. The dark
+residential gate at 901 faces the plaza. The glass door
+signed 901A serves the community hub. FranDelJA lists
+its Fairfax campus as Unit B at 901. Its corner lobby
+has a separate view. Projecting game signs identify
+both entrances from the plaza. The court and childcare
+gates stay closed. The order of obscured doors and
+the depth of the oculus above the plaza are estimates.
+
+https://www.dbarchitect.com/projects/847-848-fairfax-avenue
+https://www.dbarchitect.com/projects/901-fairfax-avenue
+https://acochran.com/work/901-fairfax-hunters-view-landscape-architecture/
+https://frandelja.org/locations/fairfax-campus/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M744353
+
+Hunters View Park and Memory Lane
+
+Enter the park at 101 Memory Lane, opposite the end
+of Fairfax. The panorama from the street shows 87 to
+the north and 111 to the south. For a closer view,
+look up either number. The promenade passes both
+lobbies and the play area on its way to the swings
+above the bay. The east edge and yards are enclosed.
+
+The former Hare, Wills, Middle Point and West Point
+addresses on lot 003 share the park entrance.
+201, 221 and 237 West Point share a view from
+Fairfax beside former lot 032. Their original
+registry positions are retained.
+
+Park address, completed building permits and demolition records
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202604239992
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201909121446
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201909121448
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201711154008
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201711154014
+
+Both buildings and this plaza postdate the 2023
+laser survey. The routes follow the modeled deck.
+Roof pitches, tread profiles, bay depths and winter
+path widths are estimates. Eleven earlier outlines
+cover land cleared for this development.
+
+Building and park designs
+https://www.dbarchitect.com/projects/hunters-view-phase-iii
+https://mindesignco.com/project/hunters-view-2/
+https://www.fletcher.studio/blog/2024/11/18/hunters-view-drive
+https://www.specplay.com/hunters-view
