@@ -2584,3 +2584,61 @@ https://data.sf.gov/resource/i98e-djp9.json?permit_number=200804089186
 2024 aerial and 2023 elevation survey
 https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Hilltop Park
+
+At the sundial, follow the upper path around the
+Great Lawn to The Dish. The two connected bowls
+have different depths. Build speed to carve up the
+far wall. If you roll back, brake and turn toward
+the low opening on the west to pole out. The south
+ramp returns to the two play circles near Newcomb.
+The cone and the uphill chutes can catch a runner.
+
+Search 2 Willie B Kennedy Drive for the paired
+restroom entries. The guide follows the park path
+around the bike racks to the apron beside the bowls.
+The parking side faces Garnett Terrace.
+
+The sundial's inclined blade and amphitheater, bowl
+profiles and paths follow the plans and survey.
+Concealed parts of the monument, surface finishes,
+snow depth and the rideable transitions are estimates.
+
+Park facilities, design and renovation
+https://sfrecpark.org/Facilities/Facility/Details/Hilltop-Park-172
+https://www.millercomp.com/hilltop-park
+https://www.tpl.org/blog/san-francisco-hilltop-park
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201505186570
+
+Restroom address and park lot
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M247206
+https://data.sf.gov/resource/acdm-wktn.json?blklot=4713013&active=true
+
+2024 aerial and 2023 elevation survey
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Hudson hillside
+
+1195 Hudson Avenue takes you to the KIPP school
+sign where Willie B Kennedy Drive meets the campus
+fence. Across the hill, 1250 LaSalle leads to the
+shared ramp below the Gloria R. Davis lettering.
+Bayview Senior Services lists its adult day health
+center here. The entrance along the ramp is estimated.
+
+From the gym end of the campus, the long stair
+descends to La Salle Avenue. The street offers an
+uphill return. The campus gates are closed in the
+game. The six screened outlines behind the street
+wings show the surveyed roofs.
+
+School and gym
+https://kippnorcal.org/school/kipp-san-francisco-collegiate-preparatory/
+https://www.sfusd.edu/school/balboa-high-school/athletics/travel-directory/school-gyms
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=589916
+
+Lower entrance
+https://www.bhpmss.org/adult-day-health-center
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=816170
