@@ -2111,3 +2111,119 @@ https://data.sf.gov/resource/wv5m-vpq2.json?block=4591B&closed_roll_year=2025
 USGS 2023, NAIP May 2024 and a tract view by Highnote360
 https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712222_nw_10_060_20240520
 https://www.highnote360.com/mariners-village-san-francisco/
+
+Alice Griffith, Bayview
+
+2500 Arelious Walker Drive is the signed corner lobby.
+Four entrances face Carroll, two face Donner and the narrow
+wing fronts Giants Drive. The Carroll door order, the first
+Giants threshold and obscured details are estimates.
+
+1111 Carroll Avenue identifies the privately owned lane that
+connects Carroll and Donner. The completed permit provides
+for public access. The winter guide follows this route along
+Giants Drive. Its width, snow cover and lighting are estimates.
+The raised residential courtyard is enclosed.
+
+City development list and 2018 landscape plan
+https://www.sf.gov/sites/default/files/2024-06/List%20of%20Developments%20-%20AOR%20XL.pdf#page=2
+https://www.millercomp.com/alice-griffith-block-1-phase-3
+San Francisco street addresses and lane permit
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M754352
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M754353
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201602290825
+
+The lobby at 2600 Arelious Walker Drive is near Egbert.
+1111 and 1121 Donner use the side entrances. Nine doorways
+on Giants Drive rise above the walk. The 71 Giants and both
+Egbert thresholds are inferred from the numbered filings
+and neighboring doors. Roof details follow the 2023 USGS
+survey. The approaches model the winter grades.
+
+San Francisco building completion and address filings
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201401166470
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M754367
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M628127
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M628129
+
+2700 Arelious Walker Drive has a level lobby. The nine
+Giants Drive doors from 111 through 191 step up from
+the street. Obscured numbers, including 1121 Egbert,
+are estimated from the city filings and door order.
+910 Fitzgerald faces a stair and 920 a long ramp.
+
+Operator and city address filings
+https://jsco.net/property/alice-griffith/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M754368
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M628130
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M628131
+
+At 2800 and 2802 Arelious Walker Drive, the two wings
+share a ramp outside the residential gate. The odd
+Fitzgerald Avenue numbers from 901 to 927 belong to
+the long wing at 2800. The recessed west door at 927
+and obscured plaques are inferred. Two low roofs in
+the parking court follow the survey. Their uses are unknown.
+
+OCII design approval and city address filings
+https://sfocii.org/sites/default/files/inline-files/2016027.pdf
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201608296272
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M808267
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M808287
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M808288
+
+Double Rock
+
+The former Alice Griffith homes stood west of Giants Drive.
+OCII records their demolition in 2019. Three street views
+face the cleared grounds. The gates stay closed in the game.
+
+The old Cameron Way, Nichols Way and Double Rock Street
+numbers share a registry point with 2525 Griffith and
+950 A Gilman. These 119 searches face the Griffith gate.
+6 Cameron has its own point by the Carroll Avenue bank.
+The 26 former Fitzgerald numbers from 1003 to 1069 face
+the Hawes gateway. All 146 identify land. Their individual
+entrances are unknown.
+
+Public street views and survey traces informed the fence
+line and surviving slabs. Ironwork, heights, lettering,
+setbacks, winter cover and lighting are estimates.
+
+OCII redevelopment report and housing map, October 2024
+https://sfocii.org/sites/default/files/2024-09/INFO%20MEMO_Alice%20Griffith%20Update_w%20Att.pdf#page=2
+https://media.api.sf.gov/documents/r0261-26.pdf
+City address and parcel maps and earlier canopy permits
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4884&active=true
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=777017
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200303139678
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200303139680
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200303139681
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200303139682
+Gates, USGS 2023 survey and USDA aerial of 20 May 2024
+https://rapideditor.org/edit#map=19/37.718235/-122.388134&photo_overlay=streetside&photo=streetside/1356813506
+https://rapideditor.org/edit#map=19/37.719917/-122.389439&photo_overlay=streetside&photo=streetside/1356975950
+https://rapideditor.org/edit#map=19/37.720525/-122.385514&photo_overlay=streetside&photo=streetside/1356813608
+https://www.openstreetmap.org/way/679250181
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+
+Gold Mine Drive, Diamond Heights
+
+Between 436 and 480 Gold Mine, twelve homes stand
+behind lower garage roofs with individual street gates.
+Two roof outlines cross neighboring lots. The game keeps
+each side with its house and leaves the courts open to
+the sky. Setbacks, obscured finishes and plaques are estimates.
+
+The parcel map and building permits call lot 012 number
+442. The assessor roll uses 444. Both searches face the
+same gate beside the timber garage door. Numbers 462 and
+464 on lot 017 share the red gate.
+
+San Francisco assessor block 7527 and address evidence
+https://sfplanninggis.org/blockbooks/AssessorBlock7527.pdf
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7527012&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201406067711
+https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=7527012&closed_roll_year=2025
+https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=7527017&closed_roll_year=2025
