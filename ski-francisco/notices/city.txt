@@ -2309,3 +2309,85 @@ Door positions, planting and hidden finishes are estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=7532
 https://rapideditor.org/edit#map=19/37.740102/-122.436253&photo_overlay=streetside&photo=streetside/1357123392
+
+Crags Court and Glen Canyon Park
+
+The public path starts beside the community garden at
+the end of Crags Court. For the canyon descent, bear
+right at the fork, then take the next left to Coyote
+Crags Trail. Take the snowmobile for the steep return.
+On the south branch, carry speed on the sled through
+the bend where the trail climbs across the bank.
+
+The street models follow the doors, garage recesses,
+setbacks and rooflines on Crags Court and Gold Mine
+Drive. The winter driveway ramps, finer roof details,
+finishes and exact positions of screened doors are
+estimates. The dark roof panels at 264 may be glazing.
+
+San Francisco Recreation and Parks
+https://recpark.sf.gov/Facilities/Facility/Details/Crags-Court-Garden-67
+https://www.sfrecpark.org/DocumentCenter/View/1366/Circulation-PDF
+
+Trail alignments, city parcels and the 2023 laser survey
+https://www.openstreetmap.org/#map=18/37.74145/-122.44084
+https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=7528
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Lombard and Edith streets
+
+The three Stockton numbers at 1840–44 share an arch.
+The passage marked 12–22 Edith leads to the inner
+house. The Grant frontage has its own entrances.
+At 471–473 Lombard a common garden stair reaches the
+homes behind the garage. Trees partly screen the doors.
+The branch landing, hidden openings, step counts and
+paint finishes are estimates.
+
+On Edith, short rides follow the lane to the passage.
+The bottlebrush at number 30 sits in the north sidewalk
+cutout. Its position follows the street photo and tree
+crown. The trunk location is approximate.
+
+https://data.sf.gov/resource/tkzw-k3nq.json?treeid=143056
+https://rapideditor.org/edit#map=19/37.8028/-122.408631&photo_overlay=streetside&photo=streetside/1357013842
+
+431 Lombard is a property label for the 433–435 flats.
+The game retains the registry point and shows the shared
+street arch. The individual door is unconfirmed.
+
+Stockton parcel map, Edith elevation and district survey
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=20930
+https://rapideditor.org/edit#map=19/37.802834/-122.408355&photo_overlay=streetside&photo=streetside/1357013839
+https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201507272555
+
+Lombard registry, street elevation and building listings
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=820893
+https://sf1976.com/#parcel=0077038
+https://www.zumper.com/apartment-buildings/p425442/433-lombard-llc-telegraph-hill-san-francisco-ca
+https://www.redfin.com/CA/San-Francisco/431-Lombard-St-94133/unit-435/home/194922636
+
+Greenwich Street and the south side of Edith
+
+At 558–560, climb the switchback stair beside the
+bowed bay. At 576–580, follow the common stair up
+the east side of the garages. The first door is 578.
+Above it, turn left to 576 or continue up to 580.
+The recorded plan places 576 in the larger west
+house. The open gate is a winter interpretation.
+Rear door positions and the split between the two
+entrances at 500–512 are estimates.
+
+592 has a separate door on Greenwich. 45 Edith
+shares the 43 approach. Historical records pair 21
+with 19 and 25 with 27. Current plates for 21 and 25
+remain unconfirmed. On Lombard the garage beside
+471–473 has a shallow roof behind a curved parapet.
+The bank of snow against its crest is an estimate.
+
+Recorded map 65CM56–59, street elevations and laser survey
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=16190
+https://rapideditor.org/edit#map=19/37.802371/-122.409089&photo_overlay=streetside&photo=streetside/1357013762
+https://rapideditor.org/edit#map=19/37.802421/-122.40872&photo_overlay=streetside&photo=streetside/1357013766
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
