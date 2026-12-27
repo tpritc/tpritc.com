@@ -2011,3 +2011,103 @@ two glazed entrances in one bay and the garage in the other.
 San Francisco Planning, South of Market historic resource survey
 https://sfplanninggis.org/docs/DPRForms/3515003.pdf
 https://sfplanninggis.org/docs/DPRForms/3515002.pdf
+
+City Mews and Clara Street Townhomes
+
+At City Mews the gates on Fifth Street serve 30 numbers on
+Jennifer Place and 30 on Scott Alley. 24 Scott is on the
+inner row across from the alley's eastern extension. The
+individual points give the approximate locations of the
+homes. Their approaches face the gates from the street.
+
+195 Shipley shares the Jennifer Place approach. It occurs
+on the subdivision map, on permits for the development
+and on the parcels for 1, 9 and 22 Jennifer Place.
+
+The older Clara Street Townhomes have 18 numbers on Clara
+and Shipley. The odd numbers at 151–163 Shipley and even
+numbers at 154–158 Clara open onto the approaches beneath
+the street-facing homes. Ski up to the closed inner grilles.
+The 162 Clara workshop has its own door beside the shutter.
+Gate depths, winter grades and obscured openings are estimates.
+
+San Francisco Public Works, Jennifer Place and Scott Alley
+61 CM 92–98, 54 CM 42–47 and 61 CM 38–40
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=16566
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=15626
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=16154
+San Francisco Public Works, Clara Street Townhomes, 35 CM 48–53
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=14099
+Active parcel map, 2025 assessor roll and permits
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=3752162&street_name=SHIPLEY&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?block=3752&closed_roll_year=2025
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9808135
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202510086990
+
+Parkview Commons
+
+The 1989 condominium plan places 48 homes on Frederick and
+66 on Carl. Three of the 14 buildings span three survey
+outlines apiece. The street numbers share 57 approaches to
+porches, gates and court stairs. 641 Frederick is in Building I.
+
+The entrances, decks and roof hips follow the unit plans,
+public elevations and 2023 USGS measurements. Thresholds,
+finishes, winter grades and obscured entries are estimates.
+
+San Francisco Public Works, Parkview Commons, 30 CM 83–85
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13631
+Assessor block map and 2025 roll
+https://sfplanninggis.org/blockbooks/AssessorBlock1265A.pdf
+https://data.sf.gov/resource/wv5m-vpq2.json?block=1265A&closed_roll_year=2025
+
+Potrero Stage, 18th & Arkansas and G2
+
+Theater and lofts at 1695 18th Street share an address.
+The other 30 numbers on 18th open onto six lobbies.
+The 35 Arkansas numbers use the rising stairs, the 19th
+Street corner or the garden portal. 360 belongs to lot 026.
+300 Arkansas predates the subdivision and opens a street
+view of the walk-ups. Its individual door is unverified.
+
+David Baker Architects designed the stepped buildings. Miller
+Company designed the terraced garden and amphitheater. The
+garden gate is open for play. Current access is unverified.
+The 71 roof planes follow 2023 USGS measurements. Door offsets,
+signs, lighting, snow stairs, planting and seating are estimates.
+
+David Baker Architects and Miller Company Landscape Architects
+https://www.dbarchitect.com/projects/18th-arkansasg2-lofts
+https://www.millercomp.com/potrerog2-lofts
+Potrero Stage, venue and plans
+https://potrerostage.org/visit-potrero-stage/
+https://potrerostage.org/rentals/
+San Francisco Public Works, 45 CM 57–67 and 47 CM 147–153
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=14851
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=15053
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9114907
+
+Mariners Village, Hunters Point
+
+The 1981 Inchon Village plan numbers the lots in rows. The
+northern six rows contain 45 homes on 31 roof outlines.
+134 and 136 Albatross share a roof. 126 Dolphin faces
+Dolphin Court. The seven southern rows have 55 homes
+on 43 outlines. 137, 139 and 141 Nautilus share one roof.
+The 112 Kirkwood finish and 141 Atoll canopy are estimates.
+
+Individual approach points follow the lot order, steps and
+visible walks. Trim, paint, hidden openings and winter stair
+grades are estimates. Rear patios are enclosed.
+
+Seventeen flights use the detailed survey grade beneath
+the snow. The steepest climbs take a running start on skis.
+Kirkwood links the courts in both directions.
+
+San Francisco assessor, Inchon Village, 17 CM 112–130
+https://sfplanninggis.org/blockbooks/AssessorBlock4591.pdf#page=4
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4591B&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?block=4591B&closed_roll_year=2025
+USGS 2023, NAIP May 2024 and a tract view by Highnote360
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712222_nw_10_060_20240520
+https://www.highnote360.com/mariners-village-san-francisco/
