@@ -1905,3 +1905,109 @@ San Francisco Enterprise Addressing System
 https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=638403
 SFGATE, range snack bar photographs, January 2025
 https://www.sfgate.com/food/article/sf-best-burgers-not-available-public-hot-dog-bills-20194486.php
+
+Villa Dorado
+
+The six wings at Ocean Avenue and Dorado Terrace follow the 1984
+condominium plan. The 56 residential numbers belong to 48 bays.
+Eight pairs share a stair. Search for a Dorado number to see its
+wing from a public approach. The drive and residential courts
+are private.
+
+1850 Ocean faces the gym. 1830 Ocean faces the sheltered,
+diagonal entrance at Dorado. The 2024 existing floor plan
+shows one door at each end of the glazing. Tenant occupancy
+at 1830 is uncertain.
+
+The gallery, stairs, arches and fire balconies follow the recorded
+plans, 2023 USGS measurements and public photographs. Individual
+thresholds, finishes and obscured openings are estimates. The
+directory piers and closed garage shutters are winter illustrations.
+
+San Francisco Public Works, map T-43-06, sheets 3–5 and 7–8
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=12689
+San Francisco 2025 assessor roll, block 3283
+https://data.sf.gov/resource/wv5m-vpq2.json?block=3283&closed_roll_year=2025
+24 Hour Fitness, Ocean Sport
+https://www.24hourfitness.com/gyms/san-francisco-ca/ocean-sport
+San Francisco Planning Commission, 2012.0752C
+https://commissions.sfplanning.org/cpcpackets/2012.0752C.pdf
+San Francisco Planning Commission, 2023-011105CUA, sheet EA1.0
+https://citypln-m-extnl.sfgov.org/Commissions/CPC/9_19_2024/Commission%20Packet/2023-011105CUA%20(Public).pdf#page=24
+
+Ocean Gardens
+
+The main door at 1760 Ocean sits at the top of a sloping fan
+between the two sidewalks. 1738 is beneath the blue canopy.
+1728 is at the east end of the shops. The upper floors step
+back from the shopfronts. The door positions, lettering and
+winter landscaping are estimates.
+
+1730 shares the view at 1738. 1770 shares the corner at 1760.
+Individual doors for those two numbers are unverified.
+18 Dorado opens outside the common residential drive.
+The gate and garage shutters are closed in the game.
+
+San Francisco Planning Commission, 2019-016388CUA, pp. 53–56
+https://commissions.sfplanning.org/cpcpackets/2019-016388CUAc2.pdf#page=53
+San Francisco Public Works, Ocean Gardens, 40 PM 60
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13784
+
+Dorado Terrace
+
+The east approach, ridge and west lanes follow the 2023 USGS
+roofs and public street elevations. Paired numbers face the same
+house. The plates pair 63 with 61 and 71 with 69. On the ridge
+four paired entrances serve the odd numbers from 133 to 147.
+172 and 176 open at the south-facing portals.
+
+301 and 303 share the arched entry at the bend. 313 and 315
+share a door downhill from 317. Both houses sit inside one
+survey outline. The plate beside 305 reads 305–7. The unit
+status of 307 is uncertain.
+
+Thresholds, snow grade, finishes and obscured plaque digits are
+estimates. The public circuit starts between the Ocean Avenue
+shops, crosses the ridge and returns along the lower lane.
+The Ocean descent starts below the crest, facing south down
+Dorado. Follow the bend past the two residential drives and
+brake before the light rail tracks on Ocean.
+
+OpenStreetMap contributors, Dorado Terrace
+https://www.openstreetmap.org/way/8919370
+https://www.openstreetmap.org/way/8919372
+https://www.openstreetmap.org/way/8919373
+https://www.openstreetmap.org/way/8919374
+
+San Francisco active parcels, block 3283
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3283&active=true
+Public street views, May 2022
+https://rapideditor.org/edit#map=19/37.726629/-122.460736&photo_overlay=streetside&photo=streetside/1357729621
+https://rapideditor.org/edit#map=19/37.726773/-122.460736&photo_overlay=streetside&photo=streetside/1357729623
+https://rapideditor.org/edit#map=19/37.726487/-122.461839&photo_overlay=streetside&photo=streetside/1357729682
+https://rapideditor.org/edit#map=19/37.726629/-122.461839&photo_overlay=streetside&photo=streetside/1357729680
+San Francisco building permits for 301, 305 and 313 Dorado Terrace
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202504224953
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201003228683
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202107234998
+
+Geary Street at Mason
+
+389 Geary was a restaurant address in the 399 Geary building.
+The game shares the Geary Street view at 391. The location of
+the former door within that frontage is uncertain.
+
+San Francisco registered businesses, Sushi Boat Restaurant, 1985–2016
+https://data.sf.gov/resource/g8m3-pdis.json?full_business_address=389%20Geary%20St
+Hoodline, December 2016
+https://hoodline.com/2016/12/union-square-sushi-boat-restaurant-to-close-after-31-years/
+
+Twelfth Street at Howard
+
+214 and 224 share the supply house view. The city survey records
+two glazed entrances in one bay and the garage in the other.
+210 and 212 open at the narrower workshop next door.
+
+San Francisco Planning, South of Market historic resource survey
+https://sfplanninggis.org/docs/DPRForms/3515003.pdf
+https://sfplanninggis.org/docs/DPRForms/3515002.pdf
