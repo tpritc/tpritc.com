@@ -2227,3 +2227,85 @@ https://data.sf.gov/resource/acdm-wktn.json?blklot=7527012&active=true
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=201406067711
 https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=7527012&closed_roll_year=2025
 https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=7527017&closed_roll_year=2025
+
+Onique Lane and Colleen Way, Diamond Heights
+
+Onique Lane descends in two flights from Gold Mine Drive,
+crossing Berkeley Way. Opposite the upper landing, Colleen
+Way continues up to Topaz Way. The game follows the public
+stair alignments and measured street heights. Rail spacing,
+step counts and the central skiable strip are estimates.
+
+Turn across the landings and watch for traffic. On skis,
+boards and sleds, the streets provide gentler returns.
+The snowmobile can climb the stairs.
+
+Street views and route descriptions
+https://www.sfstairways.com/stairways/onique-lane-berkeley-way-to-gold-mine-drive/
+https://www.sfstairways.com/stairways/onique-lane-diamond-heights-boulevard-to-berkeley-way/
+https://www.sfstairways.com/stairways/colleen-way/
+https://www.openstreetmap.org/way/8917311
+https://www.openstreetmap.org/way/28949928
+
+Colleen Way landings
+
+343 and 349 Gold Mine Drive have separate street doors
+within a single surveyed outline. The recessed entry and
+number plate at 407 belong to the main house. The small
+outline behind it remains unidentified. At 249 Topaz the
+ski start faces the street entry from the far sidewalk.
+
+House fronts, terraces and roof pitch follow public
+street views and the 2023 survey. Hidden garden walls,
+frame widths, planting and winter finishes are estimates.
+
+City parcels and roll, Diamond Heights block 7532
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7532041&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7532044&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7532043&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?closed_roll_year=2025&block=7532
+
+The 2023 B23 laser survey shows a shallow fall across
+20 of the broad roofs on Berkeley Way, Diamond Heights
+Boulevard and Gold Mine Drive. The house and garage share
+a continuous plane. The fits simplify drains, vents and
+local changes in slope. The model uses level roofs at
+42 and 60 Berkeley Way and 425 Gold Mine Drive.
+
+Berkeley Way loop
+
+The 15 house numbers on the bend lead to their front
+steps or lower porches. Roof pitches and garage decks
+follow the survey. Sill heights and the exact entrance
+positions are estimates. Crossing to Onique Lane requires
+a gap in street traffic. Near the crest, the blue route
+stays on Berkeley Way. Push over the short rise with W
+or slide up on the stick.
+
+https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=7525
+https://data.sf.gov/resource/wv5m-vpq2.json?closed_roll_year=2025&block=7525
+
+Berkeley Way and Gold Mine Drive
+
+The two houses across Onique Lane have separate street
+entrances. The view of 96 Berkeley faces the red door beside
+its garage. On Gold Mine Drive, the portals follow the fronts
+of the garage courts. The roof forms and 27 solar arrays
+follow street and aerial views and the 2023 survey.
+Screened gates, roof edges and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=7528
+https://data.sf.gov/resource/wv5m-vpq2.json?closed_roll_year=2025&block=7528
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+East of Colleen Way
+
+On Gold Mine Drive the party walls at 437, 443 and 449
+follow changes in roof height. Two mapped outlines cover
+one house at 449. From 455 to 491, the street numbers
+lead to the visible garage entrances. The Topaz Way
+models follow the balcony setbacks and roof additions.
+Door positions, planting and hidden finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=7532
+https://rapideditor.org/edit#map=19/37.740102/-122.436253&photo_overlay=streetside&photo=streetside/1357123392
