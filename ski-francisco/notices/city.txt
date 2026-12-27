@@ -1760,3 +1760,148 @@ steps, snow grades and roof details beneath trees are estimates.
 https://alameida.com/zoo-education-center/
 https://www.openstreetmap.org/way/382830808
 https://www.openstreetmap.org/way/55953455
+
+South Lawn and Zoo Road
+
+From South Lawn, ski east to the bongo viewing rail by the black
+rhino habitat. The rail follows the mapped edge of the pasture with
+space around the trees. The low roof on the far slope follows laser
+returns. The glimpses of siding, vent, rail details and winter scene
+are estimates and original illustrations.
+
+From Pomeroy, follow Zoo Road to the closed delivery gate. The
+former director’s house rises above the fence. The east windows
+follow an archival photograph. The braced gable and two stacks
+follow the street view and laser survey. Finishes and obscured
+openings are estimates. The present use of the house is unverified.
+
+San Francisco Zoo & Gardens
+https://www.sfzoo.org/animals-exhibits/a-to-z/eastern-mountain-bongo/
+https://www.sfzoo.org/contact/
+San Francisco Planning Department, zoo master plan, 1997, figure 30
+https://archive.org/details/sanfranciscozool1519sanf/page/n162/mode/1up
+OpenStreetMap contributors, mountain bongo enclosure
+https://www.openstreetmap.org/way/382818437
+
+Armory Drive
+
+Take the turn from Zoo Road to Pomeroy or stop outside the gate
+at Herbst. Numbers 1 and 100 share the same gate view. The address
+registry places 100 on lot 005. Planning and Civil Air Patrol use
+100 for the campus on lot 004. You can also see the brick hall
+and its clerestory from Skyline. The winter gate is closed.
+Today's gate operation and the individual doors are unverified.
+
+San Francisco Planning Commission, Motion 18124, July 2010
+https://default.sfplanning.org/meetingarchive/planning_dept/sf-planning.org/ftp/files/Commission/cpcmotions/18124.pdf
+Civil Air Patrol, Squadron 86
+https://sanfrancisco.cap.gov/about/contact-us
+San Francisco Enterprise Addressing System
+https://data.sf.gov/resource/3mea-di5p.json?street_name=ARMORY
+
+Oceanside and the Great Highway Extension
+
+Search for 3500 Great Highway to see the closed west portal from
+the road shoulder. The number belongs to the campus. Gallery Outlook
+faces the recycling buildings. Turn toward the four egg-shaped
+digesters and the truss above them.
+The roof profiles and raised hoods follow laser measurements.
+Where trees hide the walls, finishes and openings are illustrated.
+
+The skiable return along the outside bank is fictional. The game
+shows the Great Highway Extension as it appeared before the proposed
+coastal trail. The city project page has the access schedule.
+
+Architecture, August 1994, Oceanside photographs and site plan
+https://www.usmodernist.org/AJ/A-1994-08.pdf#page=48
+San Francisco Public Works, architecture portfolio
+https://sfpublicworks.org/sites/default/files/architecture/Project%20Portfolio%20-2.pdf#page=42
+SFPUC, Ocean Beach Climate Change Adaptation Project
+https://www.sfpuc.gov/construction-contracts/construction-projects/oceanbeach
+
+The zoo bluff
+
+Two winter routes lead from the Sloat restroom to the western
+Oceanside gate. Take the upper footway past Bluff Pullout, or ski
+down the Sloat drift to the sand and climb the packed saddle south
+of the rocks. Turn at the timber zoo sign to reach the visitor
+entrance. The service gate and covered pens are closed.
+
+The pullout and sign follow street photographs. The painted wave,
+gulls and skiable saddle are original. Snow depth, bank edges and
+the tree-covered junction of two low service roofs are estimates.
+
+SFPUC, Ocean Beach Coastal Engineering Report, September 2019
+https://www.sfpuc.gov/sites/default/files/documents/Signed_Final%20CER%20Bookmarked%20reduced.pdf#page=105
+OpenStreetMap contributors, upper footway and pullout
+https://www.openstreetmap.org/way/385103017
+https://www.openstreetmap.org/way/598343946
+Bing Streetside, August 2020 and May 2022
+https://rapideditor.org/edit#map=19/37.731695/-122.507009&photo_overlay=streetside&photo=streetside/1355913988
+https://rapideditor.org/edit#map=19/37.731882/-122.506863&photo_overlay=streetside&photo=streetside/1357800827
+
+Lakewood at Lake Merced
+
+Find the clubhouse at 511 John Muir Drive. The six lobby numbers
+are 515, 555, 595, 615, 655 and 695 for wings A to F. The order
+along the slope and the thresholds are estimates. Another 91
+numbers from the same parcel share one exterior view of the court.
+The balconies and veranda follow street and property photographs.
+The frozen pool, snowy stairs and court lights are illustrated.
+
+Lakewood resident newsletter, summer 2014, page 3
+https://lakewood.rentaladdress.com/properties/559/news_letters/1052/Quarterly_Newsletter_Jun-Aug_2014.pdf?1406853320=#page=3
+Lakewood property photographs
+https://www.lakewoodatlakemerced.com/apartments/ca/san-francisco/photo-gallery
+San Francisco building permits, clubhouse and former bathhouse
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202301170268
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202211156528
+
+Fort Funston
+
+Follow the Sunset Trail past Battery Davis. From the main lot, take
+the boardwalk to the overlook or descend the Sand Ladder to the beach.
+At the north fork the signed loop turns inland by the habitat closure.
+The four gun approaches end at the mound in the game.
+
+The bluff paths and viewing deck follow park maps, OpenStreetMap,
+2023 USGS lidar, 2024 USDA imagery and June 2024 panoramas by Trailview
+Studios. Both stairways have snow ramps. The lower bend of the Sand
+Ladder rises about 3.6 m above the slope to allow a climb on skis.
+The boardwalk is wider at the turn. The gliders, dogs, planting and
+trail signs are winter illustrations. Barracks finishes and obscured
+openings are estimates. The low inland walls remain unidentified.
+
+National Park Service, Golden Gate National Recreation Area
+https://www.nps.gov/goga/planyourvisit/fortfunston.htm
+https://www.nps.gov/goga/planyourvisit/fort-funston-accessibility.htm
+https://www.nps.gov/goga/learn/management/superintendents-compendium.htm
+https://www.nps.gov/places/000/battery-davis.htm
+Harbor Defenses of San Francisco, Fort Funston plan, November 1945
+https://militarymuseum.org/FtFunstonTacMap.pdf
+© OpenStreetMap contributors
+https://www.openstreetmap.org/way/287653454
+https://www.openstreetmap.org/way/192382350
+https://www.openstreetmap.org/way/305490049
+
+Olympic Club at Lake Merced
+
+Skyline Gate faces the entrance from the public road. The club beyond
+the piers is private. In the game, 599 Skyline Boulevard takes you
+to the outdoor guest arrival at Lakeside Clubhouse. The loggia looks
+over the 18th green. The shop, cart path and tennis terraces follow
+club photographs and the 2023 survey. The lowered parking area by the
+road follows the survey and 2024 aerial imagery.
+
+The small gabled building by the driving range is the snack bar.
+The location of the guardhouse is unconfirmed. Deck dimensions,
+screened openings and the south windows are estimates. The sculpture
+and other winter details are original.
+
+The Olympic Club, Lakeside location and guest information
+https://www.olyclub.com/public-homepage/contact/
+https://www.olyclub.com/public-homepage/guest-info/
+San Francisco Enterprise Addressing System
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=638403
+SFGATE, range snack bar photographs, January 2025
+https://www.sfgate.com/food/article/sf-best-burgers-not-available-public-hot-dog-bills-20194486.php
