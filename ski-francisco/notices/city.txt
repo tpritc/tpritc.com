@@ -2948,3 +2948,156 @@ https://data.sf.gov/resource/i98e-djp9.json?permit_number=202306099768
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=201603212607
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=202405031362
 https://www.openstreetmap.org/way/288488955
+
+Reardon Heights and the Willie Mays Clubhouse
+
+Street photographs and city permits identify
+the Kiska halls and the Reardon housing rows.
+8 Reardon faces the leasing office. The registry
+entry “2 6 Reardon” opens at the walk marked
+2–6. Number 26 has its own location farther up
+the row.
+
+95 and 99 Reardon share a view beside the
+outfield fence. City permits list 12 units at each.
+The individual building assignments remain open.
+Marker positions, finishes and some entry details
+are estimates.
+
+The clubhouse at 195 Kiska, its terrace, garden
+and ballfield follow the street views, the 2023
+laser survey and the 2024 aerial. The perimeter
+stays enclosed. Snow ramps and the winter bases
+are game features.
+
+https://www.kidsclub.org/all-locations/willie-mays
+https://data.sf.gov/resource/i98e-djp9.json?block=4700&lot=052
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M141008
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=8608333
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=8608334
+https://www.treasurer.ca.gov/sites/default/files/cdlac/056_0.pdf#page=1
+https://rapideditor.org/edit#map=19/37.729337/-122.376441&photo_overlay=streetside&photo=streetside/1356806502
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+
+Arthur Ashe Tennis Center
+
+The four courts reopened in March 2024.
+Their slopes follow the 2023 laser survey.
+The 2024 aerial and reopening photographs
+inform the painted courts and nets. The
+junior lines, colors and gate fittings are
+estimates. The gates are closed in winter.
+
+Youth Tennis Advantage lists 195 Kiska for
+its program. The courts lie on the adjacent
+Housing Authority parcel 4591A/078. The
+named view starts outside on Kirkwood.
+General access to the courts is unverified.
+
+https://youthtennisadvantage.org/our-programs/locations/
+https://www.tennis.com/news/articles/hunters-point-tennis-courts-originally-dedicated-by-arthur-ashe-reopened-in-san-francisco
+https://data.sf.gov/resource/acdm-wktn.json?blklot=4591A078&active=true
+https://d3n9y02raazwpg.cloudfront.net/sfha/edf248f6-8dfb-11ed-9024-0050569183fa-a1fccda2-25fa-46e0-8c35-01c06e111a96-1726608646.pdf#page=81
+
+Griffith Street between Navy and Oakdale
+
+Site visits in June 2023 confirm the five
+address ranges on these terraces. The finder
+opens a shared walk for each. The eight map
+points at 1030–1044 were outside the building.
+Their new positions just inside the uphill wall
+are estimates. Individual door order is unknown.
+
+The survey and aerial show three tiers of
+walks beside a central parking court. Two
+roofs at the middle walk and court gardens
+were refitted to the laser measurements.
+Concealed windows and doors, signs and snow
+on the stairs are interpretations. Navy and
+Oakdale have street approaches and split
+flights. Long uphill returns can require a
+snowmobile or a detour along the street.
+
+https://sfplanninggis.org/blockbooks/AssessorBlock4700.pdf#page=1
+https://data.sf.gov/resource/i98e-djp9.json?block=4700&lot=043
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201603212606
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202306139906
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Malcolm X Academy and Middle Point
+
+350 Harbor Road faces the signed school wall
+and upper walk on Bertha Lane. The survey
+shows twelve roof planes, the low classroom
+walk and a higher play yard. The winter
+wall art is original. Gate details and snow
+depths are estimates.
+
+The former school annex on lot 008 is gone.
+Surveys and later imagery show open pavement,
+two old basketball courts and a stop shelter.
+200 Middle Point Road opens on the Ingalls
+side of the bend, outside the closed double
+gate. Present access to the courts is
+unverified.
+
+https://www.sfusd.edu/school/malcolm-x-academy-elementary-school
+https://www.sfusd.edu/shared-schoolyard-program
+https://go.boarddocs.com/ca/sfusd/Board.nsf/files/CQP5P3111C0E/%24file/2023-04-25%20SFUSD%202023%20FMP%20FINAL.pdf#page=81
+https://sfplanninggis.org/blockbooks/AssessorBlock4700.pdf#page=3
+https://sfeducation.substack.com/p/sfusds-non-school-property-portfolio
+https://rapideditor.org/edit#map=19/37.733985/-122.381166&photo_overlay=streetside&photo=streetside/1356806217
+https://rapideditor.org/edit#map=19/37.734072/-122.379585&photo_overlay=streetside&photo=streetside/1356773547
+https://www.sfmta.com/routes/44-oshaughnessy
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Wu Yee on Kirkwood
+
+729 Kirkwood faces the entry to the early
+learning center. Its estimated marker is at
+the sheltered east pair of doors. The winter
+garden follows the landscape architect's
+photographs of the completed outdoor yard.
+The entrance gate and side fence stay closed.
+
+The unnumbered portables behind the Arthur
+Ashe courts have eight measured roof planes.
+Their screened walls are illustrated. Their
+openings and current uses remain unverified.
+The public view is from the court approach.
+
+https://wuyee.org/center-based-care/hunters-point-kirkwood-center/
+https://www.baselandscape.com/work-wu-yee-kirkwood
+https://data.sf.gov/resource/acdm-wktn.json?blklot=4591A078&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202504094052
+https://d3n9y02raazwpg.cloudfront.net/sfha/88a758ce-aa8b-11ee-bb82-0050569183fa-a1fccda2-25fa-46e0-8c35-01c06e111a96-1711039951.pdf#page=74
+https://rapideditor.org/edit#map=19/37.729004/-122.373824&photo_overlay=streetside&photo=streetside/1356805935
+
+Unity Homes at Cashmere and Kirkwood
+
+Rehabilitation schedules locate 36 lettered
+flats along six stair bays on Cashmere. 240
+Cashmere also names the building. The community
+room at 220 has a separate railed approach.
+
+On Kirkwood the three housing rows have views
+from outside the Mendell gate. 1458 shares one
+of those views. Its building remains unknown.
+Access beyond the gate is unverified.
+
+The ground survey, aerial and street views
+inform the roof pitches and public elevations.
+Intermediate door order, hidden walls, marker
+positions and the snow grades are estimates.
+The small pavilion has no confirmed use.
+
+https://www.unityhomes.org/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910229594
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239719
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239720
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239721
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239722
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=816151
