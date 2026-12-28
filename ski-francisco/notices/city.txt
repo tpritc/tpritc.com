@@ -3201,3 +3201,101 @@ https://data.sf.gov/resource/acdm-wktn.json?block_num=4710&active=true
 https://data.sf.gov/resource/ramy-di5m.json?block=4710
 https://rapideditor.org/edit#map=19/37.737292/-122.383897&photo_overlay=streetside&photo=streetside/1356807110
 https://commissions.sfplanning.org/cpcpackets/2015-003067CUA.pdf#page=32
+
+Morgan Heights · Cleo Rand and Jerrold
+
+The ten buildings and 63 entrances follow the
+1989 condominium plan, active lot numbers and
+street elevations. The survey and street view
+place 109 Cleo Rand west of 107. The porches
+on this pair reverse the plan's arrangement.
+Cleo Rand Lane also finds Cleo Rand Avenue.
+
+Roof steps, decks and lower garages follow the
+2023 elevation survey. Screened wall details,
+colors, plates, porch grades and winter stairs
+are estimates. The gaps and Donahue chains
+are closed. The approaches face each door
+from the street.
+
+CSW Consultants · 29 CM 94–101
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13491
+https://bsm.sfdpw.org/subdmap/subd/T_Maps/t50/t50017d.TIF
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=4591A013&active=true
+https://rapideditor.org/edit#map=19/37.728555/-122.370407&photo_overlay=streetside&photo=streetside/1356806394
+https://www.realtor.com/realestateandhomes-detail/161-Cleo-Rand-Ln_San-Francisco_CA_94124_M19806-04125
+
+Olympia · Donahue and Friedell
+
+At Innes, 501 Donahue and 200 Friedell
+flank the arch above the closed parking
+gate. The 25 homes step up the hill
+in two rows. Lot order, exterior
+stairs, corner plates and the 2016 roll
+help place the intermediate numbers.
+
+Number order between the corners, finishes,
+stair and balcony dimensions, rear garages,
+garden screens and winter grades are
+illustrated estimates. The entrances open
+onto the street. The uphill wall closes
+the other end of the drive.
+
+OCII housing report · Shipyard Block 50
+https://sfocii.org/sites/default/files/inline-files/OCII%20Housing%20Report%202013-14%20%26%2014-15.pdf#page=27
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=4591C265&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=4591C&lot=093
+https://data.sf.gov/resource/wv5m-vpq2.json?block=4591C&closed_roll_year=2016&$select=lot,property_area
+
+Shipyard Hilltop · Palisades and The Merchant
+
+Individual lots and completed permits locate
+27 homes on Hudson. The Merchant's lobby
+faces Donahue. Its courtyard gate is closed.
+Pocket Parks 13 and 14 overlook the water
+at 538 and 578 Hudson. Pocket Park 15 is
+the garden at 150 Friedell.
+
+The 490 Donahue and 600 Innes applications
+cover vacant land. Their numbers open on
+the street. A small closed enclosure farther
+west on Innes has an unknown use.
+
+The terrace heights and upper stair heads
+follow the 2023 survey. Stair and rail
+dimensions, concealed walls, screen,
+cladding, plantings and winter grades are
+estimates. Snow covers some stair treads.
+
+OCII · Shipyard parks and parcel assignments
+https://sfocii.org/files/inline-files/MEMO%20-%20HPSY1%20Parks%20JCFA%20%26%20Attachment%201.pdf#page=3
+https://sfocii.org/sites/default/files/2025-05/RESO%2013-2022_POSM%20HPS1%20Contract%20w%20Exh.pdf#page=31
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4591C&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=4591C&lot=222
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=21673
+https://bokmodern.com/portfolio/hunters-point-55/
+https://www.ibadesign.com/projects/hunters-point-shipyard-block-51
+
+Avocet Way · Shipyard court
+
+Eighteen doors border the center lane.
+Twelve Friedell and twelve Coleman homes
+face the outer streets. Four corner lobbies
+serve 36 condominiums on Hudson and Innes.
+
+The number sequence follows the survey,
+lot records and matching bays and garages.
+Plaques, threshold offsets, concealed
+patios, finishes, rails and snow-covered
+stair dimensions are estimates.
+
+In the game the center lane joins Hudson
+to Innes. Eight screens close the gardens
+and driveway gates. Actual access through
+the court is unverified.
+
+San Francisco Public Works · 6945 and 9502
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=23207
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=25927
+https://data.sf.gov/resource/wv5m-vpq2.json?block=4591C&closed_roll_year=2025&$select=lot,property_location,year_property_built
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4591C&active=true
