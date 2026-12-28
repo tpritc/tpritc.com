@@ -2856,3 +2856,95 @@ https://www.btroof.com/project/victoria-mews/
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
 https://rapideditor.org/edit#map=19/37.760517/-122.400223&photo_overlay=streetside&photo=streetside/1356769841
 https://www.sfstairways.com/stairways/jack-balestreri-way/
+
+Candlestick View at Ingalls Street and Kiska Road
+
+The 1995 subdivision map locates 38 homes on this
+hillside. The 22 outer homes use street landings.
+The 16 homes on the garden court share the public
+approach to the closed gate marked 29–59 Kiska.
+The Ingalls side gate also stays closed.
+
+The plan, the laser survey and the 2024 aerial
+guide the building outlines, turret and decks.
+Streetside and listing photos inform the façades.
+Hidden doors, gate lettering, colors and marker
+positions are estimates. The game covers the
+outdoor stairs with skiable snow.
+
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=15078
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4700&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=4700
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+https://rapideditor.org/edit#map=19/37.730756/-122.379904&photo_overlay=streetside&photo=streetside/1356773597
+https://www.sfchronicle.com/realestate/article/candlestick-view-offers-affordable-homes-in-s-f-3119471.php
+
+Westbrook at Harbor and Northridge
+
+The city rehabilitation permits identify 16 rows on
+Harbor, Innes and Northridge. Street photographs
+guide the boards, stepped façades and public walks.
+The survey places the lower roof beside Griffith on
+the row at 58–68 Northridge.
+
+Two neighboring rows contain the even addresses
+70–80 and 82–92 Northridge. Partly obscured boards
+and conflicting map records leave their order open.
+All 12 searches use the overlook beside both rows.
+Other door groupings, plate designs, finishes and
+snow ramps are estimates.
+
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=24457
+https://www.nibbi.com/projects/westbrook-apartments/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201511031576
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201511031577
+https://www.openstreetmap.org/way/288488935
+https://rapideditor.org/edit#map=19/37.731019/-122.376583&photo_overlay=streetside&photo=streetside/1356806103
+
+Westbrook at Kiska and upper Northridge
+
+The canopy at 90 Kiska marks the housing office.
+The community wing opens onto a separate walk.
+100–110 Kiska faces the drive above the office.
+On Northridge, 55 and 57 share the landing marked
+55–65. Each row has a public approach. Individual
+door order and room boundaries are estimates.
+
+The 2023 survey and 2024 aerial show open parking
+beside the utility building. The winter approaches,
+steps and terraces follow the grade of the hillside.
+
+https://saidasullivan.com/cms/work/148/
+https://jsco.net/property/westbrook-apartments/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201511031578
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201511031602
+https://rapideditor.org/edit#map=19/37.730521/-122.378794&photo_overlay=streetside&photo=streetside/1356806331
+
+Hunters Point East at Kirkwood and Jerrold
+
+Rehabilitation schedules and city site visits
+identify 81 street labels on ten buildings.
+Another 19 numbers use the nearest documented
+street view. The remaining 28 open at Jerrold
+and Earl. These 47 labels keep their registry
+points. Their individual door locations remain
+unconfirmed.
+
+The modeled hip roofs, balconies, stairs and
+housing play yard draw on street photographs,
+the survey and aerial views. Rail openings,
+snow ramps and play equipment are winter
+interpretations. Dense trees screen some porches.
+The short wooden flights have a packed snow lane
+between the tread ends. Climbs on skis need momentum.
+The switchback landings leave little room to turn.
+
+https://sfmea.sfplanning.org/Potrero%20Hill%20FEIR%20-%20Appendix%204.6.pdf#page=61
+https://sfhdc.org/portfolio-item/hunters-point-east-west-rad-2/
+https://saidasullivan.com/cms/work/94/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201503302180
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202306099768
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201603212607
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202405031362
+https://www.openstreetmap.org/way/288488955
