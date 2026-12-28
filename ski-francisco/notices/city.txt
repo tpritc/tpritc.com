@@ -2732,3 +2732,74 @@ https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235108
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235111
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235113
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235116
+
+The paired stairs at Shoreview
+
+At 15, 25 and 35 Espanola Street, two stairways
+face the same court. The other six pairs are on
+Beatrice Lane at 15, 31, 47, 63, 79 and 95.
+Search the street number and choose the first
+stair or the return stair across the court.
+The paths between them lead to the lower doors.
+
+Approach 15 Espanola straight on. At 79 Beatrice
+veer a little to the side as you climb out.
+Build speed before climbing the Beatrice steps.
+
+Eight more Espanola numbers on lot 010 lead to
+the east courts. Another 36 on lot 011 lead to
+the west courts. The city lists 55 and 57 Beatrice
+together on a roof permit. Their individual doors
+are unverified. The street plates identify groups
+of homes. Wing order, roof details and landings
+are estimates based on the city repair records,
+street photographs and the 2023 elevation survey.
+
+Address groups, roofs and repairs
+https://data.sf.gov/resource/i98e-djp9.json?block=4713&lot=010
+https://data.sf.gov/resource/i98e-djp9.json?block=4713&lot=011
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202501228814
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202503111956
+
+Geneva Avenue and Highpoint Terrace
+
+The five houses at 1700 to 1740 Geneva face
+the boulevard. The drops show their street gates.
+The entrance offsets and finishes are estimates.
+1724 appears near 1710 in the city register.
+Its entrance is unverified.
+
+At Highpoint, 1888 Geneva is the signed entrance
+for all 48 homes. Search a former number for the
+lobby or choose the wing view from the avenue.
+1828 belonged to D, 1838 to C, 1848 to B and
+1858 to A. The positions of C and D are inferred
+from elevator records, the roofs and street photos.
+
+The inclined lift closed in 2018. Its rails and
+the picket fence follow the slope. The leasing
+sign shows the lettering photographed in 2022.
+
+https://www.highpointsf.com/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M145485
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201802141279
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=21614
+
+Stoneridge Lane
+
+The six rows rise from the gates at 1750 Geneva.
+The address map places 94 homes at 20 stair cores.
+All of these searches launch on the public side.
+Search Stoneridge Lane for the wider hillside view.
+
+The 1996 subdivision plan and 2025 tax roll place
+each address at its building and common stair.
+Street and exterior photos and the 2023 elevation
+survey inform the garage entrances, foyer, fence,
+gable roofs, dormers and chimneys. Ten cores are
+screened from direct view. Finishes, setbacks,
+screened openings and winter lighting are estimates.
+
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=15240
+https://data.sf.gov/resource/wv5m-vpq2.json?block=6423&closed_roll_year=2025
+https://www.sfcta.org/sites/default/files/2019-03/Geneva-Harney%20BRT%20Feasibility%20Final%20Report.pdf#page=38
