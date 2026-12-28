@@ -2642,3 +2642,93 @@ https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=589916
 Lower entrance
 https://www.bhpmss.org/adult-day-health-center
 https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=816170
+
+Garnett Terrace
+
+Turn into the terrace from Willie B Kennedy Drive
+near the Hilltop Park restroom. Circle the end
+of the cul-de-sac to return to the school and park.
+At 15, 25, 35, 45 and 98, hold a full push to
+climb the last few metres to the gate.
+
+The 28 homes follow the individual parcels.
+At 62, look for the gate marked 60. Both numbers
+refer to the same parcel and use this gate in the game.
+The garage panels, window bays, balconies and roof
+ridges follow public photos and the elevation survey.
+Obscured plaque details, planting and snow-covered
+thresholds are estimates.
+
+Street numbers, parcels and original permits
+https://data.sf.gov/resource/ramy-di5m.json?street_name=GARNETT
+https://data.sf.gov/resource/acdm-wktn.json?active=true&block_num=4713
+https://data.sf.gov/resource/i98e-djp9.json?block=4713&street_name=Soweto%20Terrace
+
+Shoreview Park
+
+Search for 1 Lillian Court or 1 Lillian Street to
+reach the ramp at Rosie Lee. From the ramp, ski
+under the skywalk or circle the lawn. Drop in on
+the little slide. The tower pods and tube are
+closed. To continue to Hilltop, take the far ramp
+and make a wide turn toward La Salle Avenue.
+
+The two names for the park come from Rec & Park
+and the city address registry. The play structures
+follow the 2019 plan and the elevation survey.
+The winter surfaces, slide width, planting and
+equipment colors are estimates.
+
+Park and approaches
+https://recpark.sf.gov/1170/Shoreview-Park-Renovation-Project
+https://recpark.sf.gov/DocumentCenter/View/15214/Shoreview-Park-Site-Plan-101619
+https://recpark.sf.gov/DocumentCenter/View/15213/Shoreview-Park-Play-Structures-101619
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=741697
+
+Rosie Lee Lane
+
+Six signed approaches on the even side serve 10,
+28, 36, 54, 72 and 90. Face the stair straight on
+at 28 and 90. The plates at 72 and 90 belong to
+opposite ends of a shared wing. These approaches
+serve groups of homes with closed courtyard gates.
+
+For the other 24 even numbers, including 74, the
+registry places every point on one parcel. They
+open at a common view along Rosie Lee. Individual
+unit doors and changes since the street photos
+remain uncertain.
+
+Garage and entrance repairs, older landing record
+https://data.sf.gov/resource/i98e-djp9.json?block=4713&lot=007
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200110110495
+
+Matthew Court
+
+Follow the stair pairs along the south side.
+Search 19 Matthew Court for the lower door.
+On the north side, the patios face the court.
+The game calls the winter route around its open
+end Matthew Court Walk. It passes the rebound
+wall and follows the two rows outside the gates.
+The west gate at 35 Lillian Street faces away
+from the community stair on the court side.
+
+The 15 Matthew numbers follow the city filings.
+Door positions at 14, 18, 21, 22, 23 and 25 are
+inferred from the stair and patio order. The
+exterior gates, roof steps and landing heights
+follow the street photographs and elevation survey.
+
+The city withdrew 24 older numbers on this lot
+along Beatrice, Espanola and Lillian. Each opens
+at a public view of the corresponding street.
+
+Community building and addresses
+https://www.shoreviewsf.com/
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202409231375
+https://data.sf.gov/resource/i98e-djp9.json?block=4713&lot=009
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235108
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235111
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235113
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1235116
