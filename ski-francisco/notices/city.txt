@@ -2803,3 +2803,56 @@ screened openings and winter lighting are estimates.
 https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=15240
 https://data.sf.gov/resource/wv5m-vpq2.json?block=6423&closed_roll_year=2025
 https://www.sfcta.org/sites/default/files/2019-03/Geneva-Harney%20BRT%20Feasibility%20Final%20Report.pdf#page=38
+
+Saddleback and the Carter Street gates
+
+The nine wings above Geneva have 108 San Francisco
+addresses. Their streets are private. Search a home
+or an interior junction to ride to the public apron
+off Carter Street in Daly City.
+
+Red Leaf Court's 800 wing is south of the 900 wing
+on Saddleback Drive. The 1400 and 1500 wings on
+Birchwood Court have separate bridges and roofs.
+Plans locate the wings and stacks of homes. The
+map markers estimate the positions of those stacks.
+
+Street photos, the 2023 laser survey and 2024
+aerial imagery inform the Carter entrance, decks,
+open carports and roofs. Hidden details, finishes
+and the service gate design are estimates. The
+winter enclosure follows the developed hillside.
+
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13165
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13562
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13726
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=13725
+https://sfplanninggis.org/blockbooks/AssessorBlock6423.pdf
+https://rapideditor.org/edit#map=19/37.708509/-122.426928&photo_overlay=streetside&photo=streetside/788142134
+https://rapideditor.org/edit#map=19/37.706768/-122.424543&photo_overlay=streetside&photo=streetside/1357050553
+https://www.openstreetmap.org/node/65461041
+https://www.openstreetmap.org/node/6630492375
+https://www.openstreetmap.org/node/386847331
+
+Victoria Mews and Jack Balestreri Way
+
+Street views on Wisconsin, Carolina and 20th face
+the gates of the private grounds. The upper Carolina
+ski run starts at 20th and descends the public stairs.
+
+The survey and the original plan locate 87 homes
+in 29 stacks. Six roof outlines include 18 buildings,
+decks and the clubhouse. The 23 common-lot labels
+use nearby gates. 548 Wisconsin shares the upper
+gate of the north wing. Exact directories, the
+positions of entrances and hidden terrace details
+are estimates. The winter pool surface is fictional.
+
+https://sfplanninggis.org/blockbooks/AssessorBlock4070.pdf#page=2
+https://data.sf.gov/resource/wv5m-vpq2.json?block=4070&closed_roll_year=2025
+https://data.sf.gov/resource/i98e-djp9.json?block=4070
+https://www.usmodernist.org/HH/HH-1979-03.pdf#page=73
+https://www.btroof.com/project/victoria-mews/
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://rapideditor.org/edit#map=19/37.760517/-122.400223&photo_overlay=streetside&photo=streetside/1356769841
+https://www.sfstairways.com/stairways/jack-balestreri-way/
