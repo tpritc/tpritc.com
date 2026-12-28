@@ -3299,3 +3299,187 @@ https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=23207
 https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=25927
 https://data.sf.gov/resource/wv5m-vpq2.json?block=4591C&closed_roll_year=2025&$select=lot,property_location,year_property_built
 https://data.sf.gov/resource/acdm-wktn.json?block_num=4591C&active=true
+
+Oscar James Residences · Friedell Street
+
+The completed permit correction places 151 on
+lot 212, next to Hudson. The 351 entrance is
+between the wings on lot 673. The two sites
+postdate the building survey. Their exteriors
+follow public plans and photographs of the
+completed buildings. The game keeps the
+private gates closed.
+
+The 350 entrance serves both Pacific Pointe
+wings through Summer Court. Beside Olympia,
+Pocket Park 16 connects Donahue to Friedell.
+The benches and four raised terraces follow
+the city plan and street elevations.
+
+Recesses, thresholds, roof levels on the new
+buildings, solar panels, gates, vegetation,
+colors and winter grades are estimates.
+
+Mithun and Kerman Morris Architects
+https://www.kermanmorris.com/oscar-james-residences
+https://media.api.sf.gov/documents/Approved_Hunters_Point_Shipyard_Phase_1_Block_52__54_Loan_Evaluation_-_LC_3-13-23.pdf#page=98
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202303103451
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201910083919
+
+David Baker Architects and INTERSTICE Architects
+https://www.dbarchitect.com/projects/pacific-pointe-apartments
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201312275134
+https://sfocii.org/sites/default/files/inline-files/6%2C%207%2C%208%20Phase%20I%20Pocket%20Parks%20Schematic%20Design%2C%20December%202010%20%28part%20one%2C%20two%2C%20three%29.pdf#page=112
+
+Shipyard Hilltop · Kirkwood curve
+
+Revised lot lines and completed permits
+identify 21 homes on the curve. The 2023
+survey shows seven lower connecting wings.
+Kirkwood 3 and 29 moved from the common
+parcel to lots 142 and 153.
+
+Number 27 opens at Pocket Park 11
+between 25 and 29. The walk runs between
+four circular beds to the bluff.
+Tread and planter dimensions, concealed
+details, threshold offsets and colors
+are estimates.
+
+San Francisco Assessor · Block 4591C
+https://sfplanninggis.org/blockbooks/AssessorBlock4591C.pdf#page=8
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201712116069
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201712116071
+https://www.buildgc.com/our-work/block-55-hunters-point/
+https://sfocii.org/sites/default/files/2025-05/RESO%2013-2022_POSM%20HPS1%20Contract%20w%20Exh.pdf#page=31
+
+Shipyard · Alma, Engel and Madison
+
+The lower lobbies serve 555 Innes and 50
+Jerrold. Lots 468–479 locate twelve homes
+on Coleman. The 2023 survey supplies their
+stepped roofs. Garden gates stay closed.
+
+Madison and its pavilion follow the LPAS
+elevations, roof survey and completion
+photos. An address plaque identifies
+the recessed lobby at 52 Kirkwood.
+
+The 2014 proposals for 11 Jerrold and
+two rows on Avocet were withdrawn.
+These historical numbers and 355 Avocet,
+the lane parcel, open at the Kirkwood
+bollards. Current dwelling equivalents
+and access beyond the paseo are unverified.
+
+Coleman door order, hidden details,
+thresholds, materials, planting and
+winter grades are estimates.
+
+https://bsm.sfdpw.org/subdmap/subd/RecordedMaps/20209K91401299.pdf#page=3
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201910033486
+https://sfocii.org/files/inline-files/MEMO_HPS%20Block%2052%20Lennar%20SD%20with%20attachments_Updated%206.02.pdf#page=58
+https://sfocii.org/files/inline-files/MEMO_Annual%20Housing%20Production%20Report%20%26%20Attachment%201.pdf#page=38
+https://www.kavamassiharchitects.com/residential-multi-unit-market-rate/the-shipyard-at-hunters-point-block-53-54
+
+Hillpoint Park · Innes Court
+
+The walk from 55 Innes Court reaches
+the Bay overlook and picnic terrace.
+Innes Court Park is the median at 26.
+Stairs and the longer bank traverse
+return to the public Coleman bend.
+
+The two Monarch buildings, 10 Kennedy
+Place and 10 Innes Court have separate
+lobbies. Kennedy's exact entry bay is
+estimated. The Dorris M. Vincent building
+postdates the survey. 275 Coleman and
+11 Innes Court share its Coleman entrance.
+
+Stair grades, terrace widths, rail ends,
+deck thickness, solar panels and finishes
+are estimates. The glazing and play frame
+are original illustrations.
+
+https://sfrecpark.org/Facilities/Facility/Details/Hillpoint-Park-and-Picnic-Area-465
+https://sfocii.org/projects/hunters-pt-ship-yard-1/open-space
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201303263058
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202104269364
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=M1234129
+https://www.vmwp.com/projects/eleven-innes-hunters-point-block-56-affordable-housing/
+
+Palisades · Upper Kirkwood Avenue
+
+The 18 houses follow the lot sequence
+and completed permits. Revised permits
+place 53 on lot 164 and 77 on lot 172.
+The paired stair rooms and deck heights
+follow the 2023 survey. Thresholds,
+balconies and finishes are estimates.
+
+At 75, Hilltop Pocket Park 9 opens onto
+the bluff between 73 and 77. The break
+beside 53 leads to Pocket Park 10.
+Winter grades, benches and planting
+are inferred from plans and photographs.
+
+https://sfplanninggis.org/blockbooks/AssessorBlock4591C.pdf#page=3
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201712116068
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201712116067
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=27352
+https://www.buildgc.com/our-work/block-55-hunters-point/
+https://sfocii.org/sites/default/files/2025-05/RESO%2013-2022_POSM%20HPS1%20Contract%20w%20Exh.pdf#page=31
+https://sfocii.org/projects/hunters-pt-ship-yard-1/open-space
+
+Palou and Crisp · Griffith Street
+
+The warehouse at 990 follows photographs
+of the public side of Palou. The precise
+studio door is unconfirmed. The industrial
+hall at 900 and Building 815 at 50 Crisp
+use historical elevations and 2023 roof
+measurements. Their numbered views stop
+outside the gates. Individual entrances,
+finishes and barrier details are estimates.
+
+The old grading label at 0 Oakdale belongs
+to a subdivided tract. It opens at the
+nearby Reardon field walk and retains the
+land marker on the hillside.
+
+https://oneoffsf.com/studio
+https://www.sfmta.com/media/37439/download?inline=#page=10
+https://data.sf.gov/resource/i98e-djp9.json?block=4591A&lot=007
+https://data.sf.gov/resource/i98e-djp9.json?block=4591A&lot=009
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=21763
+https://data.sf.gov/resource/acdm-wktn.json?blklot=4591D153&active=true
+
+Galvez Overlook and Building 101
+
+Public drawings locate the Coleman
+promenade at 495 and the community
+building at 451 Galvez. The survey
+shows its tilted solar roof. Seat walls,
+lighting and winter grades are estimates.
+
+Shipyard Artists welcome visitors during
+Open Studios and other public events.
+The view of 101 follows the flagpole
+court at the gallery. At other times
+studio visits require an appointment.
+
+Robinson crosses the old footprint at
+102 Horne. 103 has no verified public
+threshold. Both searches open on Coleman
+at Galvez. The land markers remain on
+their original parcels.
+
+https://sfocii.org/sites/default/files/2025-05/RESO%2013-2022_POSM%20HPS1%20Contract%20w%20Exh.pdf#page=31
+https://sfrecpark.org/DocumentCenter/View/26247/HPSY-Website-Map_FINAL
+https://bsm.sfdpw.org/subdivision/recorded/recordedDetail.aspx?rid=27352
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201006174685
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201912300885
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201406309976
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201403211434
+https://shipyardtrust.org/visit/
