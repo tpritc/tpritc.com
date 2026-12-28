@@ -3101,3 +3101,103 @@ https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239720
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239721
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239722
 https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=816151
+
+Dukes Court
+
+The four rehabilitation schedules and city
+directory identify 28 homes on this short
+turn off Cashmere. Each view faces a pair
+of porches or garages. Door order within
+several pairs and marker positions are
+estimates.
+
+Another 52 numbers plot at just two parcel
+points. They open at the Cashmere corner or
+the turn, where their individual buildings
+and entrances remain unverified.
+
+Street photos and the laser survey guide
+the rising west row and the garage stairs.
+The two rows at the far end use the survey
+roofs. The Cashmere rows have fitted hips,
+ridges and vents. Snow ramps and lighting
+are winter interpretations.
+
+https://www.unityhomes.org/
+https://data.sf.gov/resource/3mea-di5p.json?street_name=DUKES
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239654
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239716
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239717
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200910239718
+https://sfpublicworks.org/sites/default/files/K2%20DPW%20Order%28184805%29.pdf
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/ca_m_3712221_ne_10_060_20240520
+
+Lower Cashmere
+
+Ridgeview Terrace has a community building
+at 140 Cashmere. Four neighboring buildings
+each have two numbered stairs. The city
+lists six apartments at each stair address.
+The 2016 site plan places 170 east of 180.
+Exact marker positions and details below
+the eaves are estimates.
+
+At 200 Cashmere the public view faces the
+doors of the Dr. Martin Luther King Jr.
+Center. Its three connected roof sections
+follow the 2023 laser measurements. The
+rear yard stays enclosed in the game.
+
+https://commissions.sfplanning.org/cpcpackets/2015-003067CUA.pdf#page=32
+https://jsco.net/property/ridgeview-terrace-apartments/
+https://felton.org/wp-content/uploads/2025/07/ECE-Overview-One-Pager-8.5x11_2025-07.pdf
+https://data.sf.gov/resource/i98e-djp9.json?block=4710
+https://data.sf.gov/resource/ramy-di5m.json?street_name=CASHMERE
+
+Ridgeview Terrace on Dedman Court
+
+The architect's numbered site plan and four
+renovation schedules place 53 homes along
+the two sides of the bend. 32 shares a
+building with 30. 64 and 66 fall on opposite
+sides of a roof break. Threshold positions,
+snow on the garage stairs and concealed
+finishes are estimates.
+
+The 2016 plan labels the small maintenance
+pavilion as 40. The registry point for 40
+Dedman is on the adjacent pad, where an
+office was proposed. Later surveys show
+the open pad. The search starts at the
+curb facing the walk. The pavilion has a
+separate view. Use of the service area
+and the current door assignment are
+unverified.
+
+https://commissions.sfplanning.org/cpcpackets/2015-003067CUA.pdf#page=32
+https://data.sf.gov/resource/ramy-di5m.json?street_name=DEDMAN
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=9520024
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201603162149
+https://data.sf.gov/resource/acdm-wktn.json?blklot=4710084&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=4710
+
+Hudson, Mendell and La Salle
+
+The 37 numbered entries occupy 30 outlines.
+Individual lots, garage spacing and street
+views distinguish the paired houses and
+1015, 1017 and 1019 Mendell. Hidden plaque
+digits, exact thresholds, colors and snowy
+stair grades are estimates.
+
+The paved walk by 1355 Hudson curves uphill
+toward Dedman, outside the lot fence. The
+street stair serves the house. Access beyond
+the street is unverified. In winter the game
+connects the curve to the clearing.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=4710&active=true
+https://data.sf.gov/resource/ramy-di5m.json?block=4710
+https://rapideditor.org/edit#map=19/37.737292/-122.383897&photo_overlay=streetside&photo=streetside/1356807110
+https://commissions.sfplanning.org/cpcpackets/2015-003067CUA.pdf#page=32
