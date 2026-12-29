@@ -3640,3 +3640,50 @@ are estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7252
 https://data.sf.gov/resource/3mea-di5p.json?street_name=MIDDLEFIELD
+
+Lakeshore · Gellert and Morningside
+
+Corner elevations and street photographs
+locate the 38 numbered dwellings. Roof
+returns guided 17 new profiles. Window
+divisions, sheltered doors and planting
+are estimates.
+
+The small rear trace behind 250 Gellert
+has no confirmed street elevation or
+separate entrance.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7260
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7260&closed_roll_year=2025
+
+Lakeshore · Clearfield and Morningside
+
+The game follows the street elevations
+of 48 homes. Survey measurements guide
+22 new roofs and 26 retained profiles.
+Side entries, light behind high windows
+and the replacement window divisions at
+182 Morningside are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7261
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7261&closed_roll_year=2025
+
+Lakeshore · Morningside at Sloat
+
+The elevations and 26 original roof
+profiles follow public photographs
+and survey heights. Recessed doors
+and stair dimensions are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7258
+
+Lakeshore · Ocean at Morningside
+
+The house at 25 Morningside sits back
+from the street. The game marks the
+house and starts at its driveway.
+The small rear outline at 57 has no
+verified public entrance. Concealed
+details and lighting are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7259
