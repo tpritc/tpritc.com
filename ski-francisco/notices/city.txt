@@ -3587,3 +3587,56 @@ and roof junctions are estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7262
 https://data.sf.gov/resource/wv5m-vpq2.json?block=7262&closed_roll_year=2025
+
+Merced Manor · Riverton at Ocean
+
+Public photographs, parcel records and
+roof returns identify 41 houses. The
+numbered views at 51 and 51 A Riverton
+share one entry. Setbacks, hidden doors
+and winter gardens are estimates.
+
+At 4050 Ocean a parked car faces the
+left garage. The second apron provides
+a diagonal approach.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7253&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7253013
+
+Lakeshore · Everglade at Gellert
+
+Street photographs and active lots
+identify 36 dwellings and the plaque
+at 1701 Eucalyptus. The marker at 1789
+sits inside the same dwelling. Window
+divisions and door offsets are estimates.
+
+Laser returns show the small sloping
+roof behind 1723. Its use and entrance
+are unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7269
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7269&closed_roll_year=2025
+
+Merced Manor · Everglade at Sloat
+
+Two plaques at 32 and 32 A Everglade
+identify homes behind one street front.
+The unit entrance, screened openings,
+garden details and grade are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7254
+https://data.sf.gov/resource/i98e-djp9.json?block=7254&lot=030
+
+Merced Manor · Middlefield and Riverton
+
+Photographs and lot records identify
+48 homes. Roof heights follow the
+survey. The numbered searches across
+Middlefield use the same curb views
+as the neighborhood guide. Door trim,
+materials and concealed stair layouts
+are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7252
+https://data.sf.gov/resource/3mea-di5p.json?street_name=MIDDLEFIELD
