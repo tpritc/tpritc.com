@@ -3687,3 +3687,57 @@ verified public entrance. Concealed
 details and lighting are estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7259
+
+Lakeshore · Country Club and Huntington
+
+Public views and survey heights identify
+27 house exteriors. Scaffolding obscures
+part of 321 and 323 Country Club. Both
+searches share the same frontage.
+Doors, trim and finishes are estimates.
+
+Five earlier Huntington street views use
+curb starts. The garage at 112 is left
+of the street entry in the 1973 and 2022
+views. Its number faces Huntington.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7274
+https://rapideditor.org/edit#map=19/37.731834/-122.496214&photo_overlay=streetside&photo=streetside/1357180602
+
+Lakeshore · Ocean and Country Club
+
+The exterior at 466 and 466 A uses
+one public approach. The number at
+27 Lakeshore faces the right garage
+jamb. Concealed details and winter
+lighting are estimates. The rear roof
+at 21 has no verified public entrance.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7275
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7275023
+
+Lakeshore · Berkshire and Country Club
+
+Street photographs and survey heights
+locate 39 homes. The lower unit at
+284 A Country Club shares the approach
+to 284. Its individual door is unverified.
+Markers at 307 and 311 Lakeshore sit
+inside the surveyed walls. Door offsets,
+finish and snow grades are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7273
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202210174513
+
+Lakeshore · Country Club north
+
+Photographs identify both wings of 443
+Lakeshore. They share one street entry.
+A separate outline in the yard has no
+confirmed public elevation. The new
+number at 495 is on the garage pier.
+Winter grades and hidden doors are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7272
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7272014
