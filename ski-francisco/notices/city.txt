@@ -3483,3 +3483,107 @@ https://data.sf.gov/resource/i98e-djp9.json?permit_number=201912300885
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=201406309976
 https://data.sf.gov/resource/i98e-djp9.json?permit_number=201403211434
 https://shipyardtrust.org/visit/
+
+Merced Manor · Springfield and Everglade
+
+Dwelling fronts follow 2022 street
+photographs. Parcel and address records
+identify the numbers on Ocean, Springfield,
+Everglade and Eucalyptus. Fixtures, concealed
+stairs and window lighting are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7265
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7265&closed_roll_year=2025
+
+Stonecrest, Broadmoor and Winston
+
+The 23 houses follow public elevations
+from 2022 and the roof survey. Concealed
+openings, trim and paint are estimates.
+The city registry places 100 and 100 A
+Winston on one parcel. Both numbers
+open at the same street entrance.
+A separate door is unconfirmed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7232
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7232001K
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202607094764
+
+Denslowe Drive · SF State
+
+Street photographs, parcel lines and the
+laser survey locate 16 buildings. The
+Holloway end includes Ecumenical House.
+Five markers fall just outside their
+surveyed walls in the city registry. The
+game places them inside their outlines.
+Concealed roofs, entrance grades and
+winter finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7238A&active=true
+https://data.sf.gov/resource/3mea-di5p.json?street_name=DENSLOWE
+
+Merced Manor · Riverton and Springfield
+
+Street elevations and the laser survey
+guide the roofs, stairs and garages.
+119 and 121 share one street approach.
+The interior unit location, plaques and
+concealed doorways are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7266&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201707192337
+
+Stonestown · Stonecrest and Rossmoor
+
+The Chinese American International School
+visitor map identifies the main entrance
+on 19th Avenue. The game includes the
+rotunda, arcade, theater and athletic
+center. The low driveway wing is visible
+in 2022 photographs. Its use is unknown.
+
+The 2023 roof survey covers the school
+and surrounding homes. 110 and 120
+Stonecrest open at the same porch.
+Dome details, plaques and winter grades
+are estimates. The uphill Junipero gate
+takes momentum to clear.
+
+https://www.cais.org/about/campus/
+https://www.cais.org/about/campus/cais-theater-parking-and-directions/
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7231&active=true
+
+Lakeshore · Havenside and Everglade
+
+The street photographs and parcel map
+identify all 14 houses and the corner
+entrances. Nine roof profiles were drawn
+using the laser survey. Five retain the
+survey fits. Plaques and concealed roof
+and garden details are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7264
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Lakeshore · Havenside and Westmoorland
+
+The corner houses and side stairs follow
+2022 public views. The setback at 1746
+Eucalyptus, gardens and obscured details
+are estimates. Ten roofs use original
+profiles. Six retain the survey fits.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7263
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7263&closed_roll_year=2025
+
+Lakeshore · Clearfield and Westmoorland
+
+The lot map and street photographs
+place 23 homes. Twenty roof profiles
+were drawn from survey heights. Three
+use the existing fits. Concealed entries
+and roof junctions are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7262
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7262&closed_roll_year=2025
