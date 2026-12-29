@@ -3741,3 +3741,39 @@ estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7272
 https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7272014
+
+Country Club · Huntington loop
+
+Side stair locations follow public views
+and roof measurements. The lower fence
+along 395 Country Club and the tall
+screen beside 401 follow the 2023
+survey. Concealed entrances and board
+details are estimates. Both 131 and 133
+Huntington use the street approach at 131.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7276
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202206216684
+
+Country Club · west curve
+
+Both numbers on the pier at 57 and 59
+Country Club use the same public gate.
+Entry setbacks, glazing and screened
+details use estimates from photographs
+and the survey.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7277
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7277024
+
+Lakeshore · Berkshire Way
+
+Public approaches serve both 207 and
+209 Lakeshore and both 106 and 106 A
+Country Club. Exact door divisions,
+hidden openings and colors are estimates.
+The number at 160 Country Club faces
+the street beside the garage.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7278
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7278019
