@@ -3777,3 +3777,189 @@ the street beside the garage.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7278
 https://data.sf.gov/resource/3mea-di5p.json?parcel_number=7278019
+
+Stonestown · Broadmoor and Stonecrest
+
+The winter approaches follow the stairways
+and driveways of 23 homes. The marker at
+180 Broadmoor sits inside its physical
+outline. Portions of 190's enclosed garden
+and the rear garages are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7235
+
+Stonestown · Merced Branch Library
+
+The branch at 155 Winston opens from
+the Stonecrest plaza. Plans, photographs
+and laser returns locate its folded roof,
+glazed addition and reading garden.
+An uncertain trace along the terrace
+is illustrated as trees and a closed
+garden fence.
+
+The sequence of 12 driveways, house
+elevations and roof silhouettes locate
+222–298 Stonecrest. The mapped lots are
+offset from their roofs by roughly five
+meters. Each marker falls inside both
+the original lot and the matching roof.
+278 includes the lower garden bay on
+19th. That shoulder takes steering.
+Winter grades and screened details
+are estimates.
+
+https://sfpl.org/locations/merced/merced-library-history
+https://sfpublicworks.org/node/34496
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7236&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7236
+
+Stonestown · Junipero Serra Playground
+
+The marker for 300 Stonecrest follows
+the clubhouse and opens from the public
+gate. The sheds above its glazed ends,
+play terrace, courts and backstop follow
+city photographs and survey elevations.
+The original tile patterns refer to
+Laurey Finneran’s two panels. Equipment,
+winter grades and screened openings are
+illustrative. The picnic trellis and
+its two tables follow park photographs
+and laser returns on the south terrace.
+Bench positions and lattice spacing
+are estimates.
+
+https://sfrecpark.org/959/Junipero-Serra-Playground-Picnic-Area
+
+The updated markers for 348 and 356
+Stonecrest lie inside the houses on
+their original lots.
+
+https://www.sfrecpark.org/Facilities/Facility/Details/Junipero-Serra-Playground-252
+https://sfpublicworks.org/project/junipero-serra-clubhouse-and-playground-renovation
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7237
+
+Stonestown · Denslowe and Stratford
+
+The 24 winter frontages follow the
+house outlines, survey and street views.
+71 Denslowe’s original address point
+lies inside its house on lot 019.
+Porch trim and recessed windows are
+estimates. At the bend, moving cars
+sometimes cross the guided approach.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7239
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201903155417
+
+Stonestown · Rossmoor and Elmhurst
+
+Four corner houses keep their survey
+roofs and original address points.
+The balcony rails, covered approaches
+and stair flights follow May 2022
+street views. Screened details, winter
+grades and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7230&active=true
+
+Stonestown · 19th and Eucalyptus
+
+The garden fence, roof and dental
+frontage at 3100 19th follow public
+street views and laser returns. The
+number now marks the cottage. Trees
+screen a possible shed. Its identity
+and shape remain unconfirmed.
+
+https://www.ezsmilefamily.com/contact-us/san-francisco-office/
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7228&active=true
+
+Stonestown · The twin stairs
+
+The public approaches on Eucalyptus,
+Elmhurst, Rossmoor and Junipero Serra
+follow nine buildings and 16 addresses.
+The four labels 115–123 Eucalyptus
+share the paired stairs. 310 and 312
+share a hooded entry. Lots 011 and 012
+meet at the arched stair to 320 and 322.
+
+Small plaques at the corner are hard
+to read. The street registry and the
+openings suggest the lower approach
+for 109 Eucalyptus and the boulevard
+stair for 300 Junipero Serra. These
+door assignments are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7229A&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7229A&closed_roll_year=2025
+https://data.sf.gov/resource/i98e-djp9.json?block=7229A
+
+Stonestown · The even side of Denslowe
+
+The 16 houses along the 19th Avenue
+edge follow street elevations and
+surveyed outlines. Six older points
+in the yards now mark their houses.
+Rear glazing, finishes and the roof
+at the back of 70 are estimates.
+An outbuilding behind 90 has a visible
+roof but no verified public frontage.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7238&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Stonestown · Holloway at SF State
+
+Street elevations and the survey
+locate 31 homes between Stratford
+and Denslowe. Three roof corrections
+on Denslowe follow the laser returns.
+Step dimensions and hidden openings
+are estimates. The approaches lead
+toward the SF State crossing. Moving
+traffic can delay rides on Holloway.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7239A&active=true
+https://www.sfmta.com/stops/19th-ave-holloway-ave-sf-state-13358
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Stonestown · Broadmoor and Junipero Serra
+
+Nineteen detached homes use their
+survey roofs and original street
+addresses. Stair heights, enclosed
+entries and rear garages are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7234&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Stonestown · Winston and Broadmoor
+
+Twenty-three houses follow their public
+street elevations. One point at 600 Junipero
+Serra moves inside the same house. Winter
+steps and enclosed side and rear details are
+estimates.
+
+A screened outbuilding behind 40 Winston has
+no verified public entrance. Moving cars
+occasionally interrupt the snowmobile route.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7233&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7233
+
+Stonestown · Rossmoor Bend
+
+The 13 homes around the bend use
+their original address points. The
+garage gable at 80 Rossmoor extends
+to the street-side break in the laser
+survey. Stairways, screened openings
+and finishes are estimates. The gate
+at 185 Eucalyptus stays closed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7229&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
