@@ -4041,3 +4041,142 @@ corner. Its garage is unverified.
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7243&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=7243
 https://parkmerced.com/contact/
+
+Lakeside Village · Ocean and Eucalyptus
+
+The east wing at 2621, the west office
+at 2633 and the court at 2623 follow
+the city site plan. 2611 shares the
+2621 approach. Signs and seasonal
+furniture are illustrative.
+
+The posted salon number 2671 and the
+older 2669 permit share a doorway.
+Upper suite access, rear steps and the
+medical building’s drive-through
+clearances are estimates.
+
+The 1941 four-unit description of
+126 Eucalyptus matches the flats
+at 124–136. The shared east entrance
+is estimated. The illuminated number
+plates are illustrated.
+
+https://commissions.sfplanning.org/cpcpackets/2019-006116CUA.pdf#page=17
+https://www.inglesidelight.com/pinkie-nails-ocean-avenue-lakeside-village-san-francisco/
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7226&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7226
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7226&lot=001&closed_roll_year=2025
+https://www.apartments.com/126-eucalyptus-dr-san-francisco-ca/qwqg6rw/
+
+Lakeside Village · Lakeside Landing
+
+2504 Ocean is the operator’s address
+for the community square on lot 013.
+It shares the outdoor view with 2522.
+The stage, picnic boat, gardens and
+chessboard follow public photographs.
+Sizes and winter grades are estimates.
+
+The adjoining shops at 2528, 2532 and
+2536 have separate views. The eastern
+threshold at 2528 is estimated. 90
+Woodacre opens at the corner office,
+and 64 and 68 share one gated walk.
+The rear outline on lot 006 awaits
+exterior evidence.
+
+https://lakeside.mainfare.com/lakeside-landing
+https://www.sfculturalheritage.org/report/2eda77cf-8777-43b2-a96a-d4be91f1c2a7
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7225&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7225
+
+Lakeside Village · Ocean and Woodacre
+
+Two parcels lie beneath the bank
+roof. 2608 is the storefront on lot
+002. The OMI Senior Center on lot
+002B uses the 2616 entrance. 2612
+shares its public approach. The
+florist at 2626 occupies the west
+bay on lot 002A.
+
+The reconstructed hip follows
+laser elevations. Awning sizes,
+winter grades and recessed
+details are estimates.
+
+https://data.sf.gov/resource/wv5m-vpq2.json?block=7224&closed_roll_year=2025
+https://www.gochicken2608.com/
+https://www.inglesidelight.com/omi-senior-center-lakeside-village/
+https://amysticgarden.com/about-us/
+
+Lakeside Village · The Lagunitas corner
+
+Ben Tre opens at the arched stair on the
+former bank corner at 2650 Ocean. Three
+additional numbers share this approach. Bay
+Pocha at 2642 shares a street view with
+2646. The narrow side entrance and recent
+glazing are estimates.
+
+Twelve homes have individually drawn fronts
+and approaches. Recessed returns and some
+door locations are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7223&active=true
+https://bentrerestaurant.com/contact
+https://baypocha.menu11.com/
+
+Merced Manor · Ocean and Beachmont
+
+The Unity tower, nave and two flights
+of stairs follow the survey and street
+photographs of 2690 Ocean. The roof
+across lots 003 and 003A covers
+separate shop entrances. 2674, 2676
+and 2680 share the court on lot 003A.
+Their suite order, concealed openings
+and winter stair heights are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7220&active=true
+https://www.sfculturalheritage.org/report/8e2408d3-13c8-489f-abb7-b0592a8c3186
+https://www.sfculturalheritage.org/report/5e30b75d-eb80-428c-9bda-732c3aaa3485
+
+Lakeside Village · Cranleigh and Lagunitas
+
+The ten homes preserve their individual
+windows, roof profiles and stair approaches.
+The marker for 1 Cranleigh sits inside the
+corner house. The screened doors at 16 and
+20 Lagunitas and the winter thresholds are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7222&active=true
+
+Merced Manor · Beachmont and Lagunitas
+
+Along the bend below Sloat, 21 street fronts
+use one numbered view apiece. Three dormers
+rise above the doorway at 55 Lagunitas.
+Colors, concealed thresholds and stair
+dimensions are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7221&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7221
+
+Cranleigh Drive · Sloat Bend
+
+An arc of sidewalk skirts the planted bank
+between Cranleigh Drive and the M Ocean View
+tracks. The warning board follows the mapped
+rail centers. Planting, lettering, and
+winter surface heights are estimates from
+the May 2022 street views and the 2023
+survey.
+
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=7222A001
+https://data.sf.gov/resource/gtnh-hgvs.json?land_id=268
+https://rapideditor.org/edit#map=19/37.734142/-122.472341&photo_overlay=streetside&photo=streetside/1357700787
+https://rapideditor.org/edit#map=19/37.734325/-122.471857&photo_overlay=streetside&photo=streetside/1357701276
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
