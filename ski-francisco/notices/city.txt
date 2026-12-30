@@ -4180,3 +4180,135 @@ https://data.sf.gov/resource/gtnh-hgvs.json?land_id=268
 https://rapideditor.org/edit#map=19/37.734142/-122.472341&photo_overlay=streetside&photo=streetside/1357700787
 https://rapideditor.org/edit#map=19/37.734325/-122.471857&photo_overlay=streetside&photo=streetside/1357701276
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · 20th and 21st Avenues
+
+The winter façades on 26 separate
+homes use the original street points
+and six corrected roof profiles.
+3084 opens from the curb beside the
+house. Recessed entries, winter stair
+heights and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7218&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · Ocean gables
+
+The turn from 21st to 22nd passes
+16 houses with their original address
+points. Recessed details, plaques
+and stair dimensions are estimates.
+The later appearance of 3025 21st
+after renovation remains unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7217&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7217
+
+Merced Manor · Melba and 22nd
+
+The Ocean porch belongs to 2955.
+The registry point for 10 Melba
+falls inside the same lot. A separate
+door by the garage is visible but
+its number remains unverified.
+10 Melba opens from the public curb.
+Stair proportions, finishes and
+screened openings are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7216&active=true
+https://data.sf.gov/resource/3mea-di5p.json?address=10%20MELBA%20AVE
+https://data.sf.gov/resource/i98e-djp9.json?block=7216
+
+Merced Manor · 24th and 25th
+
+The 22 street elevations include
+19 stairways. Five roof profiles
+follow the 2023 survey returns.
+The marker for 3025 24th lies inside
+the same lot and house. Winter steps,
+hidden entries and colors are
+estimates. Traffic can delay a turn
+onto the avenues.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7213&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · 23rd Avenue
+
+Twenty frontages face the avenues.
+The snowmobile guide to the Ocean
+end of 23rd starts past both lanes
+of Sloat. Screened openings, winter
+steps and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7214&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7214
+
+Merced Manor · Eucalyptus and Inverness
+
+Twenty-one exteriors use the 23 original
+registry points. On 25th, 3015 A and 3075 A
+share their respective main approaches.
+Separate doors for these units remain
+unverified. Steps and recessed finishes are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7212&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7212
+
+Merced Manor · Inverness at Ocean
+
+Individual street views and roof returns
+inform the gables, balcony returns and front
+stairs along Inverness, 26th and Ocean. Side
+doors, paint and winter stair dimensions are
+estimates. At 124 and 150 Inverness the
+numbered approaches face the same entrances
+as the neighborhood views.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7211&active=true
+
+Merced Manor · 19th at Ocean
+
+Twenty-one street elevations use
+the original 22 address markers.
+220 and 222 Eucalyptus share one
+porch view. Separate access to the
+first-floor unit is unverified.
+The adjacent garden lot shares the
+number 3090 with the house on 20th.
+Setbacks, hidden details and winter
+steps are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7219&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201802262260
+
+Merced Manor · Melba and 23rd
+
+A red door sits above the angled stair at 65
+Melba. At 3040 on 23rd, the gable and bay
+project beside a longer flight of steps.
+
+Street photographs and measured roof heights
+identify 22 homes. Seven roofs use new fits.
+Trim, winter steps and screened doorways are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7215&active=true
+https://data.sf.gov/resource/ynuv-fyni.json?$where=mblr%20like%20%27SF7215%25%27
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · The Eucalyptus stairs
+
+At 650 Eucalyptus a long stair turns toward
+24th. The smaller eastern door opens at
+garage level in the street photo. At 430 the
+entry sits behind the taller garage wing.
+Trees obscure parts of the upper windows and
+roof. Step spacing, thresholds and finishes
+are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7214005
+https://data.sf.gov/resource/acdm-wktn.json?blklot=7216011
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
