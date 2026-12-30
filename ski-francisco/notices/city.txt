@@ -4559,3 +4559,145 @@ the photographs and the 2023 roof survey.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3254&active=true
 https://www.outsidelands.org/balboa-terrace.php
+
+Balboa Terrace · Monterey and Darien
+
+The assessor views distinguish 1535 Monterey
+from the detached garage on its drive. The
+two numbers at 1601 share a street gate. The
+lower unit’s entrance, deep portals and
+obscured finishes are estimates.
+
+The street view at 225 San Benito opens from
+the curb opposite the arches.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3260&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3260
+
+Balboa Terrace · Aptos and San Aleso
+
+Street views and the 2023 roof survey inform
+the arched galleries, entry flights and
+corner homes. Screened thresholds and colors
+are estimates. At 130 and 180 San Aleso,
+street and numbered views share the curb
+approaches.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3262&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3262
+
+Balboa Terrace · The Stoner model home
+
+At 540 Darien, the turret, portal and half-
+timbered gables draw on the 1928 model home
+photograph and the present outline. The
+neighboring parcel at 10 Aptos has an
+outdoor view from the street.
+
+The Upland garage faces the alley mouth.
+Timber details, winter stairs and planting
+are illustrated estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3261&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=3261002
+
+Balboa Terrace · Westgate and San Aleso
+
+The survey and street photographs guide the
+gabled windows, porches and 22 stair
+approaches. The number at 199 San Aleso
+opens facing the right staircase. Screened
+entries, exact riser heights and colors are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3264&active=true
+
+Balboa Terrace · Santa Ana and San Benito
+
+The houses, porches and front stairs along
+the greenway follow assessor and street
+photographs and the roof survey. The view at
+301 Santa Ana faces the steps from across
+the street. Rear structures, finishes and
+sheltered doors remain uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3259&active=true
+
+Balboa Terrace · Aptos bend
+
+Thirty-one houses have street elevations,
+including 11 reconstructed roof profiles.
+Doorways behind the porches, step dimensions
+and finishes are estimates.
+
+At 170 Aptos and 385 San Benito, the
+numbered and neighborhood views line up with
+the stair on the right. Map points at 190
+Aptos and 347 San Benito fall inside their
+houses.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3267&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3267030
+
+Aptos Middle School and Playground
+
+The school entrance at 105 Aptos faces the
+carved auditorium front. The city locates
+Aptos Clubhouse at 139 inside the
+playground. Its numbered approach opens on
+the public park walk. The athletic field has
+a separate overview.
+
+The two addresses use the current school and
+park lots. The gate marker, equipment
+dimensions, stair profiles and winter
+planting are illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3266A&active=true
+https://www.sfusd.edu/school/aptos-middle-school
+https://data.sf.gov/resource/2mqz-ak5w.json?address=139%20APTOS%20AVE
+https://www.openstreetmap.org/way/392025586
+
+Balboa Terrace · Darien at Westgate
+
+These twelve winter exteriors include five
+reconstructed roof profiles. At 1425
+Monterey, the public view opens on the
+numbered garage apron. The pedestrian
+doorway there is obscured. Details of the
+other porches, steps and finishes are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3263&active=true
+https://sfplanninggis.org/blockbooks/AssessorBlock3263.pdf
+
+Balboa Terrace · Westgate at Ocean
+
+The twelve houses face Westgate and Kenwood.
+At the Ocean corner a transverse stair rises
+beside the signal. The garage at the end of
+Kenwood faces the public fence.
+
+The city lists 73 Westgate as a ground-floor
+unit at the house marked 75. Both searches
+frame the same frontage. The door for 73
+remains unverified.
+
+The roof edges, recesses and scaled steps
+follow the 2023 laser survey and street
+views from 2014 and 2022. Screened details
+and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3269&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201903185546
+
+Balboa Terrace · Westgate and Kenwood
+
+Fourteen façades follow the gables, arched
+entries and returned bays on Westgate. Four
+roofs use new plane fits. Stair depths and
+finishes are estimates. Seven small rear
+outlines have no verified public frontage.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3265&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
