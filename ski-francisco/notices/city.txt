@@ -4835,3 +4835,194 @@ https://data.sf.gov/resource/gtnh-hgvs.json?land_id=183
 https://rapideditor.org/edit#map=19/37.726117/-122.466879&photo_overlay=streetside&photo=streetside/1357726379
 https://rapideditor.org/edit#map=19/37.72597/-122.466839&photo_overlay=streetside&photo=streetside/1357726383
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Ingleside Terraces · Moncada at Ocean
+
+This block has 17 modeled exteriors. The two
+doorways at 2429 and 2433 Ocean face the
+same walk. The Moncada houses include
+illustrated winter stairways and estimated
+screened details.
+
+INNsight lists its corporate office at 2445
+Ocean. The model uses the street elevation
+documented before the proposed
+redevelopment.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6902&active=true
+https://www.innsight.com/terms
+https://www.inglesidelight.com/ingleside-medical-row-2429-ocean-avenue/
+https://www.loopnet.com/Listing/2429-2433-Ocean-Ave-San-Francisco-CA/32584375/
+
+Ingleside Terraces · El Plazuela and Mercedes
+
+The two streets and Junipero Serra frontage
+include 33 numbered buildings and three
+unnumbered garages. At 35 Mercedes, the
+approach serves three garage bays. Number 49
+marks a separate wooded lot. Snow, stair
+elevations and screened details are
+estimates. Thirteen rear traces lack a
+confirmed street elevation.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6905&active=true
+https://data.sf.gov/resource/wv5m-vpq2.json?block=6905&closed_roll_year=2025
+
+Ingleside Terraces · Junipero Serra at Ocean
+
+The office block has a recessed stair facing
+Junipero Serra and a second frontage on
+Ocean. The plate at 2499 is illustrated.
+PopPack identifies its packaging technology
+office at 301 Junipero Serra.
+
+The substation and east annex are separate
+exteriors. The winter mural, service entries
+and screened details are interpretations.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6901&active=true
+https://www.poppack.com/contact-us/
+
+Ingleside Terraces · Ocean studios
+
+An art studio and its neighboring doors at
+2381 through 2387 share a gabled building.
+Two map points were moved east to match the
+street photograph and the lease. Comedia
+lists its office at 2355. The view faces the
+commercial frontage.
+
+At 20 Paloma the porch follows the 1956
+assessor photograph. Other views draw on the
+city survey, dated photographs and the 2023
+laser survey. Colors, steps and screened
+details are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6903&active=true
+https://www.ccartsandcrafts.info/about-4
+https://www.showcase.com/2381-2387-ocean-ave-san-francisco-ca-94127/24772748/
+https://www.comediadesign.com/contact
+https://www.comediadesign.com/creative-capital
+
+Ingleside Terraces · Moncada and Paloma
+
+At the Paloma and Moncada entrances to
+Ingleside Terraces, paired piers and
+lanterns mark the corners. The low caps,
+stone courses and finials are illustrated
+from street photographs and the 2023 laser
+survey.
+
+At 130 Paloma, the front chimney stands
+between two shuttered windows. A curling
+fascia shelters the steps on the right. The
+narrow return and dormer follow the 1956 and
+2022 photographs. The shaded threshold and
+number plate are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6904&active=true
+https://sfog.us/homes/Gateways.htm
+https://rapideditor.org/edit#map=19/37.728692/-122.469962&photo_overlay=streetside&photo=streetside/1357726622
+
+Ingleside Terraces · Moncada and Mercedes
+
+Three arched lights and a grille mark 225
+Moncada. Across the block, a raised,
+balustraded terrace and a glazed wing frame
+140 Cedro. Three detached garages face
+public streets.
+
+Dated street and assessor photographs and
+the 2023 survey inform the roof profiles and
+details. Grille patterns, stair dimensions
+and sheltered entries are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6907&active=true
+
+Ingleside Terraces · Cedro and Ocean
+
+At 2235 Ocean the white gate faces a steep
+gable and divided bow window. The street
+number and view follow that house. At 2297
+and 2299 both searches frame the stair and
+balcony. The individual unit doors remain
+uncertain.
+
+The arched gable at 244 Moncada and the low
+gateway piers follow the street photographs
+and roof survey. Scaled details, garden
+gates and sheltered thresholds are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6908&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6908006
+https://rapideditor.org/edit#map=19/37.728335/-122.467733&photo_overlay=streetside&photo=streetside/1357180241
+
+Ingleside Terraces · Cerritos garden steps
+
+At 20 Cerritos the center stair turns
+between railings beneath a pediment. At 99
+Cedro arched lights face the street below
+two dormers. Seven garages have their own
+frontage on Cedro.
+
+Colors, glazing and the proportions of steps
+and railings follow dated street photographs
+and the survey. Details hidden by planting
+are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6909&active=true
+
+Ingleside Terraces · Garden arches
+
+Two arched garage openings stand beside the
+raised porch at 100 Cerritos. At 135 Cedro
+the walk climbs between a gable and a bow
+window.
+
+City records place 24 Mercedes and 149 Cedro
+on vacant lots. The views face the lawns
+from the public streets. Individual gates
+remain unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6910&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=6910009
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=6910009A
+
+Ingleside Terraces · Lunado from Estero
+
+The short front walk at 175 Lunado
+approaches a Tudor gable. At 143 the arched
+porch sits between banks of tall windows.
+The frontage at 107 follows the addition
+permit, construction photographs and laser
+survey. Its finished appearance is
+estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6911&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6911005A
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=200805272962
+
+Ingleside Terraces · Garden flights
+
+At 100 Moncada the flight rises along the
+wall into a central arch. The setback and
+tiled gables follow the 2023 laser returns.
+At 250 the stair runs beside the three
+arched windows to a shaded side door.
+
+On Cerritos the planted slope leads to
+a passage on the right at 50 and a porch
+on the left at 70. The rails, shallow
+arches and number plates are illustrated.
+Roof ridges and the rear well at 50 follow
+the laser survey. The individual entries
+in the street guide link to the original
+assessor and street photographs.
+
+In Lakeshore and Merced Manor, small game
+plates identify homes approached from
+the garage frontage. Their positions
+are approximate.
+
+https://usgs-lidar-public.s3.us-east-1.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
