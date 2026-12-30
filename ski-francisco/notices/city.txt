@@ -3963,3 +3963,81 @@ at 185 Eucalyptus stays closed.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=7229&active=true
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Stonestown · Lyndhurst at Stratford
+
+Thirty-three numbered exteriors line the
+diagonal junction and the two streets to its
+south. Drives and winter stair grades follow
+the front elevations. Recessed finishes and
+concealed returns are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7240&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7240
+
+Stonestown · North of Holloway
+
+The original point at 1420 Holloway lies
+within both the house and its lot. The two
+shapes overlap by 88 percent. The boundary
+remains uncertain. Side doors, lights and
+decorative finishes are illustrative. Cars
+can occupy the route along Stratford and
+across Holloway.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7240A&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7240A
+
+Stonestown · Stratford Bend
+
+Forty-six houses south of Holloway follow
+the street elevations. Fourteen roof
+corrections follow the 2023 returns. The
+curb views leave room for passing traffic.
+Stair proportions and enclosed doors are
+estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7241&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7241
+
+Stonestown · Stratford to Banbury
+
+Twenty-four houses, 26 garages and 12 roof
+corrections line the turn between Stratford,
+Banbury, Denslowe and Holloway. The roof
+setbacks and sheltered entries are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7242&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7242
+
+Stratford and Banbury · The forecourt
+
+The 2022 street photographs and 2023 laser
+survey inform 37 homes and the station on
+the triangular corner. At the station, the
+deck and pump islands frame an open drive to
+the booth.
+
+The paired numbers on Stratford and 19th
+share approaches. Screened doors, balcony
+trim, canopy underside and pump details are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7244&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Parkmerced · Denslowe and Banbury
+
+Twelve homes along Denslowe and one on
+Banbury meet the public walk. Seven roof
+profiles use new planes. The recessed
+entries, screened details and winter
+finishes are estimates.
+
+The house at 50 Banbury opens from the
+corner. Its garage is unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7243&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7243
+https://parkmerced.com/contact/
