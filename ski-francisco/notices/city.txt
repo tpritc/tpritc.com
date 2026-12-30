@@ -4312,3 +4312,128 @@ are estimates.
 https://data.sf.gov/resource/acdm-wktn.json?blklot=7214005
 https://data.sf.gov/resource/acdm-wktn.json?blklot=7216011
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · 24th and Ocean
+
+The corner porch and main wing at 3250 Ocean
+share an address. At 2909 24th the marker
+moves inside its roof. The two unnumbered
+rear structures behind 2909 and 2929 await
+public exterior evidence.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7208&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7208
+
+Merced Manor · 26th at Sloat
+
+Twenty-eight numbered houses follow the
+survey and street elevations. Ten roof
+profiles are refitted. The boulevard starts
+face the houses obliquely. The posts at 901
+partly screen the door. Hidden details and
+winter stair heights are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7209&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7209
+
+Merced Manor · The Sloat gates
+
+The 31 exteriors include a corner wing. All
+32 registry labels keep their original
+points. At Sloat, 421 shares the closed gate
+marked 401. A separate 421 entrance remains
+unverified. Step dimensions and obscured
+doors are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7204&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7204
+
+Merced Manor · 26th and Inverness
+
+Twenty-seven frontages complete the run
+around the earlier houses. The retaining
+wall and closed gate at 2925 and the garden
+wall at 2999 follow street views. Winter
+grade and screened details are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7210&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7210
+
+Merced Manor · Reservoir and Central Pump Station
+
+The 23rd Avenue stairs climb past the 1936
+inscription to the reservoir deck and the
+valve house. A second pair climbs from 22nd.
+The estimated step heights follow the
+survey.
+
+At the pump station the two numbers on 23rd
+lead to the same drive gate. The game adds
+a softly lit blue plate at the shared stop.
+Sloat has its own view of the portico.
+A small rear outline remains unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7206&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=7206
+https://files.sfplanning.org/documents/environmental/2023-005928ENV_FMND_WPEFWS.pdf
+https://artandarchitecture-sf.com/when-infrastructure-buildings-kept-beauty-in-mind.html
+
+Merced Manor · From Sloat to Ocean
+
+Thirty houses face the surrounding streets.
+Their 23 stairways are skiable. Hidden
+entrances, tread heights and colors are
+estimates. The units at 2941 and 2941 A on
+23rd use the same public view.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7207&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201811095563
+
+Merced Manor · Sloat and the temple steps
+
+Twenty-five street elevations face Sloat,
+19th, 20th and Ocean. Both numbers at
+2990–2992 on 20th share an approach. The
+fenced seasonal lot at 307 and 317 Sloat has
+an outdoor view.
+
+Steps lead to the raised temple entrance on
+Ocean. Tread heights, colors and screened
+details are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7203&active=true
+https://sfplanninggis.org/pim/?search=7203006A
+https://sfplanninggis.org/pim/?search=7203013
+https://sfplanninggis.org/pim/?search=7203014
+
+Merced Manor · Two avenues at Sloat
+
+Thirty homes face Sloat, Ocean, 21st and
+22nd. A 2005 street photograph of 2967 on
+21st shows the raised entrance behind the
+two trees. The winter steps, finishes and
+screened portions of the façades are
+estimates.
+
+The marker for 2990 on 22nd sits inside the
+house on lot 007A. The view faces a
+shuttered gable and round window.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=7205&active=true
+https://www.compass.com/homedetails/2967-21st-Ave-San-Francisco-CA-94132/1QJQ3K_pid/
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Merced Manor · The two arches on 26th
+
+At 2945 a tiled turret rises beside the
+stairs. Across the street at 2966 the long
+arched opening faces the lawn. Seven earlier
+homes on Inverness have one named entrance
+beside the garage. Roof slopes follow the
+laser survey. Balcony relief, step
+dimensions, lighting and concealed details
+are estimates.
+
+https://sf1976.com/#parcel=7210003A
+https://sf1976.com/#parcel=7209008B
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
