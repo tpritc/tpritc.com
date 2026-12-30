@@ -4701,3 +4701,137 @@ outlines have no verified public frontage.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3265&active=true
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Ingleside Terraces · Lunado and Urbano
+
+The rotunda, street stairs and four separate
+garages follow public photographs and the
+roof survey. Screened doors, railings and
+finishes are estimates. The approaches at
+136 and 140 Lunado Way face the houses at
+the street end of each drive.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6912&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=6912
+
+Ingleside Terraces · North of the Sundial
+
+Twenty-two street fronts were modeled around
+Borica, Urbano and Entrada. Four earlier
+models now share their curb views with
+numbered searches.
+
+A 1957 assessor photograph and the 2022
+street view inform the garage, three arches
+and raised porch at 20 Entrada. Unit 20 A
+uses this approach. Separate access is
+unverified. The plate, depth of the entrance
+and winter step heights are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6917&active=true
+https://sfpropertyphotos.s3.us-east-1.amazonaws.com/6917005_BOX_3_BUNDLE_1179_20%20ENTRADA.pdf
+https://rapideditor.org/edit#map=19/37.724915/-122.468132&photo_overlay=streetside&photo=streetside/1357726273
+
+Ingleside Terraces · Borica and Entrada
+
+Ten houses and two street-facing garages
+meet the court and Borica Street. Paint,
+stair dimensions and hidden thresholds are
+estimates. Two rear elevations lack a clear
+view from the street.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6918&active=true
+
+Ingleside Terraces · Urbano bend
+
+Twenty-nine homes and the Estero garden
+garage follow the street elevations. Eight
+roofs have newly fitted planes. Entrances,
+rails and stair dimensions include
+estimates.
+
+A permit at 450 Urbano describes a rear
+unit. 450 A shares the street approach to
+450. Separate access and the appearance of
+the finished unit are unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6916&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202510278214
+
+Ingleside Terraces · Cerritos Gate
+
+Twenty-eight homes use 29 numbers. The drive
+at 45 Cerritos leads to the Tudor house,
+with a separate small structure behind it.
+The number at 282 Urbano opens at the stair.
+
+The gateway piers stand on the public walk.
+The winter layout leaves additional
+clearance around the curb pier. Screened
+entrances, trim and heights include
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6913&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=6913026
+https://rapideditor.org/edit#map=19/37.727053/-122.466819&photo_overlay=streetside&photo=streetside/1357699948
+
+Ingleside Terraces · Entrada Court
+
+An arched upper window lights the recessed
+porch at 96 Entrada. At 445 Urbano the gable
+rises above the shuttered arch.
+
+The first-floor unit at 80 A Entrada shares
+the street gate of 80. Its separate door and
+eight rear structures remain unverified.
+Winter steps, colors and screened openings
+are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6917A&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202401264778
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=871243
+
+Ingleside Terraces · Sundial Park
+
+The winter dial follows San Francisco
+Landmark 293. The southeastern start
+leads under the raised north tip. The
+other view overlooks the compass garden.
+The cast seats and inscribed hour marks
+follow Derek A. Cinpak’s Historic
+American Landscapes Survey and Richard
+Karis’s observations. Carvings, planting,
+the raised date stone and snow depth
+are illustrated.
+
+https://sfgov.legistar.com/LegislationDetail.aspx?GUID=2DF3267D-4963-41CD-BD5F-E251D762B9EA&ID=4921598
+https://commissions.sfplanning.org/hpcpackets/2021-000795DES%20Ingleside%20Terraces%20Sundial%20%26%20Sundial%20Park.pdf
+https://www.sfog.us/homes/ca4152data.pdf
+https://www.sfog.us/solar/sundial_accuracy.htm
+https://www.sfog.us/sundial.html
+
+Lunado Court · Oval Lawn
+
+The small raised oval on Lunado Court
+follows the public lot, the curb visible in
+May 2022 and the 2023 ground survey. Curb
+seams and snow depth are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=6912A001
+https://data.sf.gov/resource/gtnh-hgvs.json?land_id=272
+https://rapideditor.org/edit#map=19/37.725708/-122.470626&photo_overlay=streetside&photo=streetside/1357727964
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Corona Court · Basket Swing
+
+The fork, suspended basket and curved walk
+follow public views of the Corona Court
+island from May 2022. The swing is a dated
+detail. Branches, rope lengths and the
+winter surface are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=6913A001
+https://data.sf.gov/resource/gtnh-hgvs.json?land_id=183
+https://rapideditor.org/edit#map=19/37.726117/-122.466879&photo_overlay=streetside&photo=streetside/1357726379
+https://rapideditor.org/edit#map=19/37.72597/-122.466839&photo_overlay=streetside&photo=streetside/1357726383
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
