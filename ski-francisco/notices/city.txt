@@ -4437,3 +4437,125 @@ are estimates.
 https://sf1976.com/#parcel=7210003A
 https://sf1976.com/#parcel=7209008B
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Balboa Terrace · The western gateway
+
+The Tudor gallery, church arches
+and garden approaches follow the
+street photographs and survey.
+161 Junipero Serra and 150 San Rafael
+open at the two greenway mouths.
+2145 Monterey opens at the drive
+court. These are outdoor views
+from public streets. A separate
+rear roof has no verified frontage.
+Finishes and stair widths are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3250&active=true
+https://sfplanning.org/sites/default/files/documents/preserv/ResidenceParksHCS/2014.0263U_Gardens_In_The_City_HCS_draft-Oct2016.pdf
+
+Balboa Terrace · San Fernando greenway
+
+The two common walks serve the
+open parcel at 239 San Fernando
+between 235 and 241. The street
+view there faces the greenway.
+Nineteen houses keep individual
+approaches. Winter steps, screened
+openings and finishes are estimates.
+Seven rear traces await exterior
+evidence.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3252&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3252005
+
+Balboa Terrace · Gregangelo Museum
+
+The landmark photographs inform the
+curtained entrance at 225 San Leandro. Its
+enamel and brass details are original
+illustrations. The common greenway at 231
+opens from the west and crosses the alley.
+
+Eighteen houses and a garage have detailed
+street elevations. Screened doors, window
+glazing and stair heights are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3253&active=true
+https://files.sfplanning.org/documents/preservation/LM318.pdf
+
+Balboa Terrace · Commodore Sloat School
+
+The portico, paired classroom roofs, garden
+gallery and stairs follow the school
+photographs, walk audit and laser survey.
+Rails and winter tread heights are
+estimates. The lobby and yard gates stay
+closed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3256&active=true
+https://www.sfusd.edu/school/commodore-sloat-elementary-school
+https://www.sfmta.com/media/44402/download?inline
+https://commodoresloat.com/about/tours/
+
+Balboa Terrace · St. Francis’ Church
+
+The parish lists 399 San Fernando. The
+street range starting at 301 shares its
+arched arcade. The dome, nave window and
+steps draw on public plans and street
+photographs.
+
+348 San Leandro marks the common greenway.
+Both numbers at 360 use one street view.
+Screened openings and steps are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3257&active=true
+https://stfrancisepiscopal.org/location-hours-and-contact-details/
+https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2015-010615CUA.pdf#page=56
+
+Balboa Terrace · The south greenway
+
+The walk at 349 San Leandro crosses the
+block to Santa Ana. The corner entrance on
+Darien serves 300. City records assign 302
+to a second unit in a converted garage. Its
+approach faces the parcel from Darien
+pending confirmation of a separate public
+gate.
+
+Roof profiles and street stairs follow the
+photographs and laser survey. Screened doors
+and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3258&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202510248145
+https://commissions.sfplanning.org/cpcpackets/2017-000433DRP.pdf#page=188
+
+Balboa Terrace · San Rafael greenway
+
+Parallel walks and a circle at the rear
+drive cross the lawns between San Rafael and
+San Fernando. A flared gable shelters the
+door at 125 San Rafael. The north arcade at
+155 faces the walk.
+
+Stoop heights, fence profiles and the path
+alignment beside the houses are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3251&active=true
+https://commissions.sfplanning.org/hpcpackets/2014.0263U.pdf#page=129
+
+Balboa Terrace · Darien and San Benito
+
+Arched entries, pillars and raised landings
+face the streets. Three unnumbered garages
+have doors on Darien or Monterey.
+
+Stair dimensions, window details and
+screened lower walls are illustrated from
+the photographs and the 2023 roof survey.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3254&active=true
+https://www.outsidelands.org/balboa-terrace.php
