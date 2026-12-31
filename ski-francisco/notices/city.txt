@@ -5139,3 +5139,98 @@ are estimated.
 
 https://sfplanninggis.org/blockbooks/AssessorBlock6920.pdf
 https://data.sf.gov/resource/acdm-wktn.json?block_num=6920&active=true
+
+Ingleside Terraces · Pico, Head and Urbano
+
+At 833 Head the street walk leads to the
+arched windows under a low hip roof. The
+number and view now follow the house. City
+map changes in 2017 place it on lot 030 and
+810 Urbano on 031.
+
+The models follow assessor photographs, 2022
+street views and the 2023 laser survey.
+Finishes, screened openings and stair
+dimensions are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6923&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6923030
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6923031
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202301099883
+
+Ingleside Terraces · Borica and Corona
+
+The shuttered corner house at 500 Urbano and
+the arched corner sunroom at 540 mark
+opposite ends of the block. The two numbers
+at 15 Corona share a public-facing view.
+
+The front walks, steps, garden edges and
+finishes are estimates from street
+photographs and the 2023 survey.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6928&active=true
+https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201902011928
+
+Ingleside Terraces · Victoria and Head
+
+At 829 Head twin tiled gables face the
+street. At 1048 Holloway a short tower
+frames a red flight and iron gate. The
+active lots include separate houses on Head
+and Urbano where the city retired two lot
+numbers in 2017.
+
+At 670 Victoria the roof planes follow a
+sparse laser survey. The two tilted banks,
+rear levels and partly sheltered entry are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6931&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6931022
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6931023
+
+Ingleside Terraces · Corona and De Soto
+
+At 9 De Soto the entry sits between two
+steep gables. A stair rises beside the
+corner bay at 1100 Holloway. A stepped
+garage on Urbano has its own visible
+frontage.
+
+All 24 street numbers use their original map
+points. Shaded openings, gate profiles,
+stair rises and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6929&active=true
+
+Ingleside Terraces · De Soto and Victoria
+
+Above the arched entrance at 30 De Soto, a
+battlement rises beside the lunette window.
+A taller gable rises behind the three arches
+at 607 Victoria.
+
+At 10 De Soto the marker now sits inside the
+house on lot 013. Winter stairs, concealed
+doors and finishes are estimates. Seven rear
+traces have no verified public elevation.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6930&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=6930013
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Ingleside Terraces · Head and Holloway
+
+Paired hip roofs mark the corner. Six roof
+partitions follow the 2023 survey. The
+windows, finish and stair turns are
+illustrated.
+
+Permit 202208120479 identifies 970 and 970 A
+Holloway. Both approaches end by the right
+driveway on Holloway. The additional
+entrance faces the rear.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6932&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=6932
