@@ -5026,3 +5026,116 @@ the garage frontage. Their positions
 are approximate.
 
 https://usgs-lidar-public.s3.us-east-1.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Ingleside Terraces · Borica and Corona
+
+Twenty-seven homes, two garages and 22
+flights face the public streets. Four roofs
+use new profiles. Hidden thresholds and
+winter finishes are estimates. Eight rear or
+boundary outlines lack a verified street
+elevation.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6919&active=true
+
+Ingleside Terraces · De Soto and Victoria
+
+At 739 Victoria the front porch and stair
+belong to the shingled house. The left
+driveway gate serves 737. Two city permits
+place that unit in the converted rear
+garage. Its marker now sits inside the
+smaller building.
+
+The entrances stay closed at the public
+approach. The houses, steps and garden walls
+draw on exterior photographs and the 2023
+roof survey. Details behind gates, colors
+and risers are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6921&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201906133393
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202001242769
+
+Ingleside Terraces · Inside the Urbano turn
+
+At 875 Urbano a low chimney and arched
+windows mark the right-hand door. The 1957
+assessor photograph, a 2022 street view and
+the 2023 laser survey define a separately
+modeled house on a lot missing from the
+building outlines. The public marker stays
+on that lot.
+
+Both numbers at 720 Victoria share a view.
+Separate unit doors are unverified. Map
+points for 760 and 776 sit inside their
+houses. Stair dimensions, screened doors and
+finishes are illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6922&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6922007
+https://sfpropertyphotos.s3.us-east-1.amazonaws.com/6922007_BOX_5_BUNDLE_1151_875%20URBANO.pdf
+https://rapideditor.org/edit#map=19/37.723980/-122.463254&photo_overlay=streetside&photo=streetside/1357726193
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202507080308
+
+Ingleside Terraces · Urbano and Corona
+
+At 180 Urbano, two active lots carry the
+number. The dormer, the street-facing
+windows and the completed residential permit
+place the house on 011. The original map
+point sits there. The side door is screened.
+
+The Tudor bay at 260 Corona faces the
+turning circle. At 196 Urbano, steps rise
+between two basement openings.
+
+At Victoria, two high concrete pillars
+mark the entrance. Lower posts turn back
+along each sidewalk. The game shifts the
+west group 4.9 m and the east group 2.4 m
+to clear the road. The lettering, stone
+finish, tree-screened western post and
+winter stairs are illustrated estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6914&active=true
+https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=626781
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=8921169
+https://sfplanninggis.org/docs/landmarks_and_districts/LM274.pdf#page=15
+
+Ingleside Terraces · Ashton and Legion
+
+Five street doors face Ashton below
+Mount Davidson Lodge. Two more face
+Ocean. The canopy, signage and colors
+reflect the photographed elevation.
+The painted finishes and the lower
+doors along Legion Court are estimates.
+
+The restaurant at 1919 Ocean has its
+own door beside the entrance to 1921.
+The city lists 1971 on the same lot as
+1967. Both use the verified Ocean
+frontage. The separate entrance for
+1971 remains unconfirmed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6915&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202208220991
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202502079915
+https://www.joyfulkitchen1919.com/
+https://www.sfculturalheritage.org/report/8a7f877a-49c6-405a-8933-86c22f153db3
+https://www.sfstairways.com/pedestrian_paths/legion-court/
+
+Ingleside Terraces · De Soto and Corona
+
+At both ends of the block Urbano bends
+around the old oval. Four separate
+garages face the road. The gables and
+stairways follow the lot plans, 2022
+street views and surveyed roof heights.
+Door trim, finish and screened details
+are estimated.
+
+https://sfplanninggis.org/blockbooks/AssessorBlock6920.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6920&active=true
