@@ -5294,3 +5294,108 @@ runs and details behind trees are estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=6926&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=6926
+
+Mount Davidson · Darien bend
+
+At Westgate a tile-roofed corner faces the
+bend. Two steep gables on Darien turn toward
+each other. A separate garage is visible
+from the drive at 775.
+
+The number pair at 725 shares a street view.
+Screened thresholds, lower flights and
+finishes are estimates. Six map points on
+Monterey and Darien were moved inside their
+houses.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3273&active=true
+
+Mount Davidson · Westgate and Pinehurst
+
+At 129 Pinehurst an arched portal opens onto
+a stair below a round tower. A square tower
+and open loggia face 134 Westgate. The
+detached garage visible down the drive at
+150 is unnumbered.
+
+The point at 275 Upland follows the house on
+the same lot. Stair dimensions, glazing and
+finishes are estimates from 2014 and 2022
+street views and the roof survey.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3271&active=true
+
+Mount Davidson · Northgate corner
+
+The red stair at 20 Upland runs along the
+wall into an arched porch. At 30 Northgate
+the loggia shelters the stair at the corner.
+
+All nine houses follow the original address
+markers. Three shaded doorways are estimated
+from their paths and exterior photographs.
+Ironwork, paint and plate designs are
+illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3275A&active=true
+
+Mount Davidson · Pinehurst and Westgate
+
+At 39 Pinehurst, the stair turns beneath the
+tile eaves. On Westgate, a cap of faceted
+tile rises above the turret windows at 40.
+The illustrated number plates light up in
+the snow.
+
+45 and 45 A Pinehurst share a view from the
+street. The permit describes a first-floor
+unit. Its door, the screened walkways and an
+outbuilding on lot 012 remain unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3270&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=202311030101
+
+Mount Davidson · Westgate and Upland
+
+The turning stair at 240 Upland rises toward
+carved arches. At 200 Westgate a round tower
+stands between two gables.
+
+The street elevation identifies 201 Manor at
+the Upland corner and 233 Manor at the
+Darien garage. At 780 Darien the marker sits
+inside the house. Its rear unit has no
+verified independent approach. The entrance
+at 700 is screened. Steps and trim are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3272&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3272017
+
+Mount Davidson · Darien and Northgate
+
+At 945 Darien the angled wings meet at a
+tiled vestibule. The public stair and gate
+serve the house on the bend. Its map point
+moved from the rear yard into that house.
+
+The red stair at 1135 Monterey now has a
+marker inside its roof. Two screened rear
+structures, exact threshold heights and
+paint remain uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3274&active=true
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3274023
+https://rapideditor.org/edit#map=19/37.729368/-122.460836&photo_overlay=streetside&photo=streetside/517661817
+
+Mount Davidson Manor · Upland at Manor
+
+The Darien ridge, Northgate roofs and Manor
+garden stair follow the street views and
+survey. Turning flights are simplified. The
+upper stairs at 890 Darien also serve 896.
+The secondary entrance for 838 A is
+unconfirmed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3275&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3275
