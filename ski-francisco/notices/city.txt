@@ -5482,3 +5482,97 @@ uncertain.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3282&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=3282
+
+Westwood Park · Faxon and Monterey
+
+At 875 Faxon, green-trimmed lights sit
+beneath a tiled brow. The badge at 1001
+Monterey leads to the round portico and
+flaring brick stair on Faxon.
+
+Nineteen points match the houses and active
+lots. The modeled walks meet 32 flights of
+steps. Riser heights, winter plantings and
+door finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3106&active=true
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Westwood Park · 930 Faxon Avenue
+
+The arched tower at 815 Miramar rises above
+a side stair. Paired white posts hold the
+portico at 930 Faxon. Both A numbers use
+their main public approaches. The door order
+at 190 and 196 Northwood is inferred.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3107&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3107
+
+Westwood Park · 2 Northwood Drive
+
+The corner at 1501 Plymouth has a shingled
+slope and a curved hood. A tiled brow caps 2
+Northwood. Three detached garages have their
+own street elevations. The separate entrance
+for 1565 A is unconfirmed.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3108&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3108
+
+Westwood Park · 1516 Plymouth Avenue
+
+A mansard wraps the corner at 929 Monterey.
+Across the block a stair rises into the
+arched loggia on Plymouth. Ten roofs follow
+individual survey fits. Concealed trim and
+stair dimensions are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3109&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3109
+
+Westwood Park · 925 Monterey Boulevard
+
+The paired gables at 925 frame a low central
+stoop. The modeled steps project about 0.7 m
+beyond the mapped lot line. The walk
+continues past them. On Valdez, 125 and 167
+A use the street approaches for 127 and 167.
+Their individual door positions are
+uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3110&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3110
+
+Westwood Park · 190 Valdez Avenue
+
+The red-tiled porch at 190 turns the corner
+onto Monterey. The upper bow is the
+reference for its number. At 101 Hazelwood
+the garage faces Montecito. Screened
+doorways and winter colors are illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3111&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3111
+
+Westwood Park · 825 Monterey Boulevard
+
+Twin diamond vents and an arched door mark
+100 Hazelwood. On Monterey a timbered bay
+projects below the steep cross gables. Stair
+dimensions and obscured details are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3112&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3112
+
+Westwood Park · 90 Hazelwood Avenue
+
+At 35 Montecito the steep gable sweeps down
+toward a sheltered arch. A bay with a row of
+arches faces Hazelwood. Three curved
+staircases are simplified. Two screened
+outbuildings lack street views.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3113&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3113
