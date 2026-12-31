@@ -5234,3 +5234,63 @@ entrance faces the rear.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=6932&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=6932
+
+Ingleside Terraces · Lunado bend
+
+Two dormers turn toward the bend at 5
+Lunado. A gambrel faces the corner at 801
+Junipero Serra. The detached garages follow
+their own street elevations.
+
+Paint, glazing, stair rises and partly
+screened drive details are illustrated from
+the photographs and the 2023 roof survey.
+The map point for 45 Lunado now falls on the
+house.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6924&active=true
+
+Ingleside Terraces · Lunado and Monticello
+
+The curved parapet at 1300 Holloway and the
+arcades at 455 Monticello face the public
+walks. Both numbers at 465–467 share one
+approach. A separate exterior door for 467
+is unverified.
+
+A carriage garage on Estero spans the mapped
+edges of two lots. It and two other street-
+facing garages are unnumbered. Their trim,
+doors and the stair dimensions are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6925&active=true
+https://data.sf.gov/resource/acdm-wktn.json?blklot=6925004
+
+Ingleside Terraces · Borica and Alviso
+
+The garden stair serves 496 Urbano. A
+separate fanlight door beside the garage
+serves 496 A. At 91 Borica a recessed gate
+sits below the turret.
+
+The tour of 24 Alviso ends at its driveway.
+The entrance farther in and seven rear
+outlines are screened from the street. Door
+trim, steps and winter finishes are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6927&active=true
+https://data.sf.gov/resource/i98e-djp9.json?permit_number=201801047829
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=6927001
+
+Ingleside Terraces · Monticello Gables
+
+The half-timbered gables, red bungalow and
+fourteen skiable flights follow May 2022
+street views. Seven roof outlines were
+revised against the 2023 survey. The stair
+runs and details behind trees are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=6926&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=6926
