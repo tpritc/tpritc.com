@@ -5399,3 +5399,86 @@ unconfirmed.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3275&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=3275
+
+Mount Davidson · Kenwood slope
+
+A steep shingled gable marks the corner at 1
+Upland. The path at 208 Kenwood climbs past
+an arched bay. The houses follow the block
+between the two streets and Manor Drive.
+
+At 120 Manor foliage partly conceals the
+doorway. Its position and finishes are
+estimated. Nine map points were moved inside
+their original houses.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3276&active=true
+
+Mount Davidson · Pinehurst and Manor
+
+At 144 Pinehurst the stairs rise beside a
+wide arched window. At 115 Manor a steep
+skirt roof projects over a polygonal bay.
+
+130 and 130 A share a house and a view from
+Pinehurst. Separate access, shaded entries
+and stair dimensions are uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3277&active=true
+
+Mount Davidson Manor · Manor at Ocean
+
+A stone turret marks 25 Manor. The
+gable across the block faces Pinehurst.
+Recesses, finish and stair turns follow
+the photographed fronts and are
+simplified for skiing.
+
+The view from Manor Drive faces the narrow
+rear parcel at number 5. Its entrance is
+unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=3278012I
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3278&active=true
+
+Mount Davidson Manor · Lakewood Plaza
+
+2000 Ocean is the corner market. The
+laundry at 2020 faces the open court.
+2030 opens onto the court from the
+Manor wing. The restaurant at 2040
+faces Ocean. Address records cross
+the two lot boundaries here. The
+positions follow the photographed
+shopfronts and individual outlines.
+Signs, snow, screened garden details
+and stair turns are illustrated.
+
+https://www.7-eleven.com/locations/ca/san-francisco/2000-ocean-ave-20643
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3279&active=true
+
+Mount Davidson Manor · Ocean Commons
+
+The entry for 1920 Ocean faces Keystone.
+Farther up the street five arches frame the
+upper floor at 47. The gabled portico at 225
+faces Kenwood. Stair turns and screened
+details are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3281&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3281
+
+Mount Davidson Manor · Kenwood and Keystone
+
+The stone house with the red gable and
+arcade at 191 Kenwood overlooks Keystone.
+The blue restaurant canopy faces Ocean. Arch
+details, lettering and concealed entrances
+are illustrated.
+
+58 and 60 Keystone share a public approach.
+The exact position of the lower door is
+uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3282&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3282
