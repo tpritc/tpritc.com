@@ -5576,3 +5576,90 @@ outbuildings lack street views.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3113&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=3113
+
+Westwood Park · 125 Northwood Drive
+
+A tiled hipped tower and a bow of arched
+windows mark 125. The entrance at 185 faces
+Pizarro beside a tall brick chimney. The
+stair turns and details behind foliage are
+estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3133&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3133
+
+Westwood Park · 1 Northwood Drive
+
+Paired columns frame the porch at the bend
+on Northwood. At 176 Eastwood the lateral
+stair runs below a clipped hood. Four roof
+profiles follow the survey. Planting,
+terraces and finish are illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3134&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3134
+
+Westwood Park · 165 Colon Avenue
+
+The bow at 165 Colon sits beside a red stair
+and arched door. On Plymouth the white
+timberwork follows a small cross gable. The
+entrance details at 135 Colon are uncertain.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3135&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3135
+
+Westwood Park · 201 Montecito Avenue
+
+A low scalloped wall curves below the tiled
+porch at 201 Montecito. The gabled dormers
+on Colon have arched lights. Foliage screens
+three doorways. Their modeled positions are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3136&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3136
+
+Westwood Park · 73 Hazelwood Avenue
+
+Two gables rise over the gridded bow at 73.
+The red steps at 2 Valdez climb beside a
+terrace overlooking Greenwood. Five roofs
+are refitted to the survey. Obscured door
+details are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3137&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3137
+
+Westwood Park · 536 Staples Avenue
+
+An arched porch and white trim mark the
+russet house on Staples. A curved cornice
+caps the ochre windows on Flood. The door
+positions at 40 and 54 Hazelwood are
+estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3138&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3138
+
+Westwood Park · 532 Judson Avenue
+
+A gabled bay stands over arched garage
+panels on Judson. The fluted brow at 531
+Staples lines the top of a divided bay. The
+stair turns and screened finishes are
+simplified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3160&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3160
+
+Westwood Park · 45 Greenwood Avenue
+
+The picture bay at 45 has a pair of diamond
+inlays. At 95 the glazed door at the Colon
+corner overlooks a red stair. The assessor
+strip at 5000 Hazelwood has no verified
+building or numbered frontage.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3161&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3161
