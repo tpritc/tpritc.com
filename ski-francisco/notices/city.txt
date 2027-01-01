@@ -5985,3 +5985,87 @@ lettering and planting are illustrated.
 
 https://sfplanninggis.org/docs/landmarks_and_districts/LM314.pdf#page=21
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+St. Francis Wood · San Lorenzo Way
+
+The fanlight at 20 marks the house
+with the gambrel roof. The neighboring
+lot at 8 is vacant. Two stone piers,
+the cross stair at 1325 Portola and
+the timbered house at 41 Santa Monica
+follow street views and the historic
+inventory. The hedge-screened door
+positions and finishes are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=2987A&active=true
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+
+St. Francis Wood · The Portola pines
+
+The pines and acorn lamp at 1401
+stand on a triangular garden lot.
+1405 marks private Butterfly Park.
+The game uses a closed gate on
+Portola aligned with the park strip.
+Its attribution and dimensions are
+estimates. At 1421 the marker sits
+inside the house facing Portola.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=2989A&active=true
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+
+St. Francis Wood · Santa Paula bend
+
+The Tudor roof at 101 and the
+balconies on the San Pablo side follow
+the historic inventory and street
+views. The cypress, stonework and
+screened porch details are illustrated.
+One flight by the corner reaches
+1.7 m onto the passable verge.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3011A&active=true
+
+St. Francis Wood · San Pablo Gate
+
+At the head of San Pablo the lamp
+pillars mark two planted corners.
+25 and 33 Santa Paula share a stair
+up from the sidewalk. The marker for
+33 follows the house above the garage.
+15 and 21 share another bank stair.
+Screened details and turning flights
+are illustrated.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3013&active=true
+
+St. Francis Wood · Meyer and Lighton
+
+The ornamental entry at 90 Santa
+Paula and three-bay loggia at 75 San
+Lorenzo follow the historic inventory
+and the street views. The curved
+stair runs and screened details are
+simplified. At 65 San Lorenzo the
+number belongs to the front house.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3013A&active=true
+
+Santa Monica Park · San Lorenzo Way
+
+The San Lorenzo street approach faces
+benches and a lawn sloping toward Portal
+Path. Winter contours, low planting and path
+finishes are estimates using the March 2014
+street view and 2023 survey. The St. Francis
+Homes Association owns the park for
+residents and guests.
+
+https://data.sf.gov/resource/acdm-wktn.json?mapblklot=3013B001
+https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3013B001
+https://www.stfranciswood.org/parks
+https://rapideditor.org/edit#map=19/37.738921/-122.464367&photo_overlay=streetside&photo=streetside/517937495
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
