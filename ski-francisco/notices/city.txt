@@ -6069,3 +6069,96 @@ https://data.sf.gov/resource/3mea-di5p.json?parcel_number=3013B001
 https://www.stfranciswood.org/parks
 https://rapideditor.org/edit#map=19/37.738921/-122.464367&photo_overlay=streetside&photo=streetside/517937495
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+St. Francis Wood · North colonnade
+
+The north gatehouse at 1690 Portola has a
+garden wall, planted basin and puma niche.
+Its approach opens in front of the
+inscription. The stop for 76 San Fernando
+serves the street gate. The inner door at 45
+Saint Francis is screened.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3069&active=true
+
+St. Francis Wood · San Fernando and San Leandro
+
+The courtyards, windows and garage doors
+follow the historic inventory and exterior
+views. At 78 San Leandro a side arch faces
+south. The frontage at 65 San Fernando has
+steps beside the garage. Details behind
+vegetation are estimates.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3070&active=true
+
+St. Francis Wood · Santa Ana
+
+Two wings frame the court at 235 Saint
+Francis. A Palladian window crowns the
+balcony at 60 Santa Ana. The game simplifies
+the screened doorways and garden stairs. The
+approach at 24 leaves space to cross the
+street in either direction.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3071&active=true
+
+St. Francis Wood · San Benito Court
+
+The Gutterson house faces the court at 50
+San Benito. The addition at 28 shares the
+house at 24. On Santa Ana, 55 and 75 follow
+the surveyed outlines. Eight visible garages
+have separate elevations. Recessed details
+are estimates.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3072&active=true
+
+St. Francis Wood · North Shoulder
+
+2 San Anselmo marks the North Shoulder
+planting. Near the bend the gabled house at
+77 faces San Benito. The modeled garage
+doors follow the individual drives. Finishes
+and hidden entries are estimated.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3073&active=true
+
+St. Francis Wood · Santa Clara Avenue
+
+The doors and divided lights around 235 and
+255 Santa Clara follow the photographed
+elevations. The San Buenaventura view
+approaches the house at 40. Details behind
+vegetation are estimated.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3074&active=true
+
+St. Francis Wood · San Buenaventura
+
+160 San Anselmo and 55 San Buenaventura mark
+the houses beside the garden. The
+illustrated porch and doorway details follow
+the inventory and street photographs. A
+garage behind the houses remains unverified.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3075&active=true
+
+St. Francis Wood · East Entrance
+
+From Portola, the east entry leads past the
+remnant garden marked 1 San Anselmo. The
+gate stands on a separate parcel. On
+Terrace, 70 A shares the approach at 70.
+Fourteen screened outbuildings lack
+attributable street elevations.
+
+https://www.brewsterpreservation.com/assets/pdf/St_Francis_Wood_NR_Nomination_Draft.pdf
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3072A&active=true
