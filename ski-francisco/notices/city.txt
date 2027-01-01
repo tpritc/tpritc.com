@@ -5876,3 +5876,112 @@ https://riordanathletics.com/sports/football/schedule/2026?grid=true
 https://verdedesigninc.com/archbishop-riordan-high-school-san-francisco/
 https://www.sfchronicle.com/sports/article/After-years-on-road-Riordan-football-makes-14819102.php
 https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
+
+Westwood Park · Southwood and Eastwood
+
+8 Southwood has a projecting roof
+over the bay. At 26 the stair climbs
+beside three arched lights. At 44 the
+approach leaves a clear strip for
+traffic. Screened finishes and stair
+returns are simplified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3189&active=true
+
+Westwood Park · 21 Westwood Drive
+
+A fanlight crowns the bowed window at 21
+Westwood. On Southwood, 126 and 128 open off
+a low segmental porch. Three garage fronts
+stand apart from the houses. Window
+divisions and screened doors are estimates.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3190&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3190
+
+Westwood Park · 354 Granada Avenue
+
+The shops at 1334 and 1338 use distinct
+entrances along Ocean. The side-door
+sequence on Plymouth is inferred. The arched
+bay and red stair face Granada. Trees
+conceal portions of five street elevations.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3198&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3198
+
+Westwood Park · 1298 Ocean Avenue
+
+The Ingleside Branch Library opens on Ocean.
+The corner house at 1280 Plymouth looks onto
+San Ramon. Wing details, glazing and
+screened entrances are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3199&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3199
+
+Westwood Park · Java on Ocean
+
+A pitched timbered frontage rises
+above the shops on Ocean. 1716 and
+1720 share the paired vestibule.
+1710 opens a view of the middle
+shops. Its separate door is unverified.
+
+https://data.sf.gov/resource/g8m3-pdis.json?full_business_address=1716%20Ocean%20Ave
+https://westwoodparksf.org/wp-content/uploads/2023/07/WPA-Color_Summer-2023.pdf#page=5
+https://missionlocal.org/2025/05/photos-ingleside-ocean-avenue-then-now/
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3191&active=true
+
+Westwood Park · Miramar Gateway
+
+A pillar stands at each side of the
+entrance off Ocean. The Crimson lobby
+faces Miramar. Farther east, the tiled
+frieze spans 1410 and 1414. A raised
+parapet marks the next pair of shops.
+
+The 2020 planning report lists the
+hall at 1414 on lot 008. The 2014
+inventory and 2022 street photographs
+place its door on the tiled building
+by 1410. The game uses that doorway
+near the lot line. Markers, signs and
+screened fittings are illustrated.
+
+https://storage.ghost.io/c/02/d7/02d75568-d295-4b7c-ba4f-71217ccb625e/content/files/2025/07/Ocean_Ave_Historic_Resource_Guide_2014.02.10.pdf#page=45
+https://sfplanning.s3.amazonaws.com/commissions/hpcpackets/2020-003292LBR-2020-003295LBR.pdf#page=16
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3197&active=true
+
+Westwood Park · Southwood and Ocean
+
+The shop at 1500 Ocean turns the
+corner onto Miramar. 311 Miramar
+opens at the double doors farther up
+the block. The parking lot at 622
+Faxon uses the public street.
+Screened doors and shop details are
+illustrated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3196&active=true
+
+Westwood Park · Landmark 314
+
+At Monterey, two covered walks flank
+the curved median and its iron fence.
+On Ocean, two piers face the street.
+A single pier stands at Judson.
+
+The arches, piers and lamps follow
+the city's landmark record and 2023
+laser survey. The west arch is partly
+screened in the survey. Its curve
+follows the visible east roof.
+The game widens both passages by
+about 0.35 m and moves a street sign
+1.87 m beside the west portal.
+The masonry, lamps, grille patterns,
+lettering and planting are illustrated.
+
+https://sfplanninggis.org/docs/landmarks_and_districts/LM314.pdf#page=21
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
