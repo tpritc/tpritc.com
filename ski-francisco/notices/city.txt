@@ -5750,3 +5750,129 @@ estimates.
 
 https://data.sf.gov/resource/acdm-wktn.json?block_num=3169&active=true
 https://data.sf.gov/resource/i98e-djp9.json?block=3169
+
+Westwood Park · 763 Faxon Avenue
+
+The five sash lights at 725 and the
+bracketed gable at 777 face Faxon. At 763
+the number opens a view of the arched
+doorway from the center of the street.
+Foliage hides parts of the entries at 701,
+737 and 757.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3173&active=true
+
+Westwood Park · 598 Miramar Avenue
+
+598 Miramar approaches the corner arch of
+Chronicle House. Farther down the street the
+tiled brow covers the paired arches at 508.
+Five rear structures have no verified public
+elevations.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3176&active=true
+
+Westwood Park · 53 Westwood Drive
+
+The yellow tower at 41 and round bay at 700
+Faxon curve around the two corners. The
+number at 53 marks the verified house on
+Westwood. Foliage hides parts of several
+entries.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3174&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3174
+
+Westwood Park · 54 Westwood Drive
+
+Blue and orange ribs frame the arched
+entrance at 50. The house at 54 faces
+Westwood. Both 579 Miramar numbers use the
+same approach. The side doors at 72, 78 and
+84 Westwood are estimates. At 98 the visible
+building follows the survey. The street
+elevation is unverified.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3175&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3175
+
+Westwood Park · 1351 Plymouth Avenue
+
+A Craftsman porch wraps the corner at
+Wildwood. Paired piers frame the entrance at
+1351 Plymouth. The separate threshold at 52
+Eastwood is unconfirmed. Several screened
+details and stair runs are estimated.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3177&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3177
+
+Westwood Park · 1350 Plymouth Avenue
+
+Red copings trace the white bow at 1330.
+Orange bands edge the pillars of 1350. The
+corner steps at 1300 face west beside San
+Ramon. The doorway at 1356 is inferred.
+
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3178&active=true
+https://data.sf.gov/resource/i98e-djp9.json?block=3178
+
+Ocean Campus and Balboa Reservoir
+
+On Frida Kahlo Way, the arcade serves
+Riordan. Harry Britt and the STEAM
+Center face the west campus. The open
+lawn beside the terminal replaces two
+old Bookstore Annex outlines. The
+STEAM Center rises above the height
+recorded during construction. Glazing,
+finish and stair dimensions are
+illustrated.
+
+On Ocean, the shops at 1100 overlook
+Unity Plaza. The Brighton passage
+divides the two Avalon buildings.
+7 Frida Kahlo Way uses the view of
+Station 15 on Ocean.
+
+Five planned addresses on Wisteria,
+Meyer and Mayor Edwin M. Lee lead to
+the Lee Avenue entrance. 57 and 135
+Frida Kahlo Way and 1160 Ocean use
+public street approaches. Completed
+entrances remain unconfirmed.
+
+https://www.riordanhs.org/contact-us
+https://www.ccsf.edu/about/our-locations/map/ocean
+https://www.inglesidelight.com/city-college-san-francisco-bookstore-annex/
+https://www.ccsf.edu/news/diego-rivera-performing-arts-center-groundbreaking
+https://sfplanning.org/project/balboa-reservoir
+https://data.sf.gov/resource/acdm-wktn.json?block_num=3180&active=true
+
+Mayer Family Field · Ocean Campus
+
+The home stand's two aisles climb to
+the press box. Each lower wing has a
+level terrace. In the game the slopes
+are packed with snow. Row counts,
+lettering and track geometry approximate
+the field photographs and 2023 survey.
+The trackside outline on the west overlaps
+the seating apron. Rooms below the
+grandstand are closed.
+
+The green dugouts sit behind first and
+third base. Two eastern traces overlap
+one shed roof and its apron. Fitted
+slopes follow 3,240 and 3,634 returns.
+Bench sizes and clearances are estimates.
+
+Five small sideline and service outlines
+have no verified individual street
+elevation. Athletic field drops are play
+locations within the school grounds.
+
+https://riordanathletics.com/sports/football/schedule/2026?grid=true
+https://verdedesigninc.com/archbishop-riordan-high-school-san-francisco/
+https://www.sfchronicle.com/sports/article/After-years-on-road-Riordan-football-makes-14819102.php
+https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json
